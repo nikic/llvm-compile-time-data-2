@@ -316419,6 +316419,24 @@
             "author_name": "Kazu Hirata",
             "commit_date": "2026-11-30T08:35:10-08:00",
             "subject": "[Coroutines] Remove write-only member variables (NFC) (#247086)"
+        },
+        {
+            "hash": "6c517f5f8fe837e168a19ab0ae3c43eb48502e0b",
+            "author_name": "Simon Pilgrim",
+            "commit_date": "2026-11-30T16:39:26Z",
+            "subject": "[X86] atomic-load-store-wide.ll - add nounwind attribute to silence cfi noise. NFC. (#247216)"
+        },
+        {
+            "hash": "c3cd3d94018c97aa4ca0223af62ac5d398a09a46",
+            "author_name": "Deepak Shirke",
+            "commit_date": "2026-11-30T16:41:06Z",
+            "subject": "[GlobalISel] Simplify demanded bits through G_ADD and G_SUB (#246056)"
+        },
+        {
+            "hash": "ede1e3429ead96479d8833aa7641308021a43a07",
+            "author_name": "Bal\u00e1zs Benics",
+            "commit_date": "2026-11-30T16:42:01Z",
+            "subject": "[analyzer][NFC] Use llvm::any_of in small checker loops (#246866)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -345844,6 +345862,38 @@
             "hash": "7b4a75e253ad5ff161aeefafc7692ac6acc1a9cc",
             "author_name": "Momchil Velikov",
             "commit_date": "2026-11-30T12:06:31Z",
+            "subject": "[InlineCost] Expose library call constant folding to inline cost analysis"
+        }
+    ],
+    "momchil-velikov\/perf\/disable-pre-lto-vec-1130": [
+        {
+            "hash": "0ee7a19a8e9c680ed0c20d824d065f913c01c1c7",
+            "author_name": "Matt Arsenault",
+            "commit_date": "2026-11-25T09:20:49-05:00",
+            "subject": "RuntimeLibcalls: Add alignment to aligned memory helper arguments (#244724)"
+        },
+        {
+            "hash": "2e9119091b2479e689a160ba26b70f4ea98e46ba",
+            "author_name": "Momchil Velikov",
+            "commit_date": "2026-11-30T14:21:31Z",
+            "subject": "[PassBuilder] Add extra ModuleInliner\/SROA\/SimplifyCFG\/LICM to late FullLTO passes (#197678)"
+        },
+        {
+            "hash": "74fb361b49a09a44643d36dc6c099c0525065e01",
+            "author_name": "Momchil Velikov",
+            "commit_date": "2026-11-30T14:21:32Z",
+            "subject": "Disable pre-link LTO vectorisation and loop unroll for at O2 and O3 optimisation levels (#195886)"
+        },
+        {
+            "hash": "657111898e70fc64b3d5ddbc2cbfd17e713efed8",
+            "author_name": "Momchil Velikov",
+            "commit_date": "2026-11-30T14:21:32Z",
+            "subject": "[PassBuilder] Preserve loop structure before vectorisation"
+        },
+        {
+            "hash": "da0d543fffc5d040481e34bbd5ea74d3e0449d06",
+            "author_name": "Momchil Velikov",
+            "commit_date": "2026-11-30T14:22:14Z",
             "subject": "[InlineCost] Expose library call constant folding to inline cost analysis"
         }
     ]
