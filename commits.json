@@ -316521,6 +316521,36 @@
             "author_name": "Ebuka Ezike",
             "commit_date": "2026-11-30T17:02:32Z",
             "subject": "[lldb-dap][test][NFC] Relax the corefile frame check (#246482)"
+        },
+        {
+            "hash": "b8dbc2cfb3cfce9b0674ed11dfa0f5f3ea138541",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-11-30T17:06:18Z",
+            "subject": "[VPlan] Add memory check tests for loop nests (NFC) (#247226)"
+        },
+        {
+            "hash": "804d23b6b232a8be5c76556d0121f84fa1376f09",
+            "author_name": "Fangrui Song",
+            "commit_date": "2026-11-30T09:07:30-08:00",
+            "subject": "[ARM] Declare command line options in TableGen (#244990)"
+        },
+        {
+            "hash": "1ba52f0e05e21f8847c903ddb31cfb0ead13908d",
+            "author_name": "Zack Johnson",
+            "commit_date": "2026-11-30T12:08:56-05:00",
+            "subject": "Revert \"[lldb] Compare the concrete frame index for inlining (#240963)\" (#247232)"
+        },
+        {
+            "hash": "990bee3eeaa7f3e1d5f45527d48290009165ba53",
+            "author_name": "Nick Riasanovsky",
+            "commit_date": "2026-11-30T09:11:43-08:00",
+            "subject": "[AMDGPU] Add tests for large static LDS offsets (NFC) (#245447)"
+        },
+        {
+            "hash": "d60f9029956ad3202af6fab8bf24d6adfd92ec1f",
+            "author_name": "Mircea Trofin",
+            "commit_date": "2026-11-30T09:15:30-08:00",
+            "subject": "[profcheck] Guard CFI-related profile fixes with the ablation flag (#246999)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -345979,6 +346009,12 @@
             "author_name": "Momchil Velikov",
             "commit_date": "2026-11-30T14:22:14Z",
             "subject": "[InlineCost] Expose library call constant folding to inline cost analysis"
+        },
+        {
+            "hash": "9cbe3c50aff1829b4fd00e83d7717908470e2a43",
+            "author_name": "Momchil Velikov",
+            "commit_date": "2026-11-30T17:10:20Z",
+            "subject": "[fixup] Enable libcall folding only for Full LTO pre-link"
         }
     ]
 }
