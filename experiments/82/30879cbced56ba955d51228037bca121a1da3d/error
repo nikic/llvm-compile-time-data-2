@@ -1,0 +1,92 @@
+MESSAGE: Execution of "sudo -u lctt-runner ./build_llvm_test_suite.sh O3 stage1 aarch64" failed
+
+STDOUT:
+loading initial cache file ./llvm-test-suite/cmake/caches/O3.cmake
+-- The C compiler identification is Clang 24.0.0
+-- The CXX compiler identification is Clang 24.0.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - failed
+-- Check for working C compiler: /tmp/llvm-project-build-stage1/bin/clang
+-- Check for working C compiler: /tmp/llvm-project-build-stage1/bin/clang - broken
+-- Configuring incomplete, errors occurred!
+ninja: Entering directory `/tmp/llvm-test-suite-build'
+
+
+STDERR:
+CMake Error at /usr/share/cmake-4.2/Modules/CMakeTestCCompiler.cmake:67 (message):
+  The C compiler
+
+    "/tmp/llvm-project-build-stage1/bin/clang"
+
+  is not able to compile a simple test program.
+
+  It fails with the following output:
+
+    Change Dir: '/tmp/llvm-test-suite-build/CMakeFiles/CMakeScratch/TryCompile-UZfLFk'
+    
+    Run Build Command(s): /usr/bin/ninja -v cmTC_96b21
+    [1/2] /tmp/llvm-project-build-stage1/bin/clang --target=aarch64-linux-gnu    -MD -MT CMakeFiles/cmTC_96b21.dir/testCCompiler.c.o -MF CMakeFiles/cmTC_96b21.dir/testCCompiler.c.o.d -o CMakeFiles/cmTC_96b21.dir/testCCompiler.c.o -c /tmp/llvm-test-suite-build/CMakeFiles/CMakeScratch/TryCompile-UZfLFk/testCCompiler.c
+    [2/2] : && /tmp/llvm-project-build-stage1/bin/clang --target=aarch64-linux-gnu   CMakeFiles/cmTC_96b21.dir/testCCompiler.c.o -o cmTC_96b21   && :
+    FAILED: [code=1] cmTC_96b21 
+    : && /tmp/llvm-project-build-stage1/bin/clang --target=aarch64-linux-gnu   CMakeFiles/cmTC_96b21.dir/testCCompiler.c.o -o cmTC_96b21   && :
+    /usr/bin/aarch64-linux-gnu-ld.bfd: cannot find /tmp/llvm-project-build-stage1/lib/clang/24/lib/aarch64-unknown-linux-gnu/libclang_rt.asan_static.a: No such file or directory
+    /usr/bin/aarch64-linux-gnu-ld.bfd: cannot find /tmp/llvm-project-build-stage1/lib/clang/24/lib/aarch64-unknown-linux-gnu/libclang_rt.asan.a: No such file or directory
+    clang: error: linker command failed with exit code 1 (use -v to see invocation)
+    ninja: build stopped: subcommand failed.
+    
+    
+
+
+
+  CMake will not be able to correctly generate this project.
+Call Stack (most recent call first):
+  CMakeLists.txt:6 (project)
+
+
+ninja: error: loading 'build.ninja': No such file or directory
+MESSAGE: Execution of "sudo -u lctt-runner ./build_llvm_test_suite.sh O0-g stage1 aarch64" failed
+
+STDOUT:
+loading initial cache file ./llvm-test-suite/cmake/caches/O0-g.cmake
+-- The C compiler identification is Clang 24.0.0
+-- The CXX compiler identification is Clang 24.0.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - failed
+-- Check for working C compiler: /tmp/llvm-project-build-stage1/bin/clang
+-- Check for working C compiler: /tmp/llvm-project-build-stage1/bin/clang - broken
+-- Configuring incomplete, errors occurred!
+ninja: Entering directory `/tmp/llvm-test-suite-build'
+
+
+STDERR:
+CMake Error at /usr/share/cmake-4.2/Modules/CMakeTestCCompiler.cmake:67 (message):
+  The C compiler
+
+    "/tmp/llvm-project-build-stage1/bin/clang"
+
+  is not able to compile a simple test program.
+
+  It fails with the following output:
+
+    Change Dir: '/tmp/llvm-test-suite-build/CMakeFiles/CMakeScratch/TryCompile-U8lF3Z'
+    
+    Run Build Command(s): /usr/bin/ninja -v cmTC_3dfef
+    [1/2] /tmp/llvm-project-build-stage1/bin/clang --target=aarch64-linux-gnu    -MD -MT CMakeFiles/cmTC_3dfef.dir/testCCompiler.c.o -MF CMakeFiles/cmTC_3dfef.dir/testCCompiler.c.o.d -o CMakeFiles/cmTC_3dfef.dir/testCCompiler.c.o -c /tmp/llvm-test-suite-build/CMakeFiles/CMakeScratch/TryCompile-U8lF3Z/testCCompiler.c
+    [2/2] : && /tmp/llvm-project-build-stage1/bin/clang --target=aarch64-linux-gnu   CMakeFiles/cmTC_3dfef.dir/testCCompiler.c.o -o cmTC_3dfef   && :
+    FAILED: [code=1] cmTC_3dfef 
+    : && /tmp/llvm-project-build-stage1/bin/clang --target=aarch64-linux-gnu   CMakeFiles/cmTC_3dfef.dir/testCCompiler.c.o -o cmTC_3dfef   && :
+    /usr/bin/aarch64-linux-gnu-ld.bfd: cannot find /tmp/llvm-project-build-stage1/lib/clang/24/lib/aarch64-unknown-linux-gnu/libclang_rt.asan_static.a: No such file or directory
+    /usr/bin/aarch64-linux-gnu-ld.bfd: cannot find /tmp/llvm-project-build-stage1/lib/clang/24/lib/aarch64-unknown-linux-gnu/libclang_rt.asan.a: No such file or directory
+    clang: error: linker command failed with exit code 1 (use -v to see invocation)
+    ninja: build stopped: subcommand failed.
+    
+    
+
+
+
+  CMake will not be able to correctly generate this project.
+Call Stack (most recent call first):
+  CMakeLists.txt:6 (project)
+
+
+ninja: error: loading 'build.ninja': No such file or directory
