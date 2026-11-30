@@ -317001,6 +317001,24 @@
             "author_name": "Matt\u00e9o Rizza Murgier",
             "commit_date": "2026-11-30T22:16:24+01:00",
             "subject": "[mlir][Math] Add Idempotent trait to idempotent ops (#246405)"
+        },
+        {
+            "hash": "e66d5cd22ba418a012684bbbe9756565a461c21d",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-11-30T21:27:00Z",
+            "subject": "[VPlan] Replace getRuntimeVF with IRBuilder::CreateElementCount (NFC) (#247236)"
+        },
+        {
+            "hash": "6a6ffed900fe9f5032329be9521ac83b14102cb6",
+            "author_name": "Vitaly Buka",
+            "commit_date": "2026-11-30T13:32:36-08:00",
+            "subject": "[NFC][asan] Move FastCheckForUnpoisonedRegion to asan_poisoning.h (#247038)"
+        },
+        {
+            "hash": "235e932274a6dfa60a7acc9e95fc5df2bcdaa8de",
+            "author_name": "Ivan Butygin",
+            "commit_date": "2026-12-01T00:34:56+03:00",
+            "subject": "[mlir] Add Hardcode84 as code owner for UB dialect and SCF parallel loop fusion (#247276)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -346611,6 +346629,20 @@
             "author_name": "Ramkumar Ramachandra",
             "commit_date": "2026-11-30T20:19:25Z",
             "subject": "[VT] Try Depth 12"
+        }
+    ],
+    "fhahn\/perf\/scev-all-of-max": [
+        {
+            "hash": "6a6ffed900fe9f5032329be9521ac83b14102cb6",
+            "author_name": "Vitaly Buka",
+            "commit_date": "2026-11-30T13:32:36-08:00",
+            "subject": "[NFC][asan] Move FastCheckForUnpoisonedRegion to asan_poisoning.h (#247038)"
+        },
+        {
+            "hash": "35ac20eef1a97d5ff0a141ebf5e57c65b49a2007",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-11-30T21:34:55Z",
+            "subject": "[SCEV] Prove min\/max Pred RHS and LHS Pred min\/max via decomposition."
         }
     ]
 }
