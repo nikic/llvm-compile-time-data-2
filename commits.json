@@ -315681,6 +315681,18 @@
             "author_name": "chrisr-ant",
             "commit_date": "2026-11-30T07:41:40Z",
             "subject": "[asan] Drop repeated address checks from __asan_region_is_poisoned (#242408)"
+        },
+        {
+            "hash": "284e93f0d31239a4a7bbb4534eefd843ad1d4cc6",
+            "author_name": "chrisr-ant",
+            "commit_date": "2026-11-29T23:51:32-08:00",
+            "subject": "[asan] Handle free-size-mismatch in __asan_get_report_dealloc_address (#243682)"
+        },
+        {
+            "hash": "dbbc096a3158c1b281efaa3efacc95d9462096e9",
+            "author_name": "chrisr-ant",
+            "commit_date": "2026-11-29T23:53:30-08:00",
+            "subject": "[asan] Complete the report when a stack frame has no valid header (#243684)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
