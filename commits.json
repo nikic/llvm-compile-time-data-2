@@ -326313,6 +326313,48 @@
             "author_name": "Feng Zou",
             "commit_date": "2026-11-25T00:46:22Z",
             "subject": "[X86][SEH] Emit epilog SEH_Push2Regs in PUSH2 order for unwind v3 (#237829)"
+        },
+        {
+            "hash": "96616dff7ba56a0e5ac833c5506a82fca680945d",
+            "author_name": "Alex R\u00f8nne Petersen",
+            "commit_date": "2026-11-30T05:02:34Z",
+            "subject": "[libcxx] fix missing `__get_locale_encoding()` for OpenBSD (#228306)"
+        },
+        {
+            "hash": "f562bf252c5e0aaf5776ab17e1a7f89a444e24fc",
+            "author_name": "Feng Zou",
+            "commit_date": "2026-11-30T05:03:24Z",
+            "subject": "[InlineSpiller] Do not merge or hoist a spill with no original value (#237148)"
+        },
+        {
+            "hash": "4342317591455b130efd206b8027cba5c6e8b96c",
+            "author_name": "Feng Zou",
+            "commit_date": "2026-11-30T05:04:04Z",
+            "subject": "[InlineSpiller] Use a new value number for the COPY range of a fold (#243055)"
+        },
+        {
+            "hash": "5d6a424247d74447649310b202ca206cb33ddfd3",
+            "author_name": "Aochang Liu",
+            "commit_date": "2026-11-30T05:04:44Z",
+            "subject": "[X86] Fix miscompile of srl(xor(y, vecreduce_umax(x)), bw-1) (#244835)"
+        },
+        {
+            "hash": "6ec81188253745943ebe91dc4d0488938622d10a",
+            "author_name": "Ryosuke Niwa",
+            "commit_date": "2026-11-30T05:05:41Z",
+            "subject": "[alpha.webkit.UncountedCallArgsChecker] Crash in printArgument (#210411)"
+        },
+        {
+            "hash": "07f5e6edc7f915b4680970d59751fcbf01cab091",
+            "author_name": "Aayush Sakariya",
+            "commit_date": "2026-11-30T05:06:21Z",
+            "subject": "[InstCombine] Drop poison-generating annotations from call in select-of-zero fold (#245874)"
+        },
+        {
+            "hash": "579f172ca5b590cf0cea3ac67e3e66ec73127666",
+            "author_name": "Sean Clarke",
+            "commit_date": "2026-11-30T05:07:15Z",
+            "subject": "[HashRecognize] Prevent values other than `ComputedValue` from exiting loop (#213080)"
         }
     ],
     "momchil-velikov\/perf\/extra-late-passes-squished": [
