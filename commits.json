@@ -33163,27 +33163,27 @@
             "subject": "LLVM_ENABLE_PROJECTS"
         },
         {
-            "hash": "5a90800e78be538860fb1bed0ac2dff03c002005",
+            "hash": "cf6a04cdde68f81339b16970435e837044100e06",
             "author_name": "Vitaly Buka",
-            "commit_date": "2026-11-29T22:11:51-08:00",
+            "commit_date": "2026-11-29T23:32:00-08:00",
             "subject": "UseAsan"
         },
         {
-            "hash": "cccbfc4d651e080c7c95d68277bb709ab804b608",
+            "hash": "f46addf7676be44c7b89936b4db57d00e15f7b7a",
             "author_name": "Vitaly Buka",
-            "commit_date": "2026-11-29T22:11:52-08:00",
+            "commit_date": "2026-11-29T23:32:00-08:00",
             "subject": "[NFC][asan] Rename QuickCheckForUnpoisonedRegion to FastCheckForUnpoisonedRegion"
         },
         {
-            "hash": "8230879cbced56ba955d51228037bca121a1da3d",
+            "hash": "74bec80a6bfec914a56b81c939a84e0977902ddf",
             "author_name": "Vitaly Buka",
-            "commit_date": "2026-11-29T22:11:52-08:00",
+            "commit_date": "2026-11-29T23:32:00-08:00",
             "subject": "[NFC][asan] Move FastCheckForUnpoisonedRegion to asan_poisoning.h"
         },
         {
-            "hash": "aa62f195c0e1fca983ca31ffcb1bd010c604b2be",
+            "hash": "fa56031df683fa82865bf204f75ea806bd5844ec",
             "author_name": "Vitaly Buka",
-            "commit_date": "2026-11-29T22:11:52-08:00",
+            "commit_date": "2026-11-29T23:32:01-08:00",
             "subject": "[asan] Use FastCheckForUnpoisonedRegion in __asan_loadN\/__asan_storeN"
         }
     ],
@@ -315711,6 +315711,18 @@
             "author_name": "Nikita Popov",
             "commit_date": "2026-11-30T09:11:13+01:00",
             "subject": "[MemoryBuiltins] Clean up strdup handling (NFCI) (#246693)"
+        },
+        {
+            "hash": "967845484832b7fddecf780807cdf7777934d761",
+            "author_name": "Brad Smith",
+            "commit_date": "2026-11-30T03:19:59-05:00",
+            "subject": "[Mips] Fix MSA performORCombine folding a select with a constant arm (#246218)"
+        },
+        {
+            "hash": "fd1eea9257171176335618c5bd4899b6e9d4e590",
+            "author_name": "Christian Sagstetter",
+            "commit_date": "2026-11-30T16:22:51+08:00",
+            "subject": "[RISCV][Docs] Document argument alignment for LP64E (#246955)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
