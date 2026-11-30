@@ -316029,6 +316029,30 @@
             "author_name": "Pawe\u0142 Bylica",
             "commit_date": "2026-11-30T13:53:41Z",
             "subject": "[X86] Add test coverage for #245048 (part 2) (NFC) (#247144)"
+        },
+        {
+            "hash": "eef4c8bc11df5bf989d6a9baf73aeab6d07f1192",
+            "author_name": "Bal\u00e1zs Benics",
+            "commit_date": "2026-11-30T13:59:55Z",
+            "subject": "[analyzer][NFC] Cache the AST-only part of the loop unrolling decision (#246977)"
+        },
+        {
+            "hash": "73316198fdcd9c4022fe0cbcfdf6fb1705d6fcad",
+            "author_name": "Bal\u00e1zs Benics",
+            "commit_date": "2026-11-30T14:04:41Z",
+            "subject": "[analyzer][NFC] Use any_of\/all_of in WebKit PtrTypesSemantics (#246873)"
+        },
+        {
+            "hash": "2000901beb62ae0003135c7e93952abba1be0dfb",
+            "author_name": "Aiden Grossman",
+            "commit_date": "2026-11-30T06:05:53-08:00",
+            "subject": "[LoongArch] Introduce LoongArchCodeGenPassBuilder"
+        },
+        {
+            "hash": "28e8511f3b38e8f937ae427117e2c2a182b7a859",
+            "author_name": "Martin Storsj\u00f6",
+            "commit_date": "2026-11-30T16:11:25+02:00",
+            "subject": "[CMake] Fix LLD detection (#247156)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -345441,6 +345465,20 @@
             "author_name": "steakhal",
             "commit_date": "2026-11-29T11:20:32Z",
             "subject": "[analyzer][NFC] Out-line AnalysisManager::isInCodeFile (#\u200b246960)"
+        }
+    ],
+    "momchil-velikov\/perf\/pre-link-libcall-fold": [
+        {
+            "hash": "0ee7a19a8e9c680ed0c20d824d065f913c01c1c7",
+            "author_name": "Matt Arsenault",
+            "commit_date": "2026-11-25T09:20:49-05:00",
+            "subject": "RuntimeLibcalls: Add alignment to aligned memory helper arguments (#244724)"
+        },
+        {
+            "hash": "7b4a75e253ad5ff161aeefafc7692ac6acc1a9cc",
+            "author_name": "Momchil Velikov",
+            "commit_date": "2026-11-30T12:06:31Z",
+            "subject": "[InlineCost] Expose library call constant folding to inline cost analysis"
         }
     ]
 }
