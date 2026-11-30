@@ -316593,6 +316593,24 @@
             "author_name": "Kazu Hirata",
             "commit_date": "2026-11-30T09:33:39-08:00",
             "subject": "[clang] Remove unused includes (NFC) (#247087)"
+        },
+        {
+            "hash": "0f5f4130a1e418ba571a9e2162245d0e13961329",
+            "author_name": "Teresa Johnson",
+            "commit_date": "2026-11-30T09:36:12-08:00",
+            "subject": "[DebugInfo] Skip ODR uniquing on conflicting DICompositeType sizes (#245268)"
+        },
+        {
+            "hash": "89b5d503297b56c8a6d679bc967592fc6989e3a7",
+            "author_name": "Brad Smith",
+            "commit_date": "2026-11-30T12:40:38-05:00",
+            "subject": "[TTI] Remove getPopcntSupport and use the ctpop cost instead (#246272)"
+        },
+        {
+            "hash": "b60e5709cb79f73ac301bf47d3314299e6b285d4",
+            "author_name": "CarolineConcatto",
+            "commit_date": "2026-11-30T17:42:50Z",
+            "subject": "[Clang][AArch64] Fix immediate range for FP  Multiply-add by indexed \u2026 (#246426)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -346057,6 +346075,20 @@
             "author_name": "Momchil Velikov",
             "commit_date": "2026-11-30T17:10:20Z",
             "subject": "[fixup] Enable libcall folding only for Full LTO pre-link"
+        }
+    ],
+    "osa1\/perf\/fromLoadInst_early_return": [
+        {
+            "hash": "3274c450f7c57be8fa1d5d067cffc96f14e8f1e7",
+            "author_name": "Arseniy Obolenskiy",
+            "commit_date": "2026-11-30T18:21:13+01:00",
+            "subject": "[mlir][SPIR-V] Add SPIRVToLLVM conversion for CL saturating add and sub (#245501)"
+        },
+        {
+            "hash": "56f52ae1f8ac900fe7626853c61796670e198e2e",
+            "author_name": "\u00d6mer Sinan A\u011facan",
+            "commit_date": "2026-11-30T17:35:56Z",
+            "subject": "Optimize early return check order"
         }
     ]
 }
