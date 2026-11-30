@@ -1,0 +1,45 @@
+MESSAGE: Execution of "sudo -u lctt-runner ./build_llvm_project_stage2.sh" failed
+
+STDOUT:
+-- The C compiler identification is Clang 24.0.0
+-- The CXX compiler identification is Clang 24.0.0
+-- The ASM compiler identification is Clang with GNU-like command-line
+-- Found assembler: /tmp/llvm-project-build-stage1/bin/clang
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - failed
+-- Check for working C compiler: /tmp/llvm-project-build-stage1/bin/clang
+-- Check for working C compiler: /tmp/llvm-project-build-stage1/bin/clang - broken
+-- Configuring incomplete, errors occurred!
+
+
+STDERR:
+CMake Error at /usr/share/cmake-4.2/Modules/CMakeTestCCompiler.cmake:67 (message):
+  The C compiler
+
+    "/tmp/llvm-project-build-stage1/bin/clang"
+
+  is not able to compile a simple test program.
+
+  It fails with the following output:
+
+    Change Dir: '/tmp/llvm-project-build-stage2/CMakeFiles/CMakeScratch/TryCompile-a9gPq5'
+    
+    Run Build Command(s): /usr/bin/ninja -v cmTC_0333b
+    [1/2] /tmp/llvm-project-build-stage1/bin/clang    -MD -MT CMakeFiles/cmTC_0333b.dir/testCCompiler.c.o -MF CMakeFiles/cmTC_0333b.dir/testCCompiler.c.o.d -o CMakeFiles/cmTC_0333b.dir/testCCompiler.c.o -c /tmp/llvm-project-build-stage2/CMakeFiles/CMakeScratch/TryCompile-a9gPq5/testCCompiler.c
+    [2/2] : && /tmp/llvm-project-build-stage1/bin/clang   CMakeFiles/cmTC_0333b.dir/testCCompiler.c.o -o cmTC_0333b   && :
+    FAILED: [code=1] cmTC_0333b 
+    : && /tmp/llvm-project-build-stage1/bin/clang   CMakeFiles/cmTC_0333b.dir/testCCompiler.c.o -o cmTC_0333b   && :
+    /usr/bin/x86_64-linux-gnu-ld.bfd: cannot find /tmp/llvm-project-build-stage1/lib/clang/24/lib/x86_64-unknown-linux-gnu/libclang_rt.asan_static.a: No such file or directory
+    /usr/bin/x86_64-linux-gnu-ld.bfd: cannot find /tmp/llvm-project-build-stage1/lib/clang/24/lib/x86_64-unknown-linux-gnu/libclang_rt.asan.a: No such file or directory
+    clang: error: linker command failed with exit code 1 (use -v to see invocation)
+    ninja: build stopped: subcommand failed.
+    
+    
+
+
+
+  CMake will not be able to correctly generate this project.
+Call Stack (most recent call first):
+  CMakeLists.txt:70 (project)
+
+
