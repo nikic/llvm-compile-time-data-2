@@ -1,0 +1,218 @@
+MESSAGE: Execution of "sudo -u lctt-runner ./build_llvm_project_stage2.sh" failed
+
+STDOUT:
+/var/llvm-compile-time-tracker/timeit_launcher.sh /tmp/llvm-project-build-stage1/bin/clang++ -D_GLIBCXX_USE_CXX11_ABI=1 -D_GNU_SOURCE -D__STDC_CONSTANT_MACROS -D__STDC_FORMAT_MACROS -D__STDC_LIMIT_MACROS -I/tmp/llvm-project-build-stage2/projects/compiler-rt/lib/asan -I/var/llvm-compile-time-tracker/llvm-project/compiler-rt/lib/asan -I/tmp/llvm-project-build-stage2/include -I/var/llvm-compile-time-tracker/llvm-project/llvm/include -I/var/llvm-compile-time-tracker/llvm-project/compiler-rt/lib/asan/.. -fPIC -fno-semantic-interposition -fvisibility-inlines-hidden -Werror=date-time -Werror=unguarded-availability-new -Wall -Wextra -Wno-unused-parameter -Wwrite-strings -Wcast-qual -Wmissing-field-initializers -pedantic -Wno-long-long -Wc++98-compat-extra-semi -Wimplicit-fallthrough -Wcovered-switch-default -Wno-noexcept-type -Wnon-virtual-dtor -Wdelete-non-virtual-dtor -Wsuggest-override -Wstring-conversion -Wno-pass-failed -Wmisleading-indentation -Wctad-maybe-unsupported -fdiagnostics-color -ffunction-sections -fdata-sections -Xclang -fno-pch-timestamp -flto=thin -O3 -DNDEBUG -std=c++17 -m64 -O3 -MD -MT projects/compiler-rt/lib/asan/CMakeFiles/RTAsan.x86_64.dir/asan_debugging.cpp.o -MF projects/compiler-rt/lib/asan/CMakeFiles/RTAsan.x86_64.dir/asan_debugging.cpp.o.d -o projects/compiler-rt/lib/asan/CMakeFiles/RTAsan.x86_64.dir/asan_debugging.cpp.o -c /var/llvm-compile-time-tracker/llvm-project/compiler-rt/lib/asan/asan_debugging.cpp
+In file included from /var/llvm-compile-time-tracker/llvm-project/compiler-rt/lib/asan/asan_debugging.cpp:15:
+In file included from /var/llvm-compile-time-tracker/llvm-project/compiler-rt/lib/asan/asan_allocator.h:18:
+In file included from /var/llvm-compile-time-tracker/llvm-project/compiler-rt/lib/asan/asan_interceptors.h:16:
+In file included from /var/llvm-compile-time-tracker/llvm-project/compiler-rt/lib/asan/asan_interceptors_memintrinsics.h:17:
+/var/llvm-compile-time-tracker/llvm-project/compiler-rt/lib/asan/asan_internal.h:24:4: error: "The AddressSanitizer run-time should not be instrumented by AddressSanitizer"
+   24 | #  error \
+      |    ^
+In file included from /var/llvm-compile-time-tracker/llvm-project/compiler-rt/lib/asan/asan_debugging.cpp:16:
+In file included from /var/llvm-compile-time-tracker/llvm-project/compiler-rt/lib/asan/asan_descriptions.h:18:
+/var/llvm-compile-time-tracker/llvm-project/compiler-rt/lib/asan/asan_thread.h:195:8: warning: flexible array members are a C99 feature [-Wc99-extensions]
+  195 |   char start_data_[];
+      |        ^
+1 warning and 1 error generated.
+[120/3380] Building CXX object projects/compiler-rt/lib/asan/CMakeFiles/RTAsan.x86_64.dir/asan_descriptions.cpp.o
+FAILED: [code=1] projects/compiler-rt/lib/asan/CMakeFiles/RTAsan.x86_64.dir/asan_descriptions.cpp.o 
+/var/llvm-compile-time-tracker/timeit_launcher.sh /tmp/llvm-project-build-stage1/bin/clang++ -D_GLIBCXX_USE_CXX11_ABI=1 -D_GNU_SOURCE -D__STDC_CONSTANT_MACROS -D__STDC_FORMAT_MACROS -D__STDC_LIMIT_MACROS -I/tmp/llvm-project-build-stage2/projects/compiler-rt/lib/asan -I/var/llvm-compile-time-tracker/llvm-project/compiler-rt/lib/asan -I/tmp/llvm-project-build-stage2/include -I/var/llvm-compile-time-tracker/llvm-project/llvm/include -I/var/llvm-compile-time-tracker/llvm-project/compiler-rt/lib/asan/.. -fPIC -fno-semantic-interposition -fvisibility-inlines-hidden -Werror=date-time -Werror=unguarded-availability-new -Wall -Wextra -Wno-unused-parameter -Wwrite-strings -Wcast-qual -Wmissing-field-initializers -pedantic -Wno-long-long -Wc++98-compat-extra-semi -Wimplicit-fallthrough -Wcovered-switch-default -Wno-noexcept-type -Wnon-virtual-dtor -Wdelete-non-virtual-dtor -Wsuggest-override -Wstring-conversion -Wno-pass-failed -Wmisleading-indentation -Wctad-maybe-unsupported -fdiagnostics-color -ffunction-sections -fdata-sections -Xclang -fno-pch-timestamp -flto=thin -O3 -DNDEBUG -std=c++17 -m64 -O3 -MD -MT projects/compiler-rt/lib/asan/CMakeFiles/RTAsan.x86_64.dir/asan_descriptions.cpp.o -MF projects/compiler-rt/lib/asan/CMakeFiles/RTAsan.x86_64.dir/asan_descriptions.cpp.o.d -o projects/compiler-rt/lib/asan/CMakeFiles/RTAsan.x86_64.dir/asan_descriptions.cpp.o -c /var/llvm-compile-time-tracker/llvm-project/compiler-rt/lib/asan/asan_descriptions.cpp
+In file included from /var/llvm-compile-time-tracker/llvm-project/compiler-rt/lib/asan/asan_descriptions.cpp:14:
+In file included from /var/llvm-compile-time-tracker/llvm-project/compiler-rt/lib/asan/asan_descriptions.h:17:
+In file included from /var/llvm-compile-time-tracker/llvm-project/compiler-rt/lib/asan/asan_allocator.h:18:
+In file included from /var/llvm-compile-time-tracker/llvm-project/compiler-rt/lib/asan/asan_interceptors.h:16:
+In file included from /var/llvm-compile-time-tracker/llvm-project/compiler-rt/lib/asan/asan_interceptors_memintrinsics.h:17:
+/var/llvm-compile-time-tracker/llvm-project/compiler-rt/lib/asan/asan_internal.h:24:4: error: "The AddressSanitizer run-time should not be instrumented by AddressSanitizer"
+   24 | #  error \
+      |    ^
+In file included from /var/llvm-compile-time-tracker/llvm-project/compiler-rt/lib/asan/asan_descriptions.cpp:14:
+In file included from /var/llvm-compile-time-tracker/llvm-project/compiler-rt/lib/asan/asan_descriptions.h:18:
+/var/llvm-compile-time-tracker/llvm-project/compiler-rt/lib/asan/asan_thread.h:195:8: warning: flexible array members are a C99 feature [-Wc99-extensions]
+  195 |   char start_data_[];
+      |        ^
+1 warning and 1 error generated.
+[121/3380] Building CXX object projects/compiler-rt/lib/asan/CMakeFiles/RTAsan.x86_64.dir/asan_fake_stack.cpp.o
+FAILED: [code=1] projects/compiler-rt/lib/asan/CMakeFiles/RTAsan.x86_64.dir/asan_fake_stack.cpp.o 
+/var/llvm-compile-time-tracker/timeit_launcher.sh /tmp/llvm-project-build-stage1/bin/clang++ -D_GLIBCXX_USE_CXX11_ABI=1 -D_GNU_SOURCE -D__STDC_CONSTANT_MACROS -D__STDC_FORMAT_MACROS -D__STDC_LIMIT_MACROS -I/tmp/llvm-project-build-stage2/projects/compiler-rt/lib/asan -I/var/llvm-compile-time-tracker/llvm-project/compiler-rt/lib/asan -I/tmp/llvm-project-build-stage2/include -I/var/llvm-compile-time-tracker/llvm-project/llvm/include -I/var/llvm-compile-time-tracker/llvm-project/compiler-rt/lib/asan/.. -fPIC -fno-semantic-interposition -fvisibility-inlines-hidden -Werror=date-time -Werror=unguarded-availability-new -Wall -Wextra -Wno-unused-parameter -Wwrite-strings -Wcast-qual -Wmissing-field-initializers -pedantic -Wno-long-long -Wc++98-compat-extra-semi -Wimplicit-fallthrough -Wcovered-switch-default -Wno-noexcept-type -Wnon-virtual-dtor -Wdelete-non-virtual-dtor -Wsuggest-override -Wstring-conversion -Wno-pass-failed -Wmisleading-indentation -Wctad-maybe-unsupported -fdiagnostics-color -ffunction-sections -fdata-sections -Xclang -fno-pch-timestamp -flto=thin -O3 -DNDEBUG -std=c++17 -m64 -O3 -MD -MT projects/compiler-rt/lib/asan/CMakeFiles/RTAsan.x86_64.dir/asan_fake_stack.cpp.o -MF projects/compiler-rt/lib/asan/CMakeFiles/RTAsan.x86_64.dir/asan_fake_stack.cpp.o.d -o projects/compiler-rt/lib/asan/CMakeFiles/RTAsan.x86_64.dir/asan_fake_stack.cpp.o -c /var/llvm-compile-time-tracker/llvm-project/compiler-rt/lib/asan/asan_fake_stack.cpp
+In file included from /var/llvm-compile-time-tracker/llvm-project/compiler-rt/lib/asan/asan_fake_stack.cpp:14:
+In file included from /var/llvm-compile-time-tracker/llvm-project/compiler-rt/lib/asan/asan_allocator.h:18:
+In file included from /var/llvm-compile-time-tracker/llvm-project/compiler-rt/lib/asan/asan_interceptors.h:16:
+In file included from /var/llvm-compile-time-tracker/llvm-project/compiler-rt/lib/asan/asan_interceptors_memintrinsics.h:17:
+/var/llvm-compile-time-tracker/llvm-project/compiler-rt/lib/asan/asan_internal.h:24:4: error: "The AddressSanitizer run-time should not be instrumented by AddressSanitizer"
+   24 | #  error \
+      |    ^
+In file included from /var/llvm-compile-time-tracker/llvm-project/compiler-rt/lib/asan/asan_fake_stack.cpp:16:
+/var/llvm-compile-time-tracker/llvm-project/compiler-rt/lib/asan/asan_thread.h:195:8: warning: flexible array members are a C99 feature [-Wc99-extensions]
+  195 |   char start_data_[];
+      |        ^
+1 warning and 1 error generated.
+[122/3380] Building CXX object projects/compiler-rt/lib/ubsan/CMakeFiles/RTUbsan.x86_64.dir/ubsan_diag.cpp.o
+[123/3380] Building CXX object projects/compiler-rt/lib/asan/CMakeFiles/RTAsan.x86_64.dir/asan_errors.cpp.o
+FAILED: [code=1] projects/compiler-rt/lib/asan/CMakeFiles/RTAsan.x86_64.dir/asan_errors.cpp.o 
+/var/llvm-compile-time-tracker/timeit_launcher.sh /tmp/llvm-project-build-stage1/bin/clang++ -D_GLIBCXX_USE_CXX11_ABI=1 -D_GNU_SOURCE -D__STDC_CONSTANT_MACROS -D__STDC_FORMAT_MACROS -D__STDC_LIMIT_MACROS -I/tmp/llvm-project-build-stage2/projects/compiler-rt/lib/asan -I/var/llvm-compile-time-tracker/llvm-project/compiler-rt/lib/asan -I/tmp/llvm-project-build-stage2/include -I/var/llvm-compile-time-tracker/llvm-project/llvm/include -I/var/llvm-compile-time-tracker/llvm-project/compiler-rt/lib/asan/.. -fPIC -fno-semantic-interposition -fvisibility-inlines-hidden -Werror=date-time -Werror=unguarded-availability-new -Wall -Wextra -Wno-unused-parameter -Wwrite-strings -Wcast-qual -Wmissing-field-initializers -pedantic -Wno-long-long -Wc++98-compat-extra-semi -Wimplicit-fallthrough -Wcovered-switch-default -Wno-noexcept-type -Wnon-virtual-dtor -Wdelete-non-virtual-dtor -Wsuggest-override -Wstring-conversion -Wno-pass-failed -Wmisleading-indentation -Wctad-maybe-unsupported -fdiagnostics-color -ffunction-sections -fdata-sections -Xclang -fno-pch-timestamp -flto=thin -O3 -DNDEBUG -std=c++17 -m64 -O3 -MD -MT projects/compiler-rt/lib/asan/CMakeFiles/RTAsan.x86_64.dir/asan_errors.cpp.o -MF projects/compiler-rt/lib/asan/CMakeFiles/RTAsan.x86_64.dir/asan_errors.cpp.o.d -o projects/compiler-rt/lib/asan/CMakeFiles/RTAsan.x86_64.dir/asan_errors.cpp.o -c /var/llvm-compile-time-tracker/llvm-project/compiler-rt/lib/asan/asan_errors.cpp
+In file included from /var/llvm-compile-time-tracker/llvm-project/compiler-rt/lib/asan/asan_errors.cpp:14:
+In file included from /var/llvm-compile-time-tracker/llvm-project/compiler-rt/lib/asan/asan_errors.h:16:
+In file included from /var/llvm-compile-time-tracker/llvm-project/compiler-rt/lib/asan/asan_descriptions.h:17:
+In file included from /var/llvm-compile-time-tracker/llvm-project/compiler-rt/lib/asan/asan_allocator.h:18:
+In file included from /var/llvm-compile-time-tracker/llvm-project/compiler-rt/lib/asan/asan_interceptors.h:16:
+In file included from /var/llvm-compile-time-tracker/llvm-project/compiler-rt/lib/asan/asan_interceptors_memintrinsics.h:17:
+/var/llvm-compile-time-tracker/llvm-project/compiler-rt/lib/asan/asan_internal.h:24:4: error: "The AddressSanitizer run-time should not be instrumented by AddressSanitizer"
+   24 | #  error \
+      |    ^
+In file included from /var/llvm-compile-time-tracker/llvm-project/compiler-rt/lib/asan/asan_errors.cpp:14:
+In file included from /var/llvm-compile-time-tracker/llvm-project/compiler-rt/lib/asan/asan_errors.h:16:
+In file included from /var/llvm-compile-time-tracker/llvm-project/compiler-rt/lib/asan/asan_descriptions.h:18:
+/var/llvm-compile-time-tracker/llvm-project/compiler-rt/lib/asan/asan_thread.h:195:8: warning: flexible array members are a C99 feature [-Wc99-extensions]
+  195 |   char start_data_[];
+      |        ^
+1 warning and 1 error generated.
+[124/3380] Building CXX object projects/compiler-rt/lib/asan/CMakeFiles/RTAsan.x86_64.dir/asan_flags.cpp.o
+FAILED: [code=1] projects/compiler-rt/lib/asan/CMakeFiles/RTAsan.x86_64.dir/asan_flags.cpp.o 
+/var/llvm-compile-time-tracker/timeit_launcher.sh /tmp/llvm-project-build-stage1/bin/clang++ -D_GLIBCXX_USE_CXX11_ABI=1 -D_GNU_SOURCE -D__STDC_CONSTANT_MACROS -D__STDC_FORMAT_MACROS -D__STDC_LIMIT_MACROS -I/tmp/llvm-project-build-stage2/projects/compiler-rt/lib/asan -I/var/llvm-compile-time-tracker/llvm-project/compiler-rt/lib/asan -I/tmp/llvm-project-build-stage2/include -I/var/llvm-compile-time-tracker/llvm-project/llvm/include -I/var/llvm-compile-time-tracker/llvm-project/compiler-rt/lib/asan/.. -fPIC -fno-semantic-interposition -fvisibility-inlines-hidden -Werror=date-time -Werror=unguarded-availability-new -Wall -Wextra -Wno-unused-parameter -Wwrite-strings -Wcast-qual -Wmissing-field-initializers -pedantic -Wno-long-long -Wc++98-compat-extra-semi -Wimplicit-fallthrough -Wcovered-switch-default -Wno-noexcept-type -Wnon-virtual-dtor -Wdelete-non-virtual-dtor -Wsuggest-override -Wstring-conversion -Wno-pass-failed -Wmisleading-indentation -Wctad-maybe-unsupported -fdiagnostics-color -ffunction-sections -fdata-sections -Xclang -fno-pch-timestamp -flto=thin -O3 -DNDEBUG -std=c++17 -m64 -O3 -MD -MT projects/compiler-rt/lib/asan/CMakeFiles/RTAsan.x86_64.dir/asan_flags.cpp.o -MF projects/compiler-rt/lib/asan/CMakeFiles/RTAsan.x86_64.dir/asan_flags.cpp.o.d -o projects/compiler-rt/lib/asan/CMakeFiles/RTAsan.x86_64.dir/asan_flags.cpp.o -c /var/llvm-compile-time-tracker/llvm-project/compiler-rt/lib/asan/asan_flags.cpp
+In file included from /var/llvm-compile-time-tracker/llvm-project/compiler-rt/lib/asan/asan_flags.cpp:18:
+In file included from /var/llvm-compile-time-tracker/llvm-project/compiler-rt/lib/asan/asan_stack.h:18:
+In file included from /var/llvm-compile-time-tracker/llvm-project/compiler-rt/lib/asan/asan_thread.h:17:
+In file included from /var/llvm-compile-time-tracker/llvm-project/compiler-rt/lib/asan/asan_allocator.h:18:
+In file included from /var/llvm-compile-time-tracker/llvm-project/compiler-rt/lib/asan/asan_interceptors.h:16:
+In file included from /var/llvm-compile-time-tracker/llvm-project/compiler-rt/lib/asan/asan_interceptors_memintrinsics.h:17:
+/var/llvm-compile-time-tracker/llvm-project/compiler-rt/lib/asan/asan_internal.h:24:4: error: "The AddressSanitizer run-time should not be instrumented by AddressSanitizer"
+   24 | #  error \
+      |    ^
+In file included from /var/llvm-compile-time-tracker/llvm-project/compiler-rt/lib/asan/asan_flags.cpp:18:
+In file included from /var/llvm-compile-time-tracker/llvm-project/compiler-rt/lib/asan/asan_stack.h:18:
+/var/llvm-compile-time-tracker/llvm-project/compiler-rt/lib/asan/asan_thread.h:195:8: warning: flexible array members are a C99 feature [-Wc99-extensions]
+  195 |   char start_data_[];
+      |        ^
+1 warning and 1 error generated.
+[125/3380] Building CXX object projects/compiler-rt/lib/asan/CMakeFiles/RTAsan.x86_64.dir/asan_globals.cpp.o
+FAILED: [code=1] projects/compiler-rt/lib/asan/CMakeFiles/RTAsan.x86_64.dir/asan_globals.cpp.o 
+/var/llvm-compile-time-tracker/timeit_launcher.sh /tmp/llvm-project-build-stage1/bin/clang++ -D_GLIBCXX_USE_CXX11_ABI=1 -D_GNU_SOURCE -D__STDC_CONSTANT_MACROS -D__STDC_FORMAT_MACROS -D__STDC_LIMIT_MACROS -I/tmp/llvm-project-build-stage2/projects/compiler-rt/lib/asan -I/var/llvm-compile-time-tracker/llvm-project/compiler-rt/lib/asan -I/tmp/llvm-project-build-stage2/include -I/var/llvm-compile-time-tracker/llvm-project/llvm/include -I/var/llvm-compile-time-tracker/llvm-project/compiler-rt/lib/asan/.. -fPIC -fno-semantic-interposition -fvisibility-inlines-hidden -Werror=date-time -Werror=unguarded-availability-new -Wall -Wextra -Wno-unused-parameter -Wwrite-strings -Wcast-qual -Wmissing-field-initializers -pedantic -Wno-long-long -Wc++98-compat-extra-semi -Wimplicit-fallthrough -Wcovered-switch-default -Wno-noexcept-type -Wnon-virtual-dtor -Wdelete-non-virtual-dtor -Wsuggest-override -Wstring-conversion -Wno-pass-failed -Wmisleading-indentation -Wctad-maybe-unsupported -fdiagnostics-color -ffunction-sections -fdata-sections -Xclang -fno-pch-timestamp -flto=thin -O3 -DNDEBUG -std=c++17 -m64 -O3 -MD -MT projects/compiler-rt/lib/asan/CMakeFiles/RTAsan.x86_64.dir/asan_globals.cpp.o -MF projects/compiler-rt/lib/asan/CMakeFiles/RTAsan.x86_64.dir/asan_globals.cpp.o.d -o projects/compiler-rt/lib/asan/CMakeFiles/RTAsan.x86_64.dir/asan_globals.cpp.o -c /var/llvm-compile-time-tracker/llvm-project/compiler-rt/lib/asan/asan_globals.cpp
+In file included from /var/llvm-compile-time-tracker/llvm-project/compiler-rt/lib/asan/asan_globals.cpp:14:
+In file included from /var/llvm-compile-time-tracker/llvm-project/compiler-rt/lib/asan/asan_interceptors.h:16:
+In file included from /var/llvm-compile-time-tracker/llvm-project/compiler-rt/lib/asan/asan_interceptors_memintrinsics.h:17:
+/var/llvm-compile-time-tracker/llvm-project/compiler-rt/lib/asan/asan_internal.h:24:4: error: "The AddressSanitizer run-time should not be instrumented by AddressSanitizer"
+   24 | #  error \
+      |    ^
+In file included from /var/llvm-compile-time-tracker/llvm-project/compiler-rt/lib/asan/asan_globals.cpp:18:
+In file included from /var/llvm-compile-time-tracker/llvm-project/compiler-rt/lib/asan/asan_report.h:19:
+/var/llvm-compile-time-tracker/llvm-project/compiler-rt/lib/asan/asan_thread.h:195:8: warning: flexible array members are a C99 feature [-Wc99-extensions]
+  195 |   char start_data_[];
+      |        ^
+1 warning and 1 error generated.
+[126/3380] Building CXX object projects/compiler-rt/lib/asan/CMakeFiles/RTAsan.x86_64.dir/asan_interceptors_memintrinsics.cpp.o
+FAILED: [code=1] projects/compiler-rt/lib/asan/CMakeFiles/RTAsan.x86_64.dir/asan_interceptors_memintrinsics.cpp.o 
+/var/llvm-compile-time-tracker/timeit_launcher.sh /tmp/llvm-project-build-stage1/bin/clang++ -D_GLIBCXX_USE_CXX11_ABI=1 -D_GNU_SOURCE -D__STDC_CONSTANT_MACROS -D__STDC_FORMAT_MACROS -D__STDC_LIMIT_MACROS -I/tmp/llvm-project-build-stage2/projects/compiler-rt/lib/asan -I/var/llvm-compile-time-tracker/llvm-project/compiler-rt/lib/asan -I/tmp/llvm-project-build-stage2/include -I/var/llvm-compile-time-tracker/llvm-project/llvm/include -I/var/llvm-compile-time-tracker/llvm-project/compiler-rt/lib/asan/.. -fPIC -fno-semantic-interposition -fvisibility-inlines-hidden -Werror=date-time -Werror=unguarded-availability-new -Wall -Wextra -Wno-unused-parameter -Wwrite-strings -Wcast-qual -Wmissing-field-initializers -pedantic -Wno-long-long -Wc++98-compat-extra-semi -Wimplicit-fallthrough -Wcovered-switch-default -Wno-noexcept-type -Wnon-virtual-dtor -Wdelete-non-virtual-dtor -Wsuggest-override -Wstring-conversion -Wno-pass-failed -Wmisleading-indentation -Wctad-maybe-unsupported -fdiagnostics-color -ffunction-sections -fdata-sections -Xclang -fno-pch-timestamp -flto=thin -O3 -DNDEBUG -std=c++17 -m64 -O3 -MD -MT projects/compiler-rt/lib/asan/CMakeFiles/RTAsan.x86_64.dir/asan_interceptors_memintrinsics.cpp.o -MF projects/compiler-rt/lib/asan/CMakeFiles/RTAsan.x86_64.dir/asan_interceptors_memintrinsics.cpp.o.d -o projects/compiler-rt/lib/asan/CMakeFiles/RTAsan.x86_64.dir/asan_interceptors_memintrinsics.cpp.o -c /var/llvm-compile-time-tracker/llvm-project/compiler-rt/lib/asan/asan_interceptors_memintrinsics.cpp
+In file included from /var/llvm-compile-time-tracker/llvm-project/compiler-rt/lib/asan/asan_interceptors_memintrinsics.cpp:16:
+In file included from /var/llvm-compile-time-tracker/llvm-project/compiler-rt/lib/asan/asan_interceptors_memintrinsics.h:17:
+/var/llvm-compile-time-tracker/llvm-project/compiler-rt/lib/asan/asan_internal.h:24:4: error: "The AddressSanitizer run-time should not be instrumented by AddressSanitizer"
+   24 | #  error \
+      |    ^
+In file included from /var/llvm-compile-time-tracker/llvm-project/compiler-rt/lib/asan/asan_interceptors_memintrinsics.cpp:19:
+In file included from /var/llvm-compile-time-tracker/llvm-project/compiler-rt/lib/asan/asan_report.h:19:
+/var/llvm-compile-time-tracker/llvm-project/compiler-rt/lib/asan/asan_thread.h:195:8: warning: flexible array members are a C99 feature [-Wc99-extensions]
+  195 |   char start_data_[];
+      |        ^
+1 warning and 1 error generated.
+[127/3380] Building CXX object projects/compiler-rt/lib/asan/CMakeFiles/RTAsan.x86_64.dir/asan_linux.cpp.o
+FAILED: [code=1] projects/compiler-rt/lib/asan/CMakeFiles/RTAsan.x86_64.dir/asan_linux.cpp.o 
+/var/llvm-compile-time-tracker/timeit_launcher.sh /tmp/llvm-project-build-stage1/bin/clang++ -D_GLIBCXX_USE_CXX11_ABI=1 -D_GNU_SOURCE -D__STDC_CONSTANT_MACROS -D__STDC_FORMAT_MACROS -D__STDC_LIMIT_MACROS -I/tmp/llvm-project-build-stage2/projects/compiler-rt/lib/asan -I/var/llvm-compile-time-tracker/llvm-project/compiler-rt/lib/asan -I/tmp/llvm-project-build-stage2/include -I/var/llvm-compile-time-tracker/llvm-project/llvm/include -I/var/llvm-compile-time-tracker/llvm-project/compiler-rt/lib/asan/.. -fPIC -fno-semantic-interposition -fvisibility-inlines-hidden -Werror=date-time -Werror=unguarded-availability-new -Wall -Wextra -Wno-unused-parameter -Wwrite-strings -Wcast-qual -Wmissing-field-initializers -pedantic -Wno-long-long -Wc++98-compat-extra-semi -Wimplicit-fallthrough -Wcovered-switch-default -Wno-noexcept-type -Wnon-virtual-dtor -Wdelete-non-virtual-dtor -Wsuggest-override -Wstring-conversion -Wno-pass-failed -Wmisleading-indentation -Wctad-maybe-unsupported -fdiagnostics-color -ffunction-sections -fdata-sections -Xclang -fno-pch-timestamp -flto=thin -O3 -DNDEBUG -std=c++17 -m64 -O3 -MD -MT projects/compiler-rt/lib/asan/CMakeFiles/RTAsan.x86_64.dir/asan_linux.cpp.o -MF projects/compiler-rt/lib/asan/CMakeFiles/RTAsan.x86_64.dir/asan_linux.cpp.o.d -o projects/compiler-rt/lib/asan/CMakeFiles/RTAsan.x86_64.dir/asan_linux.cpp.o -c /var/llvm-compile-time-tracker/llvm-project/compiler-rt/lib/asan/asan_linux.cpp
+In file included from /var/llvm-compile-time-tracker/llvm-project/compiler-rt/lib/asan/asan_linux.cpp:37:
+In file included from /var/llvm-compile-time-tracker/llvm-project/compiler-rt/lib/asan/asan_interceptors.h:16:
+In file included from /var/llvm-compile-time-tracker/llvm-project/compiler-rt/lib/asan/asan_interceptors_memintrinsics.h:17:
+/var/llvm-compile-time-tracker/llvm-project/compiler-rt/lib/asan/asan_internal.h:24:4: error: "The AddressSanitizer run-time should not be instrumented by AddressSanitizer"
+   24 | #  error \
+      |    ^
+In file included from /var/llvm-compile-time-tracker/llvm-project/compiler-rt/lib/asan/asan_linux.cpp:40:
+/var/llvm-compile-time-tracker/llvm-project/compiler-rt/lib/asan/asan_thread.h:195:8: warning: flexible array members are a C99 feature [-Wc99-extensions]
+  195 |   char start_data_[];
+      |        ^
+1 warning and 1 error generated.
+[128/3380] Building CXX object projects/compiler-rt/lib/ubsan/CMakeFiles/RTUbsan.x86_64.dir/ubsan_handlers.cpp.o
+In file included from /var/llvm-compile-time-tracker/llvm-project/compiler-rt/lib/ubsan/ubsan_handlers.cpp:15:
+/var/llvm-compile-time-tracker/llvm-project/compiler-rt/lib/ubsan/ubsan_handlers.h:105:32: warning: passing no argument for the '...' parameter of a variadic macro is a C++20 extension [-Wvariadic-macro-arguments-omitted]
+  105 | RECOVERABLE(local_out_of_bounds)
+      |                                ^
+/var/llvm-compile-time-tracker/llvm-project/compiler-rt/lib/ubsan/ubsan_handlers.h:30:9: note: macro 'RECOVERABLE' defined here
+   30 | #define RECOVERABLE(checkname, ...) \
+      |         ^
+1 warning generated.
+[129/3380] Building CXX object projects/compiler-rt/lib/lsan/CMakeFiles/RTLSanCommon.x86_64.dir/lsan_common.cpp.o
+[130/3380] Building CXX object lib/Demangle/CMakeFiles/LLVMDemangle.dir/ItaniumDemangle.cpp.o
+[131/3380] Building CXX object lib/Support/CMakeFiles/LLVMSupport.dir/cmake_pch.hxx.pch
+[132/3380] Building CXX object projects/compiler-rt/lib/asan/CMakeFiles/RTAsan.x86_64.dir/asan_interceptors.cpp.o
+FAILED: [code=1] projects/compiler-rt/lib/asan/CMakeFiles/RTAsan.x86_64.dir/asan_interceptors.cpp.o 
+/var/llvm-compile-time-tracker/timeit_launcher.sh /tmp/llvm-project-build-stage1/bin/clang++ -D_GLIBCXX_USE_CXX11_ABI=1 -D_GNU_SOURCE -D__STDC_CONSTANT_MACROS -D__STDC_FORMAT_MACROS -D__STDC_LIMIT_MACROS -I/tmp/llvm-project-build-stage2/projects/compiler-rt/lib/asan -I/var/llvm-compile-time-tracker/llvm-project/compiler-rt/lib/asan -I/tmp/llvm-project-build-stage2/include -I/var/llvm-compile-time-tracker/llvm-project/llvm/include -I/var/llvm-compile-time-tracker/llvm-project/compiler-rt/lib/asan/.. -fPIC -fno-semantic-interposition -fvisibility-inlines-hidden -Werror=date-time -Werror=unguarded-availability-new -Wall -Wextra -Wno-unused-parameter -Wwrite-strings -Wcast-qual -Wmissing-field-initializers -pedantic -Wno-long-long -Wc++98-compat-extra-semi -Wimplicit-fallthrough -Wcovered-switch-default -Wno-noexcept-type -Wnon-virtual-dtor -Wdelete-non-virtual-dtor -Wsuggest-override -Wstring-conversion -Wno-pass-failed -Wmisleading-indentation -Wctad-maybe-unsupported -fdiagnostics-color -ffunction-sections -fdata-sections -Xclang -fno-pch-timestamp -flto=thin -O3 -DNDEBUG -std=c++17 -m64 -O3 -MD -MT projects/compiler-rt/lib/asan/CMakeFiles/RTAsan.x86_64.dir/asan_interceptors.cpp.o -MF projects/compiler-rt/lib/asan/CMakeFiles/RTAsan.x86_64.dir/asan_interceptors.cpp.o.d -o projects/compiler-rt/lib/asan/CMakeFiles/RTAsan.x86_64.dir/asan_interceptors.cpp.o -c /var/llvm-compile-time-tracker/llvm-project/compiler-rt/lib/asan/asan_interceptors.cpp
+In file included from /var/llvm-compile-time-tracker/llvm-project/compiler-rt/lib/asan/asan_interceptors.cpp:14:
+In file included from /var/llvm-compile-time-tracker/llvm-project/compiler-rt/lib/asan/asan_interceptors.h:16:
+In file included from /var/llvm-compile-time-tracker/llvm-project/compiler-rt/lib/asan/asan_interceptors_memintrinsics.h:17:
+/var/llvm-compile-time-tracker/llvm-project/compiler-rt/lib/asan/asan_internal.h:24:4: error: "The AddressSanitizer run-time should not be instrumented by AddressSanitizer"
+   24 | #  error \
+      |    ^
+In file included from /var/llvm-compile-time-tracker/llvm-project/compiler-rt/lib/asan/asan_interceptors.cpp:20:
+In file included from /var/llvm-compile-time-tracker/llvm-project/compiler-rt/lib/asan/asan_report.h:19:
+/var/llvm-compile-time-tracker/llvm-project/compiler-rt/lib/asan/asan_thread.h:195:8: warning: flexible array members are a C99 feature [-Wc99-extensions]
+  195 |   char start_data_[];
+      |        ^
+In file included from /var/llvm-compile-time-tracker/llvm-project/compiler-rt/lib/asan/asan_interceptors.cpp:273:
+/var/llvm-compile-time-tracker/llvm-project/compiler-rt/lib/asan/../sanitizer_common/sanitizer_common_interceptors.inc:6774:15: warning: use of GNU statement expression extension from macro expansion [-Wgnu-statement-expression-from-macro-expansion]
+ 6774 |   void *res = COMMON_INTERCEPTOR_DLOPEN(filename, flag);
+      |               ^
+/var/llvm-compile-time-tracker/llvm-project/compiler-rt/lib/asan/asan_interceptors.cpp:163:6: note: expanded from macro 'COMMON_INTERCEPTOR_DLOPEN'
+  163 |     ({                                              \
+      |      ^
+In file included from /var/llvm-compile-time-tracker/llvm-project/compiler-rt/lib/asan/asan_interceptors.cpp:273:
+/var/llvm-compile-time-tracker/llvm-project/compiler-rt/lib/asan/../sanitizer_common/sanitizer_common_interceptors.inc:7568:58: warning: token pasting of ',' and '__VA_ARGS__' is a GNU extension [-Wgnu-zero-variadic-macro-arguments]
+ 7568 |     COMMON_INTERCEPTOR_ENTER(ctx, strxfrm, dest, src, len, ##__VA_ARGS__); \
+      |                                                          ^
+/var/llvm-compile-time-tracker/llvm-project/compiler-rt/lib/asan/../sanitizer_common/sanitizer_common_interceptors.inc:7571:46: warning: token pasting of ',' and '__VA_ARGS__' is a GNU extension [-Wgnu-zero-variadic-macro-arguments]
+ 7571 |     SIZE_T res = REAL(strxfrm)(dest, src, len, ##__VA_ARGS__);             \
+      |                                              ^
+/var/llvm-compile-time-tracker/llvm-project/compiler-rt/lib/asan/../sanitizer_common/sanitizer_common_interceptors.inc:7568:60: warning: token pasting of ',' and '__VA_ARGS__' is a GNU extension [-Wgnu-zero-variadic-macro-arguments]
+ 7568 |     COMMON_INTERCEPTOR_ENTER(ctx, strxfrm, dest, src, len, ##__VA_ARGS__); \
+      |                                                            ^
+/var/llvm-compile-time-tracker/llvm-project/compiler-rt/lib/asan/../sanitizer_common/sanitizer_common_interceptors.inc:7571:48: warning: token pasting of ',' and '__VA_ARGS__' is a GNU extension [-Wgnu-zero-variadic-macro-arguments]
+ 7571 |     SIZE_T res = REAL(strxfrm)(dest, src, len, ##__VA_ARGS__);             \
+      |                                                ^
+/var/llvm-compile-time-tracker/llvm-project/compiler-rt/lib/asan/../sanitizer_common/sanitizer_common_interceptors.inc:7568:60: warning: token pasting of ',' and '__VA_ARGS__' is a GNU extension [-Wgnu-zero-variadic-macro-arguments]
+ 7568 |     COMMON_INTERCEPTOR_ENTER(ctx, strxfrm, dest, src, len, ##__VA_ARGS__); \
+      |                                                            ^
+/var/llvm-compile-time-tracker/llvm-project/compiler-rt/lib/asan/../sanitizer_common/sanitizer_common_interceptors.inc:7571:48: warning: token pasting of ',' and '__VA_ARGS__' is a GNU extension [-Wgnu-zero-variadic-macro-arguments]
+ 7571 |     SIZE_T res = REAL(strxfrm)(dest, src, len, ##__VA_ARGS__);             \
+      |                                                ^
+/var/llvm-compile-time-tracker/llvm-project/compiler-rt/lib/asan/../sanitizer_common/sanitizer_common_interceptors.inc:7568:58: warning: token pasting of ',' and '__VA_ARGS__' is a GNU extension [-Wgnu-zero-variadic-macro-arguments]
+ 7568 |     COMMON_INTERCEPTOR_ENTER(ctx, strxfrm, dest, src, len, ##__VA_ARGS__); \
+      |                                                          ^
+/var/llvm-compile-time-tracker/llvm-project/compiler-rt/lib/asan/../sanitizer_common/sanitizer_common_interceptors.inc:7571:46: warning: token pasting of ',' and '__VA_ARGS__' is a GNU extension [-Wgnu-zero-variadic-macro-arguments]
+ 7571 |     SIZE_T res = REAL(strxfrm)(dest, src, len, ##__VA_ARGS__);             \
+      |                                              ^
+/var/llvm-compile-time-tracker/llvm-project/compiler-rt/lib/asan/../sanitizer_common/sanitizer_common_interceptors.inc:7568:60: warning: token pasting of ',' and '__VA_ARGS__' is a GNU extension [-Wgnu-zero-variadic-macro-arguments]
+ 7568 |     COMMON_INTERCEPTOR_ENTER(ctx, strxfrm, dest, src, len, ##__VA_ARGS__); \
+      |                                                            ^
+/var/llvm-compile-time-tracker/llvm-project/compiler-rt/lib/asan/../sanitizer_common/sanitizer_common_interceptors.inc:7571:48: warning: token pasting of ',' and '__VA_ARGS__' is a GNU extension [-Wgnu-zero-variadic-macro-arguments]
+ 7571 |     SIZE_T res = REAL(strxfrm)(dest, src, len, ##__VA_ARGS__);             \
+      |                                                ^
+/var/llvm-compile-time-tracker/llvm-project/compiler-rt/lib/asan/../sanitizer_common/sanitizer_common_interceptors.inc:7568:60: warning: token pasting of ',' and '__VA_ARGS__' is a GNU extension [-Wgnu-zero-variadic-macro-arguments]
+ 7568 |     COMMON_INTERCEPTOR_ENTER(ctx, strxfrm, dest, src, len, ##__VA_ARGS__); \
+      |                                                            ^
+/var/llvm-compile-time-tracker/llvm-project/compiler-rt/lib/asan/../sanitizer_common/sanitizer_common_interceptors.inc:7571:48: warning: token pasting of ',' and '__VA_ARGS__' is a GNU extension [-Wgnu-zero-variadic-macro-arguments]
+ 7571 |     SIZE_T res = REAL(strxfrm)(dest, src, len, ##__VA_ARGS__);             \
+      |                                                ^
+14 warnings and 1 error generated.
+ninja: build stopped: subcommand failed.
+
+
+STDERR:
+CMake Warning at CMakeLists.txt:232 (message):
+  Using LLVM_ENABLE_PROJECTS=compiler-rt is deprecated now, and will become a
+  fatal error in a future release.  Please use
+  -DLLVM_ENABLE_RUNTIMES=compiler-rt or see the instructions at
+  https://compiler-rt.llvm.org/ for building the runtimes.
+
+
+CMake Deprecation Warning at /var/llvm-compile-time-tracker/llvm-project/clang/CMakeLists.txt:542 (message):
+  'CLANG_ENABLE_ARCMT' is deprecated as ARCMigrate has been removed from
+  Clang.  Please use 'CLANG_ENABLE_OBJC_REWRITER' instead to enable or
+  disable the Objective-C rewriter.
+
+
