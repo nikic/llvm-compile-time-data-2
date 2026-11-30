@@ -33157,33 +33157,33 @@
             "subject": "[lld][AMDGPU] Remove r600 bitcode handling (#246822)"
         },
         {
-            "hash": "3bf6eb14b0578ec289037bde391f484c4a9914d4",
+            "hash": "3716d2b61c70f8fdd57440aacf748a374736482a",
             "author_name": "Vitaly Buka",
-            "commit_date": "2026-11-29T18:54:19-08:00",
+            "commit_date": "2026-11-29T21:25:30-08:00",
             "subject": "LLVM_ENABLE_PROJECTS"
         },
         {
-            "hash": "6dfabae107b1c4e47b528b09304b948775707f98",
+            "hash": "00448e9cb8d95f1874184db6a3abf7cc4a9d4694",
             "author_name": "Vitaly Buka",
-            "commit_date": "2026-11-29T18:54:19-08:00",
+            "commit_date": "2026-11-29T21:25:30-08:00",
             "subject": "UseAsan"
         },
         {
-            "hash": "4cabb38e0e4c46d6e5d571b6f53ca20e91714e21",
+            "hash": "49fcdf621eb27462356b69c573fb7ef85e38db1e",
             "author_name": "Vitaly Buka",
-            "commit_date": "2026-11-29T18:54:20-08:00",
+            "commit_date": "2026-11-29T21:25:30-08:00",
             "subject": "[NFC][asan] Rename QuickCheckForUnpoisonedRegion to FastCheckForUnpoisonedRegion"
         },
         {
-            "hash": "f55d00c5095da4a2d03a19f3a412ae461fc9d1db",
+            "hash": "6ce3403b967cc2a16c78fb489c6580f829f70b7b",
             "author_name": "Vitaly Buka",
-            "commit_date": "2026-11-29T18:54:20-08:00",
+            "commit_date": "2026-11-29T21:25:30-08:00",
             "subject": "[NFC][asan] Move FastCheckForUnpoisonedRegion to asan_poisoning.h"
         },
         {
-            "hash": "2adac599f6fd268580fe7b84ed2c97d46f8bb9a0",
+            "hash": "031c786ab440a0977684500e181446f9393ddaf4",
             "author_name": "Vitaly Buka",
-            "commit_date": "2026-11-29T18:54:20-08:00",
+            "commit_date": "2026-11-29T21:25:31-08:00",
             "subject": "[asan] Use FastCheckForUnpoisonedRegion in __asan_loadN\/__asan_storeN"
         }
     ],
@@ -315591,6 +315591,12 @@
             "author_name": "Pedro Lobo",
             "commit_date": "2026-11-30T05:15:10Z",
             "subject": "[TTI] Cost `bitinsert` and `bitextract` by their lowering (#242516)"
+        },
+        {
+            "hash": "eb1a6681fe3f4ab3541f7627bcf304eb6a0548e1",
+            "author_name": "Pedro Lobo",
+            "commit_date": "2026-11-30T05:26:37Z",
+            "subject": "[SelectionDAG] Use the pointer memory type for byte `bitcast`, `bitinsert` and `bitextract` (#242624)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
