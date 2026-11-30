@@ -33157,33 +33157,33 @@
             "subject": "[lld][AMDGPU] Remove r600 bitcode handling (#246822)"
         },
         {
-            "hash": "0d0e09fd4981d923a244309145eb086ad706c481",
+            "hash": "1e8b33a016454f6e81453b447be8e28584994360",
             "author_name": "Vitaly Buka",
-            "commit_date": "2026-11-29T21:38:00-08:00",
+            "commit_date": "2026-11-29T21:53:21-08:00",
             "subject": "LLVM_ENABLE_PROJECTS"
         },
         {
-            "hash": "cf75f02aea7f0fc0386117f75ebdc6b1cc818aea",
+            "hash": "3f077879d2a60589bd26086c6e32c426b7362a55",
             "author_name": "Vitaly Buka",
-            "commit_date": "2026-11-29T21:38:00-08:00",
+            "commit_date": "2026-11-29T21:53:21-08:00",
             "subject": "UseAsan"
         },
         {
-            "hash": "15e79f15813ed747a51fdefdae5d4432c9a9c533",
+            "hash": "30673f25c4fd7266aecd951614b0eb8cf9be3f84",
             "author_name": "Vitaly Buka",
-            "commit_date": "2026-11-29T21:38:00-08:00",
+            "commit_date": "2026-11-29T21:53:21-08:00",
             "subject": "[NFC][asan] Rename QuickCheckForUnpoisonedRegion to FastCheckForUnpoisonedRegion"
         },
         {
-            "hash": "9f2543f03fdfe03e72ba8d614b87d592419c5c42",
+            "hash": "e1ea081f7039b323246fb03a686e2b8fdbeb00bd",
             "author_name": "Vitaly Buka",
-            "commit_date": "2026-11-29T21:38:00-08:00",
+            "commit_date": "2026-11-29T21:53:21-08:00",
             "subject": "[NFC][asan] Move FastCheckForUnpoisonedRegion to asan_poisoning.h"
         },
         {
-            "hash": "a8dfd2fdae5246d0b3da8ab70b42d4e8fcfb467f",
+            "hash": "f263194d94f6d40decc874199919a7ec50243482",
             "author_name": "Vitaly Buka",
-            "commit_date": "2026-11-29T21:38:01-08:00",
+            "commit_date": "2026-11-29T21:53:22-08:00",
             "subject": "[asan] Use FastCheckForUnpoisonedRegion in __asan_loadN\/__asan_storeN"
         }
     ],
@@ -315597,6 +315597,18 @@
             "author_name": "Pedro Lobo",
             "commit_date": "2026-11-30T05:26:37Z",
             "subject": "[SelectionDAG] Use the pointer memory type for byte `bitcast`, `bitinsert` and `bitextract` (#242624)"
+        },
+        {
+            "hash": "5889bcbc05cdef295bcac5494f01d35a1d480633",
+            "author_name": "Karthika Devi C",
+            "commit_date": "2026-11-30T11:26:39+05:30",
+            "subject": "[Polly][DeLICM] Disable partial PHI writes in Polly vectorize mode (#244604)"
+        },
+        {
+            "hash": "68b64b423b48ff1bbec72203bf9db39a4c97b31d",
+            "author_name": "Kirill Vedernikov",
+            "commit_date": "2026-11-30T06:56:58+01:00",
+            "subject": "[MLIR][NVVM] Add tcgen05.ld.red.spcompress Op (#246598)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -344529,6 +344541,12 @@
             "author_name": "Takuya Shimizu",
             "commit_date": "2023-08-08T15:53:17+09:00",
             "subject": "[clang][ExprConstant] Fix crash on uninitialized base class subobject"
+        },
+        {
+            "hash": "a8dce1b775eaa61a0d53df93090556e11550f099",
+            "author_name": "Sander de Smalen",
+            "commit_date": "2026-11-29T21:52:48-08:00",
+            "subject": "[Clang][AArch64] Add\/implement ACLE keywords for SME."
         }
     ],
     "4vtomat\/perf\/sme_attr_compile_time2": [
@@ -344537,6 +344555,12 @@
             "author_name": "martin-luecke",
             "commit_date": "2024-01-15T10:31:22+01:00",
             "subject": "[MLIR][transform][python] Introduce abstractions for handles to values and parameters (#77305)"
+        },
+        {
+            "hash": "a5f2ae0ae594c16377fa8fc3e992a07f95271cdb",
+            "author_name": "Sander de Smalen",
+            "commit_date": "2026-11-29T21:55:22-08:00",
+            "subject": "[Clang][AArch64] Change SME attributes for shared\/new\/preserved state. (#76971)"
         }
     ],
     "nikic\/perf\/rellookuptable-phi-2": [
