@@ -33151,28 +33151,40 @@
     ],
     "vitalybuka\/perf\/asan": [
         {
-            "hash": "3a3ce5912324a2b795838be0936e5e166ecba3e2",
-            "author_name": "Vitaly Buka",
-            "commit_date": "2023-02-18T23:40:11-08:00",
-            "subject": "[sanitizers] Update global_symbols.txt"
+            "hash": "2768887e5a7482cc8e372ffcbda7a64137076539",
+            "author_name": "Harrison Hao",
+            "commit_date": "2026-11-30T09:22:33+08:00",
+            "subject": "[lld][AMDGPU] Remove r600 bitcode handling (#246822)"
         },
         {
-            "hash": "c1e93fe33453f539551c648a80bf92107907237f",
+            "hash": "5bfa9a0c33ecfe0ffe725de8a7f0708b52dd5b41",
             "author_name": "Vitaly Buka",
-            "commit_date": "2023-02-19T14:32:21-08:00",
+            "commit_date": "2026-11-29T18:01:08-08:00",
             "subject": "LLVM_ENABLE_PROJECTS"
         },
         {
-            "hash": "8b675959f3f9445ade706dab24ddc9109939b16b",
+            "hash": "d455774efba24f38e6c6eb11f96af1af63763a3c",
             "author_name": "Vitaly Buka",
-            "commit_date": "2023-02-19T14:32:21-08:00",
+            "commit_date": "2026-11-29T18:01:48-08:00",
             "subject": "UseAsan"
         },
         {
-            "hash": "89fe107bbda3eec745d926f8b9a1d489e8835dc6",
+            "hash": "c793d45b09eacdff5cb58d7ccd4fc0442878c581",
             "author_name": "Vitaly Buka",
-            "commit_date": "2023-02-19T20:30:39-08:00",
-            "subject": "Update driver.cpp"
+            "commit_date": "2026-11-29T18:04:47-08:00",
+            "subject": "[NFC][asan] Rename QuickCheckForUnpoisonedRegion to FastCheckForUnpoisonedRegion"
+        },
+        {
+            "hash": "17b69233ace657633bb0cc589ac27a19daeea125",
+            "author_name": "Vitaly Buka",
+            "commit_date": "2026-11-29T18:04:47-08:00",
+            "subject": "[NFC][asan] Move FastCheckForUnpoisonedRegion to asan_poisoning.h"
+        },
+        {
+            "hash": "dd536173b2633d2051bec6bbcbb41d472ba4e490",
+            "author_name": "Vitaly Buka",
+            "commit_date": "2026-11-29T18:04:47-08:00",
+            "subject": "[asan] Use FastCheckForUnpoisonedRegion in __asan_loadN\/__asan_storeN"
         }
     ],
     "vitalybuka\/perf\/hwasan": [
