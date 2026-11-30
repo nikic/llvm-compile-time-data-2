@@ -316797,6 +316797,48 @@
             "author_name": "Erich Keane",
             "commit_date": "2026-11-30T11:26:59-08:00",
             "subject": "[CIR] Add inner-unroll-and-jam loop lowering to CIRGen (#235149)"
+        },
+        {
+            "hash": "50ec88286723cbc40359b9e1dc15caf51e465574",
+            "author_name": "Sang Ik Lee",
+            "commit_date": "2026-11-30T11:27:40-08:00",
+            "subject": "[MLIR] Fix LevelZero runtime wrapper build with MSVC (#243623)"
+        },
+        {
+            "hash": "cdf514d84f59742e829dd666208556ff4540dd2f",
+            "author_name": "Stanislav Bardyuk",
+            "commit_date": "2026-11-30T19:27:53Z",
+            "subject": "[mlir][spirv] Fix assertion on non-signless integer memref memory spaces (#222433)"
+        },
+        {
+            "hash": "b817f5e80815826f93b0a1c10b2dde82fe18e7f7",
+            "author_name": "Alexis Engelke",
+            "commit_date": "2026-11-30T20:28:36+01:00",
+            "subject": "[MC][NFC] Make MCAsmInfo non-virtual (#247084)"
+        },
+        {
+            "hash": "09e7eac0fdc85dbaaaa358a12b8272a14874ed53",
+            "author_name": "Stanislav Bardyuk",
+            "commit_date": "2026-11-30T19:28:51Z",
+            "subject": "[mlir][SPIR-V] Fix BitFieldInsert lowering for unmasked Insert and Count 0 (#245723)"
+        },
+        {
+            "hash": "d2e891df9614706c465185b0ad4145f372f20c49",
+            "author_name": "Stanislav Bardyuk",
+            "commit_date": "2026-11-30T19:29:32Z",
+            "subject": "[mlir][SPIR-V] Fix BitFieldSExtract lowering for Count 0 (#245726)"
+        },
+        {
+            "hash": "c0ea20311ed2e3e6599c1e828d259c337f8b9ae8",
+            "author_name": "Stanislav Bardyuk",
+            "commit_date": "2026-11-30T19:30:06Z",
+            "subject": "[mlir][SPIR-V] Fix BitFieldUExtract lowering for Count equal to the width (#245727)"
+        },
+        {
+            "hash": "9fce9f1231941d6b1e26c941bd8d5efe680c8b7d",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-11-30T19:35:59Z",
+            "subject": "[ConstraintElim] Add tests for more induction facts (NFC) (#247272)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
