@@ -316731,6 +316731,36 @@
             "author_name": "John Brawn",
             "commit_date": "2026-11-30T18:46:34Z",
             "subject": "[AArch64] Add Cortex-A320 scalar fp load latencies (#247235)"
+        },
+        {
+            "hash": "8143542499861eb4ed622f32254336ea0a8b76fb",
+            "author_name": "Alexey Bataev",
+            "commit_date": "2026-11-30T13:47:44-05:00",
+            "subject": "[SLP][NFC]Add extra tests for shuffles in AArch64, NFC"
+        },
+        {
+            "hash": "e60f609cdc623020781f20f9e31b8adbda05ce60",
+            "author_name": "Abhay Kanhere",
+            "commit_date": "2026-11-30T10:48:59-08:00",
+            "subject": "[ConstraintElim] Add guarded add\/sub w\/overflow results as EQ fact with fix. (#243988)"
+        },
+        {
+            "hash": "bc02f9028609401e63aa88d2bf08d1a83cbd563f",
+            "author_name": "Simon Pilgrim",
+            "commit_date": "2026-11-30T18:49:51Z",
+            "subject": "[DAG] visitRotate - handle poison\/undef arguments (#246965)"
+        },
+        {
+            "hash": "2a119947aaaae09b432fea0642340e75af2287c6",
+            "author_name": "Ard Biesheuvel",
+            "commit_date": "2026-11-30T10:50:45-08:00",
+            "subject": "[MSan] Handle memory accesses in non-default address spaces (#246269)"
+        },
+        {
+            "hash": "78a841517e4d9717f2d631b893b0dd3ea8f71151",
+            "author_name": "Jason Molenda",
+            "commit_date": "2026-11-30T10:51:33-08:00",
+            "subject": "[lldb] Lock access to an ObjectFile's m_symtab_up w\/ mutex (#242155)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -346209,6 +346239,106 @@
             "author_name": "\u00d6mer Sinan A\u011facan",
             "commit_date": "2026-11-30T17:35:56Z",
             "subject": "Optimize early return check order"
+        }
+    ],
+    "fhahn\/perf\/ce-header-iv-facts": [
+        {
+            "hash": "1f0b5fb273fea3e0c5eeb2c8d11d078537c3e33a",
+            "author_name": "Arseniy Obolenskiy",
+            "commit_date": "2026-11-30T19:21:11+01:00",
+            "subject": "[mlir][SPIR-V] Rename graph debug info symbols to GraphDebugInfo (NFC) (#247234)"
+        },
+        {
+            "hash": "da15f6138afae109077b45d4b2d821a040dab64b",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-11-30T18:27:33Z",
+            "subject": "[ConstraintElim] Add tests for more induction facts (NFC)"
+        },
+        {
+            "hash": "c063fab2900e89d1d4963b351e138c625021081e",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-11-30T18:27:33Z",
+            "subject": "[ConstraintElim] Add PN >= Start in the header for PN < B loop compares."
+        },
+        {
+            "hash": "13d26d337e5cd69b72141381a00a0a6030dfdcaf",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-11-30T18:27:33Z",
+            "subject": "[ConstraintElim] Derive induction facts from exits dominating the latch."
+        },
+        {
+            "hash": "9b0d1dea53549df2884e58295f9667653a37161d",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-11-30T18:27:34Z",
+            "subject": "[ConstraintElim] Handle EQ and NE in doesHold."
+        },
+        {
+            "hash": "1d18f03f4eb8cdcb3c4127d4a30f2d9d969c1e6a",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-11-30T18:27:34Z",
+            "subject": "[ConstraintElim] Derive continue predicate from in-loop successor (NFC)"
+        },
+        {
+            "hash": "e5203e3f43ea74967e6d5d548822f4a2891b37dd",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-11-30T18:27:34Z",
+            "subject": "[ConstraintElim] Add PN == Start for loops that exit immediately."
+        }
+    ],
+    "fhahn\/perf\/lv-check-in-vplan": [
+        {
+            "hash": "b3174364d41c49341264a38f6d4bf4fe0e4c940f",
+            "author_name": "Md Abdullah Shahneous Bari",
+            "commit_date": "2026-11-30T16:31:46Z",
+            "subject": "[MLIR][Vector] Replace only the accumulator when folding an add into vector.contract (#243139)"
+        },
+        {
+            "hash": "4a38ed2fd2b57d116a6e827101fee3dd5b871151",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-11-30T18:17:28Z",
+            "subject": "[VPlan] Remove UncountableExitStyle (NFC)."
+        },
+        {
+            "hash": "11706d0f4448b0f358360bc50d940739af2ff4ed",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-11-30T18:17:28Z",
+            "subject": "[LV] Add tests for early-exit loops rejected by legality (NFC)."
+        },
+        {
+            "hash": "2f998bffb3a6c541544701a238fd3a3dc0d24071",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-11-30T18:17:28Z",
+            "subject": "[LV] Run expandMaskBeforeFirst unconditionally (NFC)."
+        },
+        {
+            "hash": "c14271f8874473936068f07d4417366dd0684368",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-11-30T18:17:29Z",
+            "subject": "[LV] Remove dereferenceability checks for read-only early-exit loops."
+        },
+        {
+            "hash": "85f325bea0a9d33f013cc777f57d261b064c83e6",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-11-30T18:17:29Z",
+            "subject": "[LV] Allow combined exit conditions in read-only early-exit loops."
+        },
+        {
+            "hash": "f74268ea0adb1ceb0c8983207993711ad837d5ce",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-11-30T18:17:29Z",
+            "subject": "[VPlan] Reject early exits with side effects without a single condition load."
+        },
+        {
+            "hash": "17a2fe7df70e780700e1e0372b501145f1f65457",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-11-30T18:17:30Z",
+            "subject": "[VPlan] Handle loop-invariant condition load addresses for early exits."
+        },
+        {
+            "hash": "ca0f1ee7703f2d5ac759a21978f4c5b851381fe0",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-11-30T18:17:30Z",
+            "subject": "[VPlan] Reject conditional condition loads for early exits with side effects."
         }
     ]
 }
