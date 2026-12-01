@@ -317805,6 +317805,36 @@
             "author_name": "Arseniy Obolenskiy",
             "commit_date": "2026-12-01T14:32:53+01:00",
             "subject": "[CIR][OpenMP] Emit master region cleanups before the terminator (#247263)"
+        },
+        {
+            "hash": "61dc3252677c801eaad10934210df109700da7c6",
+            "author_name": "Manuel Carrasco",
+            "commit_date": "2026-12-01T13:34:27Z",
+            "subject": "[SPIRV] Enable NSDI features by default for AMD (#244633)"
+        },
+        {
+            "hash": "0f7957afa2bceb50650ee3a34463a4d2a4f897de",
+            "author_name": "Yaxun (Sam) Liu",
+            "commit_date": "2026-12-01T08:39:31-05:00",
+            "subject": "[llvm-cov] Support LCOV exclusion markers (#220767)"
+        },
+        {
+            "hash": "5a969bac24b5299eab411db3f2d613d8e7d1fca1",
+            "author_name": "steven-studio",
+            "commit_date": "2026-12-01T14:40:26+01:00",
+            "subject": "[mlir][MemRef] Handle zero-sized dimensions in resolveSourceIndicesCollapseShape (#246630)"
+        },
+        {
+            "hash": "122b1c0ef801e37c4ee0618a3c45f64a24b84c45",
+            "author_name": "steven-studio",
+            "commit_date": "2026-12-01T14:41:37+01:00",
+            "subject": "[mlir][MemRef] Bail out of SubViewOpMemRefCastFolder when slice is out of bounds (#246935)"
+        },
+        {
+            "hash": "8857d22fa46de9aded3bca0e465f7412ff335247",
+            "author_name": "steven-studio",
+            "commit_date": "2026-12-01T14:42:39+01:00",
+            "subject": "[mlir][SCF] Don't fold cast into scf.forall if slice is out of bounds (#246959)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -347557,10 +347587,16 @@
             "subject": "[clang][bytecode] Add Record::HasNothrowDtor flag"
         },
         {
-            "hash": "792561878ea732f263f7bce893d72f373b787d4e",
+            "hash": "5d83c577cdb1efdd69f0571f5fe7961fc41c6b32",
             "author_name": "Timm B\u00e4der",
-            "commit_date": "2026-12-01T13:14:15+01:00",
+            "commit_date": "2026-12-01T14:39:05+01:00",
             "subject": "Exceptions"
+        },
+        {
+            "hash": "c74936b27c7a161997866f3ce77232f80caa466a",
+            "author_name": "Timm B\u00e4der",
+            "commit_date": "2026-12-01T14:39:10+01:00",
+            "subject": "Faster?"
         }
     ],
     "nikic\/perf\/instsimplify-drop-flags": [
