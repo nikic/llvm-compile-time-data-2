@@ -318195,6 +318195,54 @@
             "author_name": "Craig Topper",
             "commit_date": "2026-12-01T09:11:04-08:00",
             "subject": "[RISCV] Support inline asm register variables for fractional LMUL and tuple types. (#247471)"
+        },
+        {
+            "hash": "a3126e591f180681f9f0a7e5d518ee59a1951811",
+            "author_name": "Aiden Grossman",
+            "commit_date": "2026-12-01T09:26:17-08:00",
+            "subject": "[IR] Tighten unnamed_addr merging semantics"
+        },
+        {
+            "hash": "5f02a15d7072650fc9ca7cb0d220a84af80ce54a",
+            "author_name": "Aiden Grossman",
+            "commit_date": "2026-12-01T09:27:22-08:00",
+            "subject": "[ConstantMerge] Do not merge unnamed_addr into non-unnamed_addr"
+        },
+        {
+            "hash": "6b97989c5df37b109250b4516f1b2ecea9458b61",
+            "author_name": "Fangrui Song",
+            "commit_date": "2026-12-01T09:28:37-08:00",
+            "subject": "[c-index-test] Switch to OptTable (#246765)"
+        },
+        {
+            "hash": "7efc114d1b86cfc45d8c7c74d61fb7e8ea373e97",
+            "author_name": "Matthew Nagy",
+            "commit_date": "2026-12-01T17:28:49Z",
+            "subject": "Revert \"[DebugInfo] Invalidate debug info of users when an icmp predi\u2026 (#245578)"
+        },
+        {
+            "hash": "b8dc7cde8aee2f7842b0719c9c7b06f48f2f2bd1",
+            "author_name": "Echoes",
+            "commit_date": "2026-12-01T11:29:03-06:00",
+            "subject": "[Clang] Reject non-scalar pointee types in masked builtins (#247474)"
+        },
+        {
+            "hash": "49cacf0369602bc5302d52fb70fc89a014bbe35b",
+            "author_name": "Fangrui Song",
+            "commit_date": "2026-12-01T09:29:19-08:00",
+            "subject": "X86MCCodeEmitter: Reduce per-instruction overhead. NFC (#246529)"
+        },
+        {
+            "hash": "8d4b6bdd7b759b2ed20cc79f20a4da0d73eab79c",
+            "author_name": "Arseniy Obolenskiy",
+            "commit_date": "2026-12-01T17:31:11Z",
+            "subject": "[mlir][SPIR-V] Add SPIRVToLLVM conversion for INTEL function pointer ops (#247577)"
+        },
+        {
+            "hash": "ac1c9a26517af19365872a3460271b8aab703f33",
+            "author_name": "Paul Kirth",
+            "commit_date": "2026-12-01T17:32:27Z",
+            "subject": "[clang-doc] Use a custom executor for clang-doc (#244717)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -347995,9 +348043,9 @@
             "subject": "[mlir][SPIR-V] Allow non-zero size in lifetime ops (#247281)"
         },
         {
-            "hash": "1c3002d2707c6ad2bbc0034e06d107d7159003ec",
+            "hash": "8275bf183c129bee16013a4f4b1f83ac81ac5eba",
             "author_name": "Luke Lau",
-            "commit_date": "2026-12-01T23:26:52+08:00",
+            "commit_date": "2026-12-02T01:23:48+08:00",
             "subject": "[VPlan] Erase dead recipes in combineRecipes"
         }
     ],
@@ -348009,15 +348057,15 @@
             "subject": "[mlir][SPIR-V] Allow non-zero size in lifetime ops (#247281)"
         },
         {
-            "hash": "1c3002d2707c6ad2bbc0034e06d107d7159003ec",
+            "hash": "8275bf183c129bee16013a4f4b1f83ac81ac5eba",
             "author_name": "Luke Lau",
-            "commit_date": "2026-12-01T23:26:52+08:00",
+            "commit_date": "2026-12-02T01:23:48+08:00",
             "subject": "[VPlan] Erase dead recipes in combineRecipes"
         },
         {
-            "hash": "ad8bdca88f06fc455ec838975da3c2d001f8b7be",
+            "hash": "57e9ef1f687ceac5fd6f862abd23db769de805a7",
             "author_name": "Luke Lau",
-            "commit_date": "2026-12-01T23:28:59+08:00",
+            "commit_date": "2026-12-02T01:24:15+08:00",
             "subject": "[VPlan] Remove dead removeDeadRecipes. NFC"
         }
     ]
