@@ -317493,6 +317493,18 @@
             "author_name": "Lechen Yu",
             "commit_date": "2026-12-01T14:54:46+05:30",
             "subject": "[NVPTX] Drop unused cache-hint\/mask operands from cp.async.bulk instructions (#246216)"
+        },
+        {
+            "hash": "dd4837021a640c268393e2aac4ca0a13c926fad4",
+            "author_name": "Brad Smith",
+            "commit_date": "2026-12-01T04:26:20-05:00",
+            "subject": "[Mips] Restrict the .l rounding instructions to MIPS III and MIPS32r2 (#247351)"
+        },
+        {
+            "hash": "d70b855fa03d5bd08021bbcd1e72a179442bfe47",
+            "author_name": "Simon Pilgrim",
+            "commit_date": "2026-12-01T09:26:46Z",
+            "subject": "[X86] LowerRotate\/FunnelShift - apply modulo mask to the amount splat source directly (#247146)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -347131,6 +347143,44 @@
             "author_name": "cjsrxzdyzds",
             "commit_date": "2026-11-30T22:19:39Z",
             "subject": "[BasicAA] Account for wrapping in decomposed GEP offsets (#\u200b241380)"
+        }
+    ],
+    "fhahn\/perf\/vpct": [
+        {
+            "hash": "1d9e2c2d87c8ce48ce612a5d9ac7ea142ee2f7fc",
+            "author_name": "Lechen Yu",
+            "commit_date": "2026-12-01T14:54:46+05:30",
+            "subject": "[NVPTX] Drop unused cache-hint\/mask operands from cp.async.bulk instructions (#246216)"
+        },
+        {
+            "hash": "6ff41181dcf08bd34311d0e7926b741ac7568570",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-12-01T09:32:32Z",
+            "subject": "[VPlan] Collect blocks up front in blocksOnly (NFC)."
+        },
+        {
+            "hash": "210be82a74f90f56b49c2cb6832103911a87a840",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-12-01T09:32:32Z",
+            "subject": "[VPlan] Define VPValue::getDefiningRecipe inline (NFC)."
+        },
+        {
+            "hash": "3591f35caf7417addb556a71d7e9241bb51c1969",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-12-01T09:32:32Z",
+            "subject": "[VPlan] Drop operands directly when destroying a VPlan (NFC)."
+        },
+        {
+            "hash": "c5086f9f390961805e4e4cc50e6dc7a9abe776c2",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-12-01T09:32:32Z",
+            "subject": "[VPlan] Stop collecting users of live phis in removeDeadRecipes (NFC)."
+        },
+        {
+            "hash": "027020ead9f09907822face1067f9e1e86b82171",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-12-01T09:32:32Z",
+            "subject": "[VPlan] Dispatch recipe folds on opcode (NFC)."
         }
     ]
 }
