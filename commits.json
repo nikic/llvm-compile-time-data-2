@@ -317973,6 +317973,36 @@
             "author_name": "awayzjj",
             "commit_date": "2026-12-01T15:23:11Z",
             "subject": "[CIR][AMDGPU] Add support for __builtin_amdgcn_alignbit (#242166)"
+        },
+        {
+            "hash": "30a672654b8246c9b6c01e47c7b39afb4236d609",
+            "author_name": "Arseniy Obolenskiy",
+            "commit_date": "2026-12-01T16:28:18+01:00",
+            "subject": "[CIR][OpenMP] Emit single region cleanups before the terminator (#247650)"
+        },
+        {
+            "hash": "b9c436a04ec88440acd3248299ae7db09c2d7ebb",
+            "author_name": "Alexis Engelke",
+            "commit_date": "2026-12-01T16:30:00+01:00",
+            "subject": "[LLDB][NFC] Add missing python requirements to tests (#243070)"
+        },
+        {
+            "hash": "a4beb1c71e164355a2d5ddf10d010415eaf10d77",
+            "author_name": "Xu",
+            "commit_date": "2026-12-01T15:30:19Z",
+            "subject": "[RISCV] [SelectionDAG] Improve negative absolute difference expansion (#233222)"
+        },
+        {
+            "hash": "1bc94496fd13bef3908bd7dd570bb16c2f82cce6",
+            "author_name": "Aaron Ballman",
+            "commit_date": "2026-12-01T10:31:10-05:00",
+            "subject": "[C23][Clang] Claim conformance to WG14 Issue 1025 (#247291)"
+        },
+        {
+            "hash": "9dd21230d5569c9ab8f28cdd78284cf293841daf",
+            "author_name": "G\u00e1bor Horv\u00e1th",
+            "commit_date": "2026-12-01T16:33:15+01:00",
+            "subject": "[clang][NFC] Remove ASTContext::Types (#246322)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -347763,6 +347793,40 @@
             "author_name": "fhahn",
             "commit_date": "2026-12-01T14:29:51Z",
             "subject": "[SCEV] Add GEP offsets successively. (#\u200b247648)"
+        }
+    ],
+    "lukel97\/perf\/loop-vectorize\/combineRecipes-erase-dead": [
+        {
+            "hash": "eeee317b1f301d60607a8c8d6d26a9e4aae1a5b3",
+            "author_name": "Arseniy Obolenskiy",
+            "commit_date": "2026-12-01T11:31:47+01:00",
+            "subject": "[mlir][SPIR-V] Allow non-zero size in lifetime ops (#247281)"
+        },
+        {
+            "hash": "1c3002d2707c6ad2bbc0034e06d107d7159003ec",
+            "author_name": "Luke Lau",
+            "commit_date": "2026-12-01T23:26:52+08:00",
+            "subject": "[VPlan] Erase dead recipes in combineRecipes"
+        }
+    ],
+    "lukel97\/perf\/loop-vectorize\/remove-dead-removeDeadRecipes": [
+        {
+            "hash": "eeee317b1f301d60607a8c8d6d26a9e4aae1a5b3",
+            "author_name": "Arseniy Obolenskiy",
+            "commit_date": "2026-12-01T11:31:47+01:00",
+            "subject": "[mlir][SPIR-V] Allow non-zero size in lifetime ops (#247281)"
+        },
+        {
+            "hash": "1c3002d2707c6ad2bbc0034e06d107d7159003ec",
+            "author_name": "Luke Lau",
+            "commit_date": "2026-12-01T23:26:52+08:00",
+            "subject": "[VPlan] Erase dead recipes in combineRecipes"
+        },
+        {
+            "hash": "ad8bdca88f06fc455ec838975da3c2d001f8b7be",
+            "author_name": "Luke Lau",
+            "commit_date": "2026-12-01T23:28:59+08:00",
+            "subject": "[VPlan] Remove dead removeDeadRecipes. NFC"
         }
     ]
 }
