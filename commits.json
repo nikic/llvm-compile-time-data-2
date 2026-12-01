@@ -317679,6 +317679,36 @@
             "author_name": "Henrich Lauko",
             "commit_date": "2026-12-01T12:29:09+01:00",
             "subject": "[CIR] Return the value stored to the return slot directly (#246252)"
+        },
+        {
+            "hash": "a18bf5647c4878abb85c45a891d73f9a9096203e",
+            "author_name": "Peter Smith",
+            "commit_date": "2026-12-01T11:36:39Z",
+            "subject": "[Docs] Add documentation for ptrauth ELF module flags (#237916)"
+        },
+        {
+            "hash": "4170cb66421eed2c3cd664aec016dccaef652358",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-12-01T11:36:52Z",
+            "subject": "[SCEV] Prove min\/max Pred RHS and LHS Pred min\/max via decomposition. (#208546)"
+        },
+        {
+            "hash": "25587c13a8104c1fa8382caaf80f48d0037d7633",
+            "author_name": "Raphael Isemann",
+            "commit_date": "2026-12-01T11:37:17Z",
+            "subject": "[lldb][test] Print exit code when build command fails (#247580)"
+        },
+        {
+            "hash": "c3f51ca324a2bfa78ea685c0991970c3837a9810",
+            "author_name": "Pengcheng Wang",
+            "commit_date": "2026-12-01T19:40:36+08:00",
+            "subject": "[RISCV] Do not partially unroll outer loops with a known trip count (#247073)"
+        },
+        {
+            "hash": "f5692d3e3db521cda20adad48bc186168e8d075a",
+            "author_name": "Dmitry Sidorov",
+            "commit_date": "2026-12-01T11:41:20Z",
+            "subject": "[AArch64] Cost narrow two-source shuffles as the widened legal shuffle (#241908)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -347395,6 +347425,46 @@
             "author_name": "MaxGud10",
             "commit_date": "2026-12-01T10:54:55Z",
             "subject": "[RegisterCoalescer] Prioritize copies from constant physical registers (#\u200b243484)"
+        }
+    ],
+    "llvmbot\/perf\/pr-235933": [
+        {
+            "hash": "bb3fc7ed855e7d65df662e35977eddb3c70de325",
+            "author_name": "Brad Smith",
+            "commit_date": "2026-12-01T04:36:47-05:00",
+            "subject": "[clang][Mips] Don't report lock-free atomics without ll and sc (#246580)"
+        },
+        {
+            "hash": "a43eb6a886c810a6faeac432c6ec64b8bd91813d",
+            "author_name": "DaKnig",
+            "commit_date": "2026-12-01T11:32:45Z",
+            "subject": "[SimplifyCFG] Consider diamonds with shared end block (#\u200b235933)"
+        }
+    ],
+    "tbaederr\/perf\/exceptions": [
+        {
+            "hash": "fccfb54b1a404ee9306375af3fdb7781bdfabe40",
+            "author_name": "Jay Foad",
+            "commit_date": "2026-12-01T11:23:56Z",
+            "subject": "[AMDGPU] Remove SGPR-only SMEM real instructions on GFX10 and GFX11 (#247544)"
+        },
+        {
+            "hash": "69978cb58f102c933aa0c9397f99f4ebb84e0416",
+            "author_name": "Timm B\u00e4der",
+            "commit_date": "2026-12-01T12:39:00+01:00",
+            "subject": "Test"
+        },
+        {
+            "hash": "80800ea040d6f494096193ce00f311e5a6d37222",
+            "author_name": "Timm B\u00e4der",
+            "commit_date": "2026-12-01T12:39:00+01:00",
+            "subject": "[clang][bytecode] Add Record::HasNothrowDtor flag"
+        },
+        {
+            "hash": "02e93a67c0f938876cf8cc35f0703d8e044e1fb9",
+            "author_name": "Timm B\u00e4der",
+            "commit_date": "2026-12-01T12:39:00+01:00",
+            "subject": "Exceptions"
         }
     ]
 }
