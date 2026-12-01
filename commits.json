@@ -318411,6 +318411,24 @@
             "author_name": "Brad Smith",
             "commit_date": "2026-12-01T19:58:55Z",
             "subject": "[Sparc] Fix inline asm operands bound to %f32-%f62 (#247420)"
+        },
+        {
+            "hash": "98f1289792f73113e9d56b70803523c314994647",
+            "author_name": "Delaram Talaashrafi",
+            "commit_date": "2026-12-01T15:03:01-05:00",
+            "subject": "[flang][OpenMP] Keep vectorizable innermost loop out of collapse (#236152)"
+        },
+        {
+            "hash": "826e886da3d8b15bb09d6f7d84dae92b13fc4b73",
+            "author_name": "Simon Pilgrim",
+            "commit_date": "2026-12-01T20:06:43Z",
+            "subject": "[X86] isGuaranteedNotToBeUndefOrPoisonForTargetNode - add X86ISD::HADD\/HSUB handling (#247764)"
+        },
+        {
+            "hash": "e5fd8401d6217bb5da3b8eec14b84d21a2ec1efc",
+            "author_name": "Brad Smith",
+            "commit_date": "2026-12-01T15:08:19-05:00",
+            "subject": "[Sparc] Reject V9-only register names and fcmp forms on V8 (#247419)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -348241,6 +348259,26 @@
             "author_name": "Luke Lau",
             "commit_date": "2026-12-02T01:24:15+08:00",
             "subject": "[VPlan] Remove dead removeDeadRecipes. NFC"
+        }
+    ],
+    "fhahn\/perf\/df-traversal": [
+        {
+            "hash": "98f448db171182f09b0601df98d3d9b6a423379d",
+            "author_name": "Jaeyong Lee",
+            "commit_date": "2026-12-01T14:56:44+01:00",
+            "subject": "[TBAA] Use SmallVector for type paths in getLeastCommonType (NFC) (#244115)"
+        },
+        {
+            "hash": "8bfa1bda77a852bc36946a01348305e25da2e430",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-12-01T18:41:37Z",
+            "subject": "[ADT] Keep temporary ranges alive in make_isa_range."
+        },
+        {
+            "hash": "fe336dac138f0d74b033995f83d2238fd158b568",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-12-01T19:59:20Z",
+            "subject": "[ADT] Add DepthFirstTraversal, return it from depth_first (NFC)."
         }
     ]
 }
