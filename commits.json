@@ -317565,6 +317565,18 @@
             "author_name": "Lewis Crawford",
             "commit_date": "2026-12-01T10:02:59Z",
             "subject": "[ConstFolding] Flush fma, rounding, and min\/max (#244931)"
+        },
+        {
+            "hash": "44c81b66d0fd227b93f863c2f258a45353be416f",
+            "author_name": "Brad Smith",
+            "commit_date": "2026-12-01T10:18:08Z",
+            "subject": "[BinaryFormat][llvm-readobj] Add the SPARC STT_REGISTER symbol type (#247552)"
+        },
+        {
+            "hash": "d037c422a35fb87e248856fa168fbecb49e7e3cf",
+            "author_name": "\u00d6mer Sinan A\u011facan",
+            "commit_date": "2026-12-01T10:18:24Z",
+            "subject": "[JumpTableToSwitch] Use `ConstGlobalLoad` to iterate the jump table (#242994)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -347241,6 +347253,20 @@
             "author_name": "Florian Hahn",
             "commit_date": "2026-12-01T09:32:32Z",
             "subject": "[VPlan] Dispatch recipe folds on opcode (NFC)."
+        }
+    ],
+    "llvmbot\/perf\/pr-223514": [
+        {
+            "hash": "1a3580bfba90075707ecab43dbede67d1a871bdc",
+            "author_name": "Tom Honermann",
+            "commit_date": "2026-11-30T22:15:05-05:00",
+            "subject": "[Clang][SYCL] Call sycl_kernel_launch with a kernel info type rather than a kernel name type. (#208958)"
+        },
+        {
+            "hash": "e406065d1614542c8d6a0c924ebbfdfee387030b",
+            "author_name": "nvidia-moomoo",
+            "commit_date": "2026-12-01T10:12:31Z",
+            "subject": "[SCEV] Use samesign to tighten the constant max backedge-taken count (#\u200b223514)"
         }
     ]
 }
