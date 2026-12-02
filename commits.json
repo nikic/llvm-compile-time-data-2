@@ -319779,6 +319779,18 @@
             "author_name": "Changpeng Fang",
             "commit_date": "2026-12-02T12:45:21-08:00",
             "subject": "[AMDGPU] Scalarize packed FP math with fabs sources and update cost model (#236584)"
+        },
+        {
+            "hash": "300a2bcecfdaa58c832c1bd7f3c2b6f1c025ac85",
+            "author_name": "Eli Friedman",
+            "commit_date": "2026-12-02T12:47:01-08:00",
+            "subject": "[clang codegen] Add align attributes to inalloca arguments. (#244740)"
+        },
+        {
+            "hash": "94845385699e24b955c98ce2179405f82900baf6",
+            "author_name": "robertvirany",
+            "commit_date": "2026-12-02T13:51:23-07:00",
+            "subject": "[AMDGPU][GlobalISel] Recognize canonical update.dpp results (#247744)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -349845,6 +349857,20 @@
             "author_name": "KristofferC",
             "commit_date": "2026-12-02T20:34:57Z",
             "subject": "[SCEV] Cache the exact backedge-taken count (#\u200b248210)"
+        }
+    ],
+    "llvmbot\/perf\/pr-248227": [
+        {
+            "hash": "94845385699e24b955c98ce2179405f82900baf6",
+            "author_name": "robertvirany",
+            "commit_date": "2026-12-02T13:51:23-07:00",
+            "subject": "[AMDGPU][GlobalISel] Recognize canonical update.dpp results (#247744)"
+        },
+        {
+            "hash": "f4b06e4c5b3b59f731a7fbba36f6910325229b88",
+            "author_name": "jroelofs",
+            "commit_date": "2026-12-02T20:55:36Z",
+            "subject": "[ConstraintElim] A signed sub of ordered non-positive operands cannot wrap (#\u200b248227)"
         }
     ]
 }
