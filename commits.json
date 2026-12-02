@@ -318909,6 +318909,18 @@
             "author_name": "Daniel Cederman",
             "commit_date": "2026-12-02T07:44:18+01:00",
             "subject": "[SPARC] Keep +0.0 for unsigned i32 to FP conversions on 32-bit SPARC (#247614)"
+        },
+        {
+            "hash": "6469bd533217674bd95d02f0f15a212518190929",
+            "author_name": "Santanu Das",
+            "commit_date": "2026-12-02T12:22:05+05:30",
+            "subject": "[Hexagon] Handle partially redefined QFP pair refills (#244193)"
+        },
+        {
+            "hash": "2ce491c69ed10cfd804b44dc66332d34b1ace655",
+            "author_name": "Soumik Kumar Basu",
+            "commit_date": "2026-12-02T06:55:49Z",
+            "subject": "[Hexagon] Don't packetize a slot-0-only store with a later aliasing store (#246713)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -348649,34 +348661,28 @@
     ],
     "tbaederr\/perf\/exceptions": [
         {
-            "hash": "fccfb54b1a404ee9306375af3fdb7781bdfabe40",
-            "author_name": "Jay Foad",
-            "commit_date": "2026-12-01T11:23:56Z",
-            "subject": "[AMDGPU] Remove SGPR-only SMEM real instructions on GFX10 and GFX11 (#247544)"
+            "hash": "ca21fb2c7398572ed55b15c4da618a720759a59c",
+            "author_name": "Daniel Cederman",
+            "commit_date": "2026-12-02T07:44:18+01:00",
+            "subject": "[SPARC] Keep +0.0 for unsigned i32 to FP conversions on 32-bit SPARC (#247614)"
         },
         {
-            "hash": "69978cb58f102c933aa0c9397f99f4ebb84e0416",
+            "hash": "e386ab78a9b065b95a10ae5bb241aaeb781cf7de",
             "author_name": "Timm B\u00e4der",
-            "commit_date": "2026-12-01T12:39:00+01:00",
+            "commit_date": "2026-12-02T07:50:51+01:00",
             "subject": "Test"
         },
         {
-            "hash": "0cc5c288175f03029f8d971ae376f7e6b00cd38a",
+            "hash": "39fed7df5a92e6e38b950415cce42d03d04c520b",
             "author_name": "Timm B\u00e4der",
-            "commit_date": "2026-12-01T13:14:14+01:00",
+            "commit_date": "2026-12-02T07:50:51+01:00",
             "subject": "[clang][bytecode] Add Record::HasNothrowDtor flag"
         },
         {
-            "hash": "5d83c577cdb1efdd69f0571f5fe7961fc41c6b32",
+            "hash": "0ba4bb43482bc393992e2f74db195c7031da497f",
             "author_name": "Timm B\u00e4der",
-            "commit_date": "2026-12-01T14:39:05+01:00",
+            "commit_date": "2026-12-02T07:50:54+01:00",
             "subject": "Exceptions"
-        },
-        {
-            "hash": "c74936b27c7a161997866f3ce77232f80caa466a",
-            "author_name": "Timm B\u00e4der",
-            "commit_date": "2026-12-01T14:39:10+01:00",
-            "subject": "Faster?"
         }
     ],
     "nikic\/perf\/instsimplify-drop-flags": [
