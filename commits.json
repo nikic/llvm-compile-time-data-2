@@ -318705,6 +318705,12 @@
             "author_name": "Harrison Hao",
             "commit_date": "2026-12-02T08:41:26+08:00",
             "subject": "[Clang][AMDGPU] Remove redundant isAMDGCN checks. NFC (#246818)"
+        },
+        {
+            "hash": "683e4d03a5d60ee756b5c60abb7ff97c693fd6d4",
+            "author_name": "brenfwd",
+            "commit_date": "2026-12-01T16:45:32-08:00",
+            "subject": "[libc] Check upper key limit in TSSKeyMgr::is_valid_key (#247857)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -348569,6 +348575,20 @@
             "author_name": "AbhayKanhere",
             "commit_date": "2026-12-02T00:28:48Z",
             "subject": "[SCEV] cmp umin(X,E) , E  canonicalized facts  (#\u200b247864)"
+        }
+    ],
+    "llvmbot\/perf\/pr-247302": [
+        {
+            "hash": "ee6a5a04b10c10983bae666112d5a31a892d1139",
+            "author_name": "Harrison Hao",
+            "commit_date": "2026-12-02T08:41:26+08:00",
+            "subject": "[Clang][AMDGPU] Remove redundant isAMDGCN checks. NFC (#246818)"
+        },
+        {
+            "hash": "ce51a12039ec1f1c48cf58a3de6c8b12e3b34389",
+            "author_name": "jroelofs",
+            "commit_date": "2026-12-02T00:48:11Z",
+            "subject": "[ConstraintElim] Fold the observed doesHold depth into the decomposition cache key (#\u200b247302)"
         }
     ]
 }
