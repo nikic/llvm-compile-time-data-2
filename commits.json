@@ -318801,6 +318801,18 @@
             "author_name": "Nico Weber",
             "commit_date": "2026-12-01T21:55:41-05:00",
             "subject": "[gn build] Port f59521e7ec81 (#247905)"
+        },
+        {
+            "hash": "75d590503c625ac19f4ae5d1c0a783f4ab48a3eb",
+            "author_name": "Kazu Hirata",
+            "commit_date": "2026-12-01T19:21:53-08:00",
+            "subject": "[clang] Remove unused includes (NFC) (#247478)"
+        },
+        {
+            "hash": "fffde78b9e6647a0f37f0ca59c0b10fa40cd94cb",
+            "author_name": "Arthur Eubanks",
+            "commit_date": "2026-12-02T03:23:11Z",
+            "subject": "[NFC][CallGraphUpdater] Remove unused includes and instances (#247897)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -348693,6 +348705,34 @@
             "author_name": "4vtomat",
             "commit_date": "2026-12-02T02:45:37Z",
             "subject": "Reapply \"[RISCV][clang] Support XSfmm ABI attributes (#\u200b206260)\"  (#\u200b241642)"
+        }
+    ],
+    "MaskRay\/perf\/inst-num": [
+        {
+            "hash": "bb55066964931c9287b04148eb2d97fc7329800d",
+            "author_name": "Phoebe Wang",
+            "commit_date": "2026-11-22T04:19:18Z",
+            "subject": "[X86][AVX10.2] Use INTR_TYPE_1OP_MASK_SAE for 512-bit VCVTTP.*QS intrinsics (#244127)"
+        },
+        {
+            "hash": "b40522f470a3970934f38ba9bd3f4aad1c3eef1f",
+            "author_name": "Fangrui Song",
+            "commit_date": "2026-11-22T11:13:24-08:00",
+            "subject": "[IR] Add Instruction::getNumber"
+        }
+    ],
+    "MaskRay\/perf\/inst-num-mk2": [
+        {
+            "hash": "bb55066964931c9287b04148eb2d97fc7329800d",
+            "author_name": "Phoebe Wang",
+            "commit_date": "2026-11-22T04:19:18Z",
+            "subject": "[X86][AVX10.2] Use INTR_TYPE_1OP_MASK_SAE for 512-bit VCVTTP.*QS intrinsics (#244127)"
+        },
+        {
+            "hash": "c3d5496e4c34708e360e2b2ac065a815484ac086",
+            "author_name": "Fangrui Song",
+            "commit_date": "2026-12-01T19:16:12-08:00",
+            "subject": "[IR] DbgMarker index + Instruction::getNumber with InstCombine worklist (prototype, measurement only)"
         }
     ]
 }
