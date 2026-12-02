@@ -319257,6 +319257,24 @@
             "author_name": "Jan Schultke",
             "commit_date": "2026-12-02T14:43:00+01:00",
             "subject": "[clang] Fix rejects-valid on break label; with multiple labels on a loop (#246516)"
+        },
+        {
+            "hash": "c45ffe805c4d307598b713cf1cec248eb3f09302",
+            "author_name": "LU-JOHN",
+            "commit_date": "2026-12-02T07:53:45-06:00",
+            "subject": "[NFC][AMDGPU] Reduce getKnownBits calls (#247689)"
+        },
+        {
+            "hash": "72140d4a4e76b4e86792e43943876387aa5e0477",
+            "author_name": "Joel E. Denny",
+            "commit_date": "2026-12-02T09:00:22-05:00",
+            "subject": "[TargetParser][PGO] NVPTX does not support COMDAT (#245705)"
+        },
+        {
+            "hash": "884bb5ace6c54e98aeba2b4c59abeeb19dfb6c14",
+            "author_name": "Ambuj A.",
+            "commit_date": "2026-12-02T14:00:55Z",
+            "subject": "[SimplifyCFG] Count the maximum index when growing a full-range lookup table (#247941)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -349267,6 +349285,20 @@
             "author_name": "npmania",
             "commit_date": "2026-12-02T13:40:14Z",
             "subject": "[MemDep] Intersect AATags on cache mismatch (#\u200b247967)"
+        }
+    ],
+    "llvmbot\/perf\/pr-177616": [
+        {
+            "hash": "fc34171aee57a630abdffebde850d544bf7a7496",
+            "author_name": "Jan Schultke",
+            "commit_date": "2026-12-02T14:43:00+01:00",
+            "subject": "[clang] Fix rejects-valid on break label; with multiple labels on a loop (#246516)"
+        },
+        {
+            "hash": "af75b73e45680da3227b59cad4febfe8e0ee920e",
+            "author_name": "artagnon",
+            "commit_date": "2026-12-02T13:52:18Z",
+            "subject": "[KnownBitsDataflow] Proof of concept with InstCombine (#\u200b177616)"
         }
     ]
 }
