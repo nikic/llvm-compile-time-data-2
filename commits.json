@@ -319443,6 +319443,36 @@
             "author_name": "Alexis Engelke",
             "commit_date": "2026-12-02T16:44:01+01:00",
             "subject": "[Docs] Fix getTerminator() documentation (#248010)"
+        },
+        {
+            "hash": "a253820345b468e26ba48d0c911139300ebe2a80",
+            "author_name": "Brad Smith",
+            "commit_date": "2026-12-02T10:51:23-05:00",
+            "subject": "[Mips] Add microMIPS R6 patterns for is_fpclass (#247752)"
+        },
+        {
+            "hash": "1766fff1d6be1b68d99a5cb1cf448c62d8f91841",
+            "author_name": "Brad Smith",
+            "commit_date": "2026-12-02T10:52:01-05:00",
+            "subject": "[Mips] Fix big-endian va_arg of vectors smaller than a slot (#247572)"
+        },
+        {
+            "hash": "32e8a3609aa2f7bf7d647d21f6c4d495d443f7ea",
+            "author_name": "Nicole Aschenbrenner",
+            "commit_date": "2026-12-02T16:52:49+01:00",
+            "subject": "[clang][OpenMP] Add no-loop SPMD kernel promotion (#224041)"
+        },
+        {
+            "hash": "616fb2787ce4de02604661a839a3855534fc2749",
+            "author_name": "Brad Smith",
+            "commit_date": "2026-12-02T10:54:18-05:00",
+            "subject": "[Sparc] Don't drop inline asm clobbers of %f32-%f62 (#247789)"
+        },
+        {
+            "hash": "f47c10b0908ac53c9b9faf3b52b3e2f78d7ff4ad",
+            "author_name": "Charles Zablit",
+            "commit_date": "2026-12-02T15:55:54Z",
+            "subject": "[lldb][Windows] Forward the inferior's output before reporting a stop (#248088)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -349467,6 +349497,20 @@
             "author_name": "artagnon",
             "commit_date": "2026-12-02T14:56:10Z",
             "subject": "[KnownBitsDataflow] Proof of concept with InstCombine (#\u200b177616)"
+        }
+    ],
+    "llvmbot\/perf\/pr-248097": [
+        {
+            "hash": "a167da3882d84c3cec2eed247ea0c6c6c1145c1c",
+            "author_name": "Arseniy Obolenskiy",
+            "commit_date": "2026-12-02T16:41:14+01:00",
+            "subject": "[AMDGPU] Invalidate stale UniformityInfo entries in 64-bit div\/rem expansion (#215460)"
+        },
+        {
+            "hash": "dbec1d2ffa2e75ae662e609961cc18564157fb13",
+            "author_name": "npmania",
+            "commit_date": "2026-12-02T15:54:02Z",
+            "subject": "[Passes][Inliner] Inline single-call local functions early (#\u200b248097)"
         }
     ]
 }
