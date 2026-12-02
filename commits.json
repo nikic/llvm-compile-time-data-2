@@ -318765,6 +318765,42 @@
             "author_name": "Edgar Aguilar",
             "commit_date": "2026-12-02T02:32:13Z",
             "subject": "[libFuzzer] Use TerminateProcess for immediate exits on Windows (#247877)"
+        },
+        {
+            "hash": "42de2e0c960958c55c6722b16c74e270f56baefe",
+            "author_name": "Yaxun (Sam) Liu",
+            "commit_date": "2026-12-01T21:49:16-05:00",
+            "subject": "[AMDGPU] Respect retained occupancy when comparing schedules"
+        },
+        {
+            "hash": "5e3ec1b37b87ce150ee58382eed389ab716e6ef1",
+            "author_name": "Nico Weber",
+            "commit_date": "2026-12-01T21:54:15-05:00",
+            "subject": "[gn build] Port 0f7957afa2bc (#247902)"
+        },
+        {
+            "hash": "d394c049d8189810bc2dc77551bcdfdfb1aee7f8",
+            "author_name": "Nico Weber",
+            "commit_date": "2026-12-01T21:54:37-05:00",
+            "subject": "[gn build] Port 5c5723624955 (#247903)"
+        },
+        {
+            "hash": "4619c8bbf0e84bca3c444acad4859a61835a1856",
+            "author_name": "Keith Smiley",
+            "commit_date": "2026-12-01T20:54:41-06:00",
+            "subject": "[bazel] Add -lrt to openmp (#247866)"
+        },
+        {
+            "hash": "9fb9b5dfa0dfab9aac2e0a842d2da47b51f28a18",
+            "author_name": "Nico Weber",
+            "commit_date": "2026-12-01T21:55:18-05:00",
+            "subject": "[gn build] Port ac1c9a26517a (#247904)"
+        },
+        {
+            "hash": "a2559f9fe2b57431abcfe8916d9f56555b82d394",
+            "author_name": "Nico Weber",
+            "commit_date": "2026-12-01T21:55:41-05:00",
+            "subject": "[gn build] Port f59521e7ec81 (#247905)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -348643,6 +348679,20 @@
             "author_name": "jroelofs",
             "commit_date": "2026-12-02T00:48:11Z",
             "subject": "[ConstraintElim] Fold the observed doesHold depth into the decomposition cache key (#\u200b247302)"
+        }
+    ],
+    "llvmbot\/perf\/pr-241642": [
+        {
+            "hash": "bb6c5944ad071d9646916ac0d7fc40bb35443d58",
+            "author_name": "Edgar Aguilar",
+            "commit_date": "2026-12-02T02:32:13Z",
+            "subject": "[libFuzzer] Use TerminateProcess for immediate exits on Windows (#247877)"
+        },
+        {
+            "hash": "239f6ff7f48055899eb64d6b94cf07c4039b6b2f",
+            "author_name": "4vtomat",
+            "commit_date": "2026-12-02T02:45:37Z",
+            "subject": "Reapply \"[RISCV][clang] Support XSfmm ABI attributes (#\u200b206260)\"  (#\u200b241642)"
         }
     ]
 }
