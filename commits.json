@@ -319761,6 +319761,18 @@
             "author_name": "Keith Smiley",
             "commit_date": "2026-12-02T12:17:14-08:00",
             "subject": "[bazel] Enable include scanning (#248169)"
+        },
+        {
+            "hash": "7bb0bdf09f1cf0ac8069e906498e7b5e7ce9c68e",
+            "author_name": "Finn Plummer",
+            "commit_date": "2026-12-02T20:33:20Z",
+            "subject": "[HLSL] Add support for SV_InnerCoverage (#237389)"
+        },
+        {
+            "hash": "d5ff1be6d816f0b3ae02092d435fdd09d9420334",
+            "author_name": "Jonas Devlieghere",
+            "commit_date": "2026-12-02T12:34:52-08:00",
+            "subject": "[lldb] Escape non-printable characters in thread and queue names (#248151)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -349813,6 +349825,20 @@
             "author_name": "AbhayKanhere",
             "commit_date": "2026-12-02T18:43:31Z",
             "subject": "[IndVarSimplify] Compare the other exit's count in optimizeLoopExits  (#\u200b243662)"
+        }
+    ],
+    "llvmbot\/perf\/pr-248210": [
+        {
+            "hash": "3231e9522b983c540829dc713ded208e485a1bee",
+            "author_name": "junfengd-nv",
+            "commit_date": "2026-12-02T14:43:01-05:00",
+            "subject": "[DAGCombiner] Don't fold fsub of identical fmul operands into FMA (#247293)"
+        },
+        {
+            "hash": "8e8e7cf9f609de1feae608ba01d61b0ca4d7db11",
+            "author_name": "KristofferC",
+            "commit_date": "2026-12-02T20:34:57Z",
+            "subject": "[SCEV] Cache the exact backedge-taken count (#\u200b248210)"
         }
     ]
 }
