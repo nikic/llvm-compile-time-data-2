@@ -319173,6 +319173,12 @@
             "author_name": "Luke Lau",
             "commit_date": "2026-12-02T19:41:34+08:00",
             "subject": "[InstCombine] Fold ctpop((X >> C) & M) -> ctpop(X & (M << C)) (#247998)"
+        },
+        {
+            "hash": "8e64412e8fe726bce7265b625497b050a1427029",
+            "author_name": "Jay Foad",
+            "commit_date": "2026-12-02T11:55:09Z",
+            "subject": "[AMDGPU] Preserve flags in min3\/max3 combines (#248023)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -348973,10 +348979,16 @@
             "subject": "[mlir][SPIR-V] Allow non-zero size in lifetime ops (#247281)"
         },
         {
-            "hash": "8275bf183c129bee16013a4f4b1f83ac81ac5eba",
+            "hash": "47cbf0c24077ab8bae84e69e71e483fe06436759",
             "author_name": "Luke Lau",
-            "commit_date": "2026-12-02T01:23:48+08:00",
+            "commit_date": "2026-12-02T01:43:00+08:00",
             "subject": "[VPlan] Erase dead recipes in combineRecipes"
+        },
+        {
+            "hash": "62801a51d94b7d288e14fc36631e71440b46553e",
+            "author_name": "Luke Lau",
+            "commit_date": "2026-12-02T19:57:48+08:00",
+            "subject": "Address review comments"
         }
     ],
     "lukel97\/perf\/loop-vectorize\/remove-dead-removeDeadRecipes": [
