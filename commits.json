@@ -319005,6 +319005,18 @@
             "author_name": "Steve Gustaman",
             "commit_date": "2026-12-02T08:33:55Z",
             "subject": "[LoopPredication] Register inserted assumptions with the AssumptionCache (#247964)"
+        },
+        {
+            "hash": "b6d7b736a964a0d69082f0e15103029fb892c6ba",
+            "author_name": "Garvit Gupta",
+            "commit_date": "2026-12-02T14:39:21+05:30",
+            "subject": "[RISCV] Improve Xqcilo wide stack accesses beyond simm26 in PEI (#245876)"
+        },
+        {
+            "hash": "eed040f7b6fa3105d7be846f46b9d17d8b29eb8e",
+            "author_name": "INTENTION",
+            "commit_date": "2026-12-02T09:10:41Z",
+            "subject": "[InstCombine] Don't fold vector select with scalar cond into scmp\/ucmp (#247947)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -348919,6 +348931,20 @@
             "author_name": "Fangrui Song",
             "commit_date": "2026-12-01T19:16:12-08:00",
             "subject": "[IR] DbgMarker index + Instruction::getNumber with InstCombine worklist (prototype, measurement only)"
+        }
+    ],
+    "fhahn\/perf\/df-traversal2": [
+        {
+            "hash": "3540393d2114e0b1596aab79c11f794b90f17148",
+            "author_name": "Steve Gustaman",
+            "commit_date": "2026-12-02T08:33:55Z",
+            "subject": "[LoopPredication] Register inserted assumptions with the AssumptionCache (#247964)"
+        },
+        {
+            "hash": "72cfc09ec3d4727d504553e739ab072e79b080ba",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-12-02T09:07:27Z",
+            "subject": "[ADT] Add DepthFirstTraversal, return it from depth_first (NFC)."
         }
     ]
 }
