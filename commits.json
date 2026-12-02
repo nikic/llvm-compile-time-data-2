@@ -319131,6 +319131,24 @@
             "author_name": "Alexis Engelke",
             "commit_date": "2026-12-02T11:02:52Z",
             "subject": "[ARM][NFC] Fix compilation with GCC <9 (#248007)"
+        },
+        {
+            "hash": "ee905b98cc18c4f900390cfde67380206a2a534a",
+            "author_name": "Simon Pilgrim",
+            "commit_date": "2026-12-02T11:08:46Z",
+            "subject": "[X86] isGuaranteedNotToBeUndefOrPoisonForTargetNode - pass DemandedElts to X86ISD::VSRAI\/VSHLI\/VSRLI arguments (#248012)"
+        },
+        {
+            "hash": "a7b014f683a1f1f937ded703d10c243375605a87",
+            "author_name": "Pawe\u0142 Bylica",
+            "commit_date": "2026-12-02T11:12:58Z",
+            "subject": "[X86] EltsFromConsecutiveLoads - match reversed frozen loads (#247818)"
+        },
+        {
+            "hash": "27d865a7f8e41aa779657e9f0a5cae950103d77d",
+            "author_name": "Joel Walker",
+            "commit_date": "2026-12-02T11:15:12Z",
+            "subject": "[DAG] canCreateUndefOrPoison - add VECREDUCE_AND\/OR\/XOR\/SMIN\/SMAX\/UMIN\/UMAX handling (#244326)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -349073,6 +349091,20 @@
             "author_name": "jroelofs",
             "commit_date": "2026-12-02T10:13:09Z",
             "subject": "[ConstraintElim] A signed sub of operands with same signs cannot wrap (#\u200b247393)"
+        }
+    ],
+    "llvmbot\/perf\/pr-229035": [
+        {
+            "hash": "ee905b98cc18c4f900390cfde67380206a2a534a",
+            "author_name": "Simon Pilgrim",
+            "commit_date": "2026-12-02T11:08:46Z",
+            "subject": "[X86] isGuaranteedNotToBeUndefOrPoisonForTargetNode - pass DemandedElts to X86ISD::VSRAI\/VSHLI\/VSRLI arguments (#248012)"
+        },
+        {
+            "hash": "8c5d8000ad8a6464cfc1ad473aa6fc28d3b9e6c5",
+            "author_name": "osa1",
+            "commit_date": "2026-12-02T11:14:23Z",
+            "subject": "[SimplifyCFG] Optimize switches on constant globals loads (#\u200b229035)"
         }
     ]
 }
