@@ -319707,6 +319707,12 @@
             "author_name": "Jon Roelofs",
             "commit_date": "2026-12-02T11:12:06-08:00",
             "subject": "[ConstraintElim] A signed sub of operands with same signs cannot wrap (#247393)"
+        },
+        {
+            "hash": "cbc9f26dfd67143e8d8c635fa6834e71e53bc64b",
+            "author_name": "Pawe\u0142 Bylica",
+            "commit_date": "2026-12-02T20:21:50+01:00",
+            "subject": "[DAG] Add trunc(select) narrowing tests (NFC) (#248034)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -349561,15 +349567,15 @@
     ],
     "llvmbot\/perf\/pr-247864": [
         {
-            "hash": "7c3d7ba8e1983b8811781585f5e74e67d72f04f4",
-            "author_name": "Krzysztof J\u0119druczyk",
-            "commit_date": "2026-12-02T00:14:21Z",
-            "subject": "[tsan] Intercept C11 cnd_* functions on glibc (#247719)"
+            "hash": "adc7aece1b78216c89716c3100758e1fba1aefa6",
+            "author_name": "Jon Roelofs",
+            "commit_date": "2026-12-02T11:12:06-08:00",
+            "subject": "[ConstraintElim] A signed sub of operands with same signs cannot wrap (#247393)"
         },
         {
-            "hash": "194ad391188abc7ff1dc470c8ab6ad2afa0dbb64",
+            "hash": "db39d4a06112bcf4f9d7e2d2a700c0b5688013f7",
             "author_name": "AbhayKanhere",
-            "commit_date": "2026-12-02T00:28:48Z",
+            "commit_date": "2026-12-02T19:21:08Z",
             "subject": "[SCEV] cmp umin(X,E) , E  canonicalized facts  (#\u200b247864)"
         }
     ],
