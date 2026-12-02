@@ -319179,6 +319179,24 @@
             "author_name": "Jay Foad",
             "commit_date": "2026-12-02T11:55:09Z",
             "subject": "[AMDGPU] Preserve flags in min3\/max3 combines (#248023)"
+        },
+        {
+            "hash": "8ca2e6eb2778d535ffd239152cc7a9c8b80667d8",
+            "author_name": "David Sherwood",
+            "commit_date": "2026-12-02T12:17:10Z",
+            "subject": "Reland \"Improve isGuaranteedNotToBeUndefOrPoison for global variables (#247136)\" (#247682)"
+        },
+        {
+            "hash": "e56060ee1067add636140e9170fa132f7b445c69",
+            "author_name": "Simon Pilgrim",
+            "commit_date": "2026-12-02T12:22:15Z",
+            "subject": "[DAG] visitEXTRACT_VECTOR_ELT - fix shadow warning. (#248027)"
+        },
+        {
+            "hash": "0a3c6c52fd467c907e1b8c1f14b2172c13262a1b",
+            "author_name": "Simon Pilgrim",
+            "commit_date": "2026-12-02T12:23:47Z",
+            "subject": "[X86] Only drop VZEXT_MOVL node if the upper elements are known zero and never undef\/poison (#245048)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -349141,6 +349159,26 @@
             "author_name": "osa1",
             "commit_date": "2026-12-02T11:14:23Z",
             "subject": "[SimplifyCFG] Optimize switches on constant globals loads (#\u200b229035)"
+        }
+    ],
+    "osa1\/perf\/simplifycfg_prototype_dead_fold": [
+        {
+            "hash": "ee905b98cc18c4f900390cfde67380206a2a534a",
+            "author_name": "Simon Pilgrim",
+            "commit_date": "2026-12-02T11:08:46Z",
+            "subject": "[X86] isGuaranteedNotToBeUndefOrPoisonForTargetNode - pass DemandedElts to X86ISD::VSRAI\/VSHLI\/VSRLI arguments (#248012)"
+        },
+        {
+            "hash": "0f66f45df9e64deff52d3e01f0125f892d36e7cc",
+            "author_name": "\u00d6mer Sinan A\u011facan",
+            "commit_date": "2026-12-02T11:10:52Z",
+            "subject": "[SimplifyCFG] Optimize switches on constant globals loads"
+        },
+        {
+            "hash": "773abca68bc9c21d837b3ab06f429fa42c818bd5",
+            "author_name": "\u00d6mer Sinan A\u011facan",
+            "commit_date": "2026-12-02T12:17:49Z",
+            "subject": "[SimplifyCFG][DO NOT MERGE] Put the const table switch fold behind an off-by-default flag"
         }
     ]
 }
