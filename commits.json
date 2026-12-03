@@ -320727,6 +320727,36 @@
             "author_name": "Alexey Bataev",
             "commit_date": "2026-12-03T09:40:33-05:00",
             "subject": "[AArch64]Add extra tests for repeated lower half of 128bit build vectors, NFC"
+        },
+        {
+            "hash": "e6dcb88f072595977b3f036acc2683fb4a550a5f",
+            "author_name": "azwolski",
+            "commit_date": "2026-12-03T15:54:41+01:00",
+            "subject": "[Object][GOFF] Fix sign extension in RLD relocation type (#235719)"
+        },
+        {
+            "hash": "e758f69f3b982ab5ec73f5cdadd6a9605b9c98b8",
+            "author_name": "Dmitry Sidorov",
+            "commit_date": "2026-12-03T14:55:26Z",
+            "subject": "[NFC][SLP] Pre-commit test for the mask of the best single gathered entry (#248452)"
+        },
+        {
+            "hash": "4428687acb1637909ea1ac007f8c84db5cb7012e",
+            "author_name": "Nico Weber",
+            "commit_date": "2026-12-03T09:57:41-05:00",
+            "subject": "[gn] port 4e9dcc67508e (#248468)"
+        },
+        {
+            "hash": "66f8c2f3fe55618ba3650a500cc0ddfff948e92d",
+            "author_name": "Nico Weber",
+            "commit_date": "2026-12-03T09:58:26-05:00",
+            "subject": "[gn] port 084a059214f0 (#248467)"
+        },
+        {
+            "hash": "ecdd0830cc3f28d99921529238759f479d92daec",
+            "author_name": "Romaric Jodin",
+            "commit_date": "2026-12-03T06:58:55-08:00",
+            "subject": "[AST] Avoid base-to-derived cast in Redeclarable constructor (#238335)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -350849,6 +350879,20 @@
             "author_name": "amd-bturkels",
             "commit_date": "2026-12-03T14:41:30Z",
             "subject": "[CodeGen] Hash MachineCSE expressions with a single xxh3 call (NFC) (#\u200b248284)"
+        }
+    ],
+    "cofibrant\/perf\/cofibrant\/postra-store-sequencing": [
+        {
+            "hash": "c99f32ca9e5361a2006927ca6839a4eb93832d0e",
+            "author_name": "Amir Ayupov",
+            "commit_date": "2026-12-03T13:05:38+01:00",
+            "subject": "[BOLT][test] Fix LongJmp tentative tests (#248391)"
+        },
+        {
+            "hash": "7f2b8d1361c409d2a770e1406831a57388db83f4",
+            "author_name": "Nathan Corbyn",
+            "commit_date": "2026-12-03T14:56:41Z",
+            "subject": "[PostMISched] Try disabling store sequencing post-RA"
         }
     ]
 }
