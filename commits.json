@@ -321495,6 +321495,24 @@
             "author_name": "Jon Roelofs",
             "commit_date": "2026-12-03T12:48:30-08:00",
             "subject": "[ConstraintElim] Fold the observed doesHold depth into the decomposition cache key (#247302)"
+        },
+        {
+            "hash": "a6b99ea360f294175103da1551e1681400a4e2a8",
+            "author_name": "Jeffrey Byrnes",
+            "commit_date": "2026-12-03T12:50:34-08:00",
+            "subject": "[AMDGPU] Replace getRepeatRate with getBlockingCycles (#239855)"
+        },
+        {
+            "hash": "0c2b8414659e6527efdbad583dc7ff59939b2d61",
+            "author_name": "Alexey Bataev",
+            "commit_date": "2026-12-03T15:57:26-05:00",
+            "subject": "[SLP][NFC]Add extra test for linear func args, NFC"
+        },
+        {
+            "hash": "ef2bdb2c4a94a95d5a34ea806b61e1c0e0ef1a89",
+            "author_name": "Yao Qi",
+            "commit_date": "2026-12-03T20:57:49Z",
+            "subject": "[lldb] Strip non-address bits from ValueObject GetPointerValue and CreateValueObjectFromAddress (#245607)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -351645,6 +351663,20 @@
             "author_name": "Matt Arsenault",
             "commit_date": "2026-12-03T13:26:01-05:00",
             "subject": "MIR block args all in one"
+        }
+    ],
+    "artagnon\/perf\/scfg-dt-enable": [
+        {
+            "hash": "5bb2855f2e888576f2c9a345a2c66ef7d6b4efdd",
+            "author_name": "Stanislav Bardyuk",
+            "commit_date": "2026-12-04T00:12:07+08:00",
+            "subject": "[Clang] Add the vector element option to the past-the-end and null pointer constexpr notes (#221820)"
+        },
+        {
+            "hash": "60984dc2ea8b29905d4039adaf0a4a72ad290e1f",
+            "author_name": "Ramkumar Ramachandra",
+            "commit_date": "2026-12-03T20:52:20Z",
+            "subject": "[SimplifyCFG] Enable RequireAndPreserveDomTree"
         }
     ]
 }
