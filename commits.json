@@ -321195,6 +321195,48 @@
             "author_name": "Ivan R. Ivanov",
             "commit_date": "2026-12-03T18:08:11Z",
             "subject": "[flang][Frontend] Add -fexperimental-openacc-exec (#247270)"
+        },
+        {
+            "hash": "1e1744cb39891aa5410bb6c48ebcac74505d7acc",
+            "author_name": "Christopher Bate",
+            "commit_date": "2026-12-03T11:15:18-07:00",
+            "subject": "[mlir][Presburger] Fix MAF duplicate div merging (#247440)"
+        },
+        {
+            "hash": "7ada3068047efa60930b0ef691c0c88b2cd8c551",
+            "author_name": "Arseniy Obolenskiy",
+            "commit_date": "2026-12-03T19:17:38+01:00",
+            "subject": "[MLGO] Reject EmitC models with mismatched input buffer sizes (#242629)"
+        },
+        {
+            "hash": "fc9f62705e03597e42e9b5bf35da2a37fbbdd43d",
+            "author_name": "Razvan Lupusoru",
+            "commit_date": "2026-12-03T10:26:50-08:00",
+            "subject": "[CIR][OpenACC] Attach acc global variable interfaces (#244313)"
+        },
+        {
+            "hash": "7d274426958f743d8ba212eb0e6413455a8322f9",
+            "author_name": "Arseniy Obolenskiy",
+            "commit_date": "2026-12-03T19:26:56+01:00",
+            "subject": "[SPIR-V] Lower constant memsets to global copies before ISel (#247249)"
+        },
+        {
+            "hash": "9e20251b846f102a73be6524ce313bd15f5dc2ab",
+            "author_name": "Christopher Bate",
+            "commit_date": "2026-12-03T11:27:12-07:00",
+            "subject": "[mlir][Presburger] NFC: Mark set ops nodiscard (#247433)"
+        },
+        {
+            "hash": "4d54d99d674998564da81c79c1faecf9e0d6002d",
+            "author_name": "forking-google-bazel-bot[bot]",
+            "commit_date": "2026-12-03T10:32:53-08:00",
+            "subject": "[Bazel] Fixes fc9f627 (#248608)"
+        },
+        {
+            "hash": "9cd8e5542954ccd19aed6011d54a9f8ff852bb3b",
+            "author_name": "Fangrui Song",
+            "commit_date": "2026-12-03T10:33:13-08:00",
+            "subject": "[diagtool] Parse find-diagnostic-id arguments without cl::opt (#246761)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -351331,6 +351373,20 @@
             "author_name": "Nathan Corbyn",
             "commit_date": "2026-12-03T14:56:41Z",
             "subject": "[PostMISched] Try disabling store sequencing post-RA"
+        }
+    ],
+    "arsenm\/perf\/mir-block-args-v14": [
+        {
+            "hash": "ce6bab09e864bb4462487ebf995dd91a0dd88662",
+            "author_name": "Deepak Shirke",
+            "commit_date": "2026-12-02T16:51:04Z",
+            "subject": "[AArch64][GlobalISel] Turn ANDs that clear a single lane into an insert of zero (#240841)"
+        },
+        {
+            "hash": "1725fd37de4943adde2f933671b2db2d7104f114",
+            "author_name": "Matt Arsenault",
+            "commit_date": "2026-12-03T13:26:01-05:00",
+            "subject": "MIR block args all in one"
         }
     ]
 }
