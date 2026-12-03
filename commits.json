@@ -321615,6 +321615,36 @@
             "author_name": "Vitaly Buka",
             "commit_date": "2026-12-03T16:53:53-05:00",
             "subject": "Revert \"[libc++] Add __new_at_least\" (#248673)"
+        },
+        {
+            "hash": "39b92a463a62c9bd6c9bf1cca0b49cebdfd5a715",
+            "author_name": "Brad Smith",
+            "commit_date": "2026-12-03T17:07:32-05:00",
+            "subject": "[lldb][OpenBSD] Add blank lines to NativeProcessOpenBSD for readability (NFC) (#248681)"
+        },
+        {
+            "hash": "735ebfeca535865611acb34dea4508c53823ea7d",
+            "author_name": "Tommy Chen",
+            "commit_date": "2026-12-03T17:12:10-05:00",
+            "subject": "[libc][math] Fix acoshf raising FE_INVALID on quiet NaN. (#248633)"
+        },
+        {
+            "hash": "99b45ff1e7513d069f3308099ee207315f4e297d",
+            "author_name": "Simon Pilgrim",
+            "commit_date": "2026-12-03T22:13:46Z",
+            "subject": "[X86] LowerBUILD_VECTOR - for [src, 0, .., 0] vectors ensure we freeze the i8\/i16 source before zero extending (#248666)"
+        },
+        {
+            "hash": "c3ffeca6bee13b3edb570807d2a3eba628c4f8b0",
+            "author_name": "Shilei Tian",
+            "commit_date": "2026-12-03T17:15:09-05:00",
+            "subject": "[Clang][CUDA][HIP] Fix Itanium mangler assertion on kernels in template arguments (#248543)"
+        },
+        {
+            "hash": "f870f78092be5c5556abd905ee5e5a3d5a1e77af",
+            "author_name": "Aditya Trivedi",
+            "commit_date": "2026-12-04T03:45:31+05:30",
+            "subject": "[flang] Treat omp.loop_nest bodies as loops in StackArrays (#248026)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -351793,6 +351823,20 @@
             "author_name": "tvolk131",
             "commit_date": "2026-12-03T21:55:59Z",
             "subject": "[GlobalsAA] Optimize `DeletionCallbackHandle::deleted()` (NFC) (#\u200b248677)"
+        }
+    ],
+    "llvmbot\/perf\/pr-248682": [
+        {
+            "hash": "080ee0b212c24e264ead0895548751661d8281bd",
+            "author_name": "Vitaly Buka",
+            "commit_date": "2026-12-03T16:53:53-05:00",
+            "subject": "Revert \"[libc++] Add __new_at_least\" (#248673)"
+        },
+        {
+            "hash": "bd2454a17e13790c65f1995f5318d8eb73795232",
+            "author_name": "artagnon",
+            "commit_date": "2026-12-03T22:02:47Z",
+            "subject": "[SimplifyCFG] Generalize BB-folding speculation-check over preds (#\u200b248682)"
         }
     ]
 }
