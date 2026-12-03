@@ -320715,6 +320715,18 @@
             "author_name": "Jay Foad",
             "commit_date": "2026-12-03T14:36:52Z",
             "subject": "[DAGCombiner] Match (setcc X, X, uno) in NaN-guard fp-to-int fold (#248004)"
+        },
+        {
+            "hash": "0fddaaf1b81b781ec92b5241a6462c0dcecfaf03",
+            "author_name": "Dounia Khaldi",
+            "commit_date": "2026-12-03T15:39:51+01:00",
+            "subject": "[SPIRV] Remove the MatrixAAndBTF32ComponentsINTEL cooperative matrix operand (#247691)"
+        },
+        {
+            "hash": "7b8dd96c075dc7a255da33f08b00be8dc006f01d",
+            "author_name": "Alexey Bataev",
+            "commit_date": "2026-12-03T09:40:33-05:00",
+            "subject": "[AArch64]Add extra tests for repeated lower half of 128bit build vectors, NFC"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -350823,6 +350835,20 @@
             "author_name": "Fangrui Song",
             "commit_date": "2026-12-02T22:03:39-08:00",
             "subject": "[IR] Add Instruction::getNumber"
+        }
+    ],
+    "llvmbot\/perf\/pr-248284": [
+        {
+            "hash": "7b6223aec68bfc29ac0572b4eaccec59e89821a6",
+            "author_name": "Juan Jos\u00e9 Garc\u00eda",
+            "commit_date": "2026-12-03T13:07:57Z",
+            "subject": "[MLIR][MemRefToLLVM] Fixing the type conversion of alloca_scope results (#247907)"
+        },
+        {
+            "hash": "84659c8410180a2738de4dfd1f99e6a53f451324",
+            "author_name": "amd-bturkels",
+            "commit_date": "2026-12-03T14:41:30Z",
+            "subject": "[CodeGen] Hash MachineCSE expressions with a single xxh3 call (NFC) (#\u200b248284)"
         }
     ]
 }
