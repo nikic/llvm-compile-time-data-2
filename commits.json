@@ -321603,6 +321603,18 @@
             "author_name": "Bryson Miller",
             "commit_date": "2026-12-03T22:36:17+01:00",
             "subject": "[MLIR][LLVM] Import nameless functions, aliases and ifuncs (#248261)"
+        },
+        {
+            "hash": "e0c38a45b0b9c1a1882c92b837b780fa1dbb2c4a",
+            "author_name": "Harrison Hao",
+            "commit_date": "2026-12-04T05:49:57+08:00",
+            "subject": "[AMDGPU] Remove unused r600 texture intrinsics. NFC (#248348)"
+        },
+        {
+            "hash": "080ee0b212c24e264ead0895548751661d8281bd",
+            "author_name": "Vitaly Buka",
+            "commit_date": "2026-12-03T16:53:53-05:00",
+            "subject": "Revert \"[libc++] Add __new_at_least\" (#248673)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -351767,6 +351779,20 @@
             "author_name": "Ramkumar Ramachandra",
             "commit_date": "2026-12-03T20:52:20Z",
             "subject": "[SimplifyCFG] Enable RequireAndPreserveDomTree"
+        }
+    ],
+    "llvmbot\/perf\/pr-248677": [
+        {
+            "hash": "864daa3cd51b6af5ea3b43a7b87b1885221a15e7",
+            "author_name": "Bryson Miller",
+            "commit_date": "2026-12-03T22:36:17+01:00",
+            "subject": "[MLIR][LLVM] Import nameless functions, aliases and ifuncs (#248261)"
+        },
+        {
+            "hash": "70ceee476418ce8298003abd6f09b097cf512d9c",
+            "author_name": "tvolk131",
+            "commit_date": "2026-12-03T21:55:59Z",
+            "subject": "[GlobalsAA] Optimize `DeletionCallbackHandle::deleted()` (NFC) (#\u200b248677)"
         }
     ]
 }
