@@ -322569,6 +322569,60 @@
             "author_name": "Matt Arsenault",
             "commit_date": "2026-12-04T15:29:33Z",
             "subject": "RegisterCoalescer: Drop unused value numbers after joining (#244089)"
+        },
+        {
+            "hash": "813cf7b2ae6b4ca225eef84e51fa16a1fbee9249",
+            "author_name": "Cathal Corbett",
+            "commit_date": "2026-12-04T15:35:18Z",
+            "subject": "[mlir][tosa] Propagate transposes through casts (#248448)"
+        },
+        {
+            "hash": "5050918f57d30890c9512bc1f9400cb64aa8494f",
+            "author_name": "Brad Smith",
+            "commit_date": "2026-12-04T10:37:38-05:00",
+            "subject": "[clang][Sparc] Fix -mfsmuld and -mno-fsmuld (#248766)"
+        },
+        {
+            "hash": "2ca612d050d8b81fe83f340eedbf276315833483",
+            "author_name": "Brad Smith",
+            "commit_date": "2026-12-04T10:38:03-05:00",
+            "subject": "[Sparc] Do not decode the reserved register conditions (#248749)"
+        },
+        {
+            "hash": "2f58461669c1eb0c7361cf2a819e12940fcf7f48",
+            "author_name": "Federico \"Fred\" Abrignani",
+            "commit_date": "2026-12-04T15:40:18Z",
+            "subject": "[X86] X86FixupSetCC - zero 16-bit MOVBE load destinations with xor instead of movzwl (#242676)"
+        },
+        {
+            "hash": "5a146ac1740d26cc58c049fb16065499886da9a5",
+            "author_name": "Arseniy Obolenskiy",
+            "commit_date": "2026-12-04T16:40:48+01:00",
+            "subject": "[SPIR-V] Drop Initializer on Workgroup variables in OpenCL (#248665)"
+        },
+        {
+            "hash": "41a5f255fa5222b12290f087b226d9082329e606",
+            "author_name": "YongKang Zhu",
+            "commit_date": "2026-12-04T09:42:14-06:00",
+            "subject": "[BOLT][AArch64] Copy constant islands when relaxation fails (#240486)"
+        },
+        {
+            "hash": "eaad25cf5315d58ef875109a0b887cfab4edb899",
+            "author_name": "Yaxun (Sam) Liu",
+            "commit_date": "2026-12-04T10:42:40-05:00",
+            "subject": "[clang][CUDA][HIP] Use host alignment for device globals"
+        },
+        {
+            "hash": "68d0a06dfc65cc58a52d55e5b0bf9d774bef9a6a",
+            "author_name": "Jiaye Fang",
+            "commit_date": "2026-12-04T15:42:51Z",
+            "subject": "[FunctionAttrs] Infer nofpclass top-down only when every use is a callee (#248939)"
+        },
+        {
+            "hash": "1023da8e4336fa9d0723a2927fba24f50349c064",
+            "author_name": "Jiaye Fang",
+            "commit_date": "2026-12-04T15:43:14Z",
+            "subject": "[InferAttrs] posix_memalign may write errnomem (#248941)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
