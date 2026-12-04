@@ -323085,6 +323085,24 @@
             "author_name": "edisongz",
             "commit_date": "2026-12-04T12:02:41-08:00",
             "subject": "[mlir][arith] Fix addi\/subi divisibility inference under wraparound (#248140)"
+        },
+        {
+            "hash": "505493a94193b8db706be2353001497f04053205",
+            "author_name": "David Green",
+            "commit_date": "2026-12-04T20:17:29Z",
+            "subject": "[AArch64][GlobalISel] Fold buildvector(unmerge) to shuffle (#243779)"
+        },
+        {
+            "hash": "2db13dd03c819108d93217fd32e685d4a2101d37",
+            "author_name": "Arseniy Obolenskiy",
+            "commit_date": "2026-12-04T21:18:32+01:00",
+            "subject": "[mlir][SPIR-V] Fix duplicate execution mode globals in SPIRVToLLVM (#239337)"
+        },
+        {
+            "hash": "508aa42c285810301713389dd5d9cdaca209f4b1",
+            "author_name": "Michael Kruse",
+            "commit_date": "2026-12-04T21:22:58+01:00",
+            "subject": "[Flang-RT] Introspect the values of int_fast16_t and int_fast32_t  (#248300)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -353387,6 +353405,20 @@
             "author_name": "zGoldthorpe",
             "commit_date": "2026-12-04T18:19:07Z",
             "subject": "[MISched] Reduce load dependencies on sequencing stores (#\u200b248630)"
+        }
+    ],
+    "llvmbot\/perf\/pr-248234": [
+        {
+            "hash": "a044d50452f048d4eaa1a154793f11b4b5057cfd",
+            "author_name": "Xaver Fabian",
+            "commit_date": "2026-12-04T09:04:48-08:00",
+            "subject": "[CodeGen] Port MIRAddFSDiscriminators to the new pass manager (#247977)"
+        },
+        {
+            "hash": "37965a7dcadceb31fd4928a7b5d8e183efc7421d",
+            "author_name": "lialan",
+            "commit_date": "2026-12-04T20:21:28Z",
+            "subject": "[InstCombine] Fold loads from consecutive constant integer arrays (#\u200b248234)"
         }
     ]
 }
