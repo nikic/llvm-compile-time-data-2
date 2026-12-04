@@ -323163,6 +323163,24 @@
             "author_name": "Timur Golubovich",
             "commit_date": "2026-12-04T20:43:05Z",
             "subject": "[DAGCombiner] Fold repeated operands before reassociating constants (#244490)"
+        },
+        {
+            "hash": "130e10ed430d47cfc55d5a0f957b57142e090d3b",
+            "author_name": "Robert Imschweiler",
+            "commit_date": "2026-12-04T21:48:48+01:00",
+            "subject": "[OpenMP] Use device scope for atomic constructs on the device (#240426)"
+        },
+        {
+            "hash": "f6669c7e48180cc5947627a3df83e218ecada9a8",
+            "author_name": "Daniel Paoliello",
+            "commit_date": "2026-12-04T12:50:14-08:00",
+            "subject": "[llvm-pdbutil] Add support for PDB FIXUP streams (#248728)"
+        },
+        {
+            "hash": "6761d85d6392ed7ec8d80aeeea90628b4d16fd76",
+            "author_name": "Jonas Devlieghere",
+            "commit_date": "2026-12-04T20:52:24Z",
+            "subject": "[lldb] Assign target.xml register numbers while parsing (#249067)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -353469,15 +353487,15 @@
     ],
     "llvmbot\/perf\/pr-248234": [
         {
-            "hash": "a044d50452f048d4eaa1a154793f11b4b5057cfd",
-            "author_name": "Xaver Fabian",
-            "commit_date": "2026-12-04T09:04:48-08:00",
-            "subject": "[CodeGen] Port MIRAddFSDiscriminators to the new pass manager (#247977)"
+            "hash": "f6669c7e48180cc5947627a3df83e218ecada9a8",
+            "author_name": "Daniel Paoliello",
+            "commit_date": "2026-12-04T12:50:14-08:00",
+            "subject": "[llvm-pdbutil] Add support for PDB FIXUP streams (#248728)"
         },
         {
-            "hash": "37965a7dcadceb31fd4928a7b5d8e183efc7421d",
+            "hash": "cdc9c4adf15207da84027d19c80469fc6d760925",
             "author_name": "lialan",
-            "commit_date": "2026-12-04T20:21:28Z",
+            "commit_date": "2026-12-04T20:52:55Z",
             "subject": "[InstCombine] Fold loads from consecutive constant integer arrays (#\u200b248234)"
         }
     ]
