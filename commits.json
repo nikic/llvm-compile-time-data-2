@@ -322887,6 +322887,24 @@
             "author_name": "Anton Yartsev",
             "commit_date": "2026-12-04T10:14:45-08:00",
             "subject": "[ThinLTO] Apply -vfsoverlay to distributed backend inputs (#236610)"
+        },
+        {
+            "hash": "0698fc8cd964817feab594e922b4b9d660c6084c",
+            "author_name": "Zibi Sarbinowski",
+            "commit_date": "2026-12-04T13:22:42-05:00",
+            "subject": "[SystemZ][z\/OS] Add i128 support for z\/OS XPLINK64 ABI (#223026)"
+        },
+        {
+            "hash": "0b3f480035d1997a525e2500187324b7259e22ca",
+            "author_name": "Aman Maurya",
+            "commit_date": "2026-12-04T23:53:20+05:30",
+            "subject": "[libc] Implement splice in fcntl (#248451)"
+        },
+        {
+            "hash": "9f736b140752131798c6c0c9eadf68f79017c91c",
+            "author_name": "Aman Maurya",
+            "commit_date": "2026-12-04T23:54:26+05:30",
+            "subject": "[libc] Implement preadv and pwritev in sys\/uio (#248377)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -353175,6 +353193,20 @@
             "author_name": "artagnon",
             "commit_date": "2026-12-04T17:01:00Z",
             "subject": "[InstCombine] Simplify calls by folding ops into phi (#\u200b248961)"
+        }
+    ],
+    "llvmbot\/perf\/pr-248630": [
+        {
+            "hash": "53fd54a98963b76a6bb153e12d4edf1425ce1ec2",
+            "author_name": "Arseniy Obolenskiy",
+            "commit_date": "2026-12-04T09:18:15+01:00",
+            "subject": "[IR2Vec] Replace -ml-inliner-ir2vec-vocab-file with -ml-inliner-use-ir2vec (#248649)"
+        },
+        {
+            "hash": "c4f4e4506640badb7fb4221d1a1dea7285a841bc",
+            "author_name": "zGoldthorpe",
+            "commit_date": "2026-12-04T18:19:07Z",
+            "subject": "[MISched] Reduce load dependencies on sequencing stores (#\u200b248630)"
         }
     ]
 }
