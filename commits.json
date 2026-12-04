@@ -322263,6 +322263,24 @@
             "author_name": "Ramkumar Ramachandra",
             "commit_date": "2026-12-04T11:11:02Z",
             "subject": "[SimplifyCFG] Strip DomTree (NFC) (#248854)"
+        },
+        {
+            "hash": "f4b7b08b1178651a3cd99c6c7b09ee410014813e",
+            "author_name": "Ramkumar Ramachandra",
+            "commit_date": "2026-12-04T11:23:33Z",
+            "subject": "[ValueTracking] Migrate significant-bits API to SQ (NFC) (#248632)"
+        },
+        {
+            "hash": "48ce927800d1da6e40d1acbaf4169c92899a0d5b",
+            "author_name": "Mehdi Amini",
+            "commit_date": "2026-12-04T11:26:28Z",
+            "subject": "[Polly][CMake] Order generated analysis and value-type headers (#248862)"
+        },
+        {
+            "hash": "428c5a44b7013bdd61331b6cbbda3386a595a35a",
+            "author_name": "Pawe\u0142 Bylica",
+            "commit_date": "2026-12-04T11:29:52Z",
+            "subject": "[VectorCombine] Fix crash on bitcasts of pointer vectors (#246660)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -352503,6 +352521,20 @@
             "author_name": "artagnon",
             "commit_date": "2026-12-04T10:27:14Z",
             "subject": "[SimplifyCFG] Strip DomTree (NFC) (#\u200b248854)"
+        }
+    ],
+    "llvmbot\/perf\/pr-237249": [
+        {
+            "hash": "f83a6da08a06bc2ed10b401413902f756d560753",
+            "author_name": "Arseniy Obolenskiy",
+            "commit_date": "2026-12-04T10:15:10Z",
+            "subject": "[MIR2Vec] Embed instructions inside bundles instead of the BUNDLE header (#248629)"
+        },
+        {
+            "hash": "aa2c6178bb8ab04418cfc391d115f9d98b5cc469",
+            "author_name": "sommerlukas",
+            "commit_date": "2026-12-04T11:26:48Z",
+            "subject": "[RegAllocFast] Fix premature freeing of tied subregister assignments (#\u200b237249)"
         }
     ]
 }
