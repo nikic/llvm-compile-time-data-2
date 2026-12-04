@@ -323277,6 +323277,18 @@
             "author_name": "Fu-Chiang Chang",
             "commit_date": "2026-12-04T22:33:49Z",
             "subject": "[RISCV][RuntimeDyld] Add RV64 call stubs to RuntimeDyld (#229469)"
+        },
+        {
+            "hash": "e04ddafea9f20359c67cbefeb8a759ddab271dba",
+            "author_name": "Erich Keane",
+            "commit_date": "2026-12-04T14:43:48-08:00",
+            "subject": "[CIR] Make redeclarations of a global replace\/get the right answer (#249001)"
+        },
+        {
+            "hash": "f6d930854fab0ead624652255fa3c6e167b19c84",
+            "author_name": "PiJoules",
+            "commit_date": "2026-12-04T14:46:40-08:00",
+            "subject": "[libc] Fix invalid operand propagation in SafeMemSize::operator* (#248644)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -353593,6 +353605,34 @@
             "author_name": "lialan",
             "commit_date": "2026-12-04T20:52:55Z",
             "subject": "[InstCombine] Fold loads from consecutive constant integer arrays (#\u200b248234)"
+        }
+    ],
+    "llvmbot\/perf\/pr-249042": [
+        {
+            "hash": "dcf8493df7e0a8515f553bfe356848f2747b31e9",
+            "author_name": "Dmitry Sidorov",
+            "commit_date": "2026-12-04T19:19:36Z",
+            "subject": "[SLP] Keep the lanes of the best single entry in the gather shuffle mask (#248483)"
+        },
+        {
+            "hash": "a03b89a1d5f7430977e7d87eb719f9303841d669",
+            "author_name": "jansvoboda11",
+            "commit_date": "2026-12-04T22:43:19Z",
+            "subject": "[clang] Start the identifier table with space for 4K identifiers (#\u200b249042)"
+        }
+    ],
+    "llvmbot\/perf\/pr-249043": [
+        {
+            "hash": "dcf8493df7e0a8515f553bfe356848f2747b31e9",
+            "author_name": "Dmitry Sidorov",
+            "commit_date": "2026-12-04T19:19:36Z",
+            "subject": "[SLP] Keep the lanes of the best single entry in the gather shuffle mask (#248483)"
+        },
+        {
+            "hash": "37f6b8875e8df06683376ce82b5f4a50d21c92d2",
+            "author_name": "jansvoboda11",
+            "commit_date": "2026-12-04T22:43:07Z",
+            "subject": "[clang] Start the identifier table with space for 8K identifiers (#\u200b249043)"
         }
     ]
 }
