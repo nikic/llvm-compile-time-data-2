@@ -323685,6 +323685,18 @@
             "author_name": "Cyrus Ding",
             "commit_date": "2026-12-05T16:05:50+08:00",
             "subject": "[DAGCombiner] Don't treat bitcast+extract_subvector as a truncate on big-endian (#245146)"
+        },
+        {
+            "hash": "5eb67a32cbde9b46efa52318f998f525a4d1830f",
+            "author_name": "Cl\u00e9ment Chigot",
+            "commit_date": "2026-12-05T08:08:04Z",
+            "subject": "[sanitizer] don't pass initial filename to libbacktrace (#243082)"
+        },
+        {
+            "hash": "bac75d7ee0d04ec4194a765497432f0adc24503d",
+            "author_name": "Harrison Hao",
+            "commit_date": "2026-12-05T16:09:21+08:00",
+            "subject": "[AMDGPU] Fold add into integer wmma accumulator (#248304)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -354029,6 +354041,20 @@
             "author_name": "jansvoboda11",
             "commit_date": "2026-12-04T22:43:07Z",
             "subject": "[clang] Start the identifier table with space for 8K identifiers (#\u200b249043)"
+        }
+    ],
+    "osa1\/perf\/drop_unnecessary_assumes": [
+        {
+            "hash": "844320436477cc606dc5fe1aeb1c48a10b8af537",
+            "author_name": "Schrodinger ZHU Yifan",
+            "commit_date": "2026-12-04T11:18:42-05:00",
+            "subject": "[libc][math] fix unreachable NaN handling in acospif and asinpif (#248134)"
+        },
+        {
+            "hash": "e5ffb11476cee2a79cdc0bf515eb9c79330779a5",
+            "author_name": "\u00d6mer Sinan A\u011facan",
+            "commit_date": "2026-12-05T08:11:10Z",
+            "subject": "Drop assumes at the end of -O3"
         }
     ]
 }
