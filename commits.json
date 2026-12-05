@@ -323871,6 +323871,18 @@
             "author_name": "Jeff Bailey",
             "commit_date": "2026-12-05T15:24:30Z",
             "subject": "[libc] Fix callonce ordering and futex wait loop (#249209)"
+        },
+        {
+            "hash": "e740bf599079f79d94efee72e46023ad2211bb2f",
+            "author_name": "Sean Perry",
+            "commit_date": "2026-12-05T10:44:07-05:00",
+            "subject": "[SystemZ][z\/OS]Add -fzos-le-char-mode=ascii (#248965)"
+        },
+        {
+            "hash": "71ec6cc3ade27b33e78ddf3675e4af3d5936a906",
+            "author_name": "Simon Pilgrim",
+            "commit_date": "2026-12-05T15:44:16Z",
+            "subject": "[PISA] PISAInstPrinter::printEnumOption remove default-only switch. NFC. (#249240)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -354243,6 +354255,20 @@
             "author_name": "Nikita Popov",
             "commit_date": "2026-12-05T12:01:41+01:00",
             "subject": "reorder"
+        }
+    ],
+    "llvmbot\/perf\/pr-249101": [
+        {
+            "hash": "8932712d6cfde2f51f82b6b8f329ae09f31d70fb",
+            "author_name": "Hui",
+            "commit_date": "2026-12-05T11:10:57Z",
+            "subject": "[libc++] Implement P2545R4 Read-Copy Update (RCU)  (#175451)"
+        },
+        {
+            "hash": "fc63c3b68f37761187c9d594a5c68d68a33b0e2d",
+            "author_name": "lialan",
+            "commit_date": "2026-12-05T15:42:03Z",
+            "subject": "Reland \"[AMDGPU] Give AV registers their own pressure set\" (#\u200b249101)"
         }
     ]
 }
