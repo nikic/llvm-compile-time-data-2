@@ -324561,6 +324561,12 @@
             "author_name": "Michal Paszkowski",
             "commit_date": "2026-12-06T22:50:08+01:00",
             "subject": "Reland \"[4\/7][PISA] Add PISA GlobalISel lowering, legalization and combiners #214373\" with a fix (#249488)"
+        },
+        {
+            "hash": "e1ae884c4e6451b23575d5f70d67c03ca01befcb",
+            "author_name": "Lee Wei",
+            "commit_date": "2026-12-06T13:50:59-08:00",
+            "subject": "[AArch64][GlobalISel][NFC] Add known bits test for G_ASSERT_ALIGN.  (#247413)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -354961,6 +354967,40 @@
             "author_name": "aokblast",
             "commit_date": "2026-12-06T06:48:33Z",
             "subject": "[GVN] Scan possible loads in transparent blocks before collecting predecessors (#\u200b249357)"
+        }
+    ],
+    "fhahn\/perf\/scev-guard-walk": [
+        {
+            "hash": "8f48937c9e245b178c237fc8fd8b9a157b7d7af9",
+            "author_name": "Brad Smith",
+            "commit_date": "2026-12-06T16:20:31-05:00",
+            "subject": "[lldb][NetBSD] Set the current thread when a thread stops (#249325)"
+        },
+        {
+            "hash": "72ca77b8493df0a90de3a6c726941fe8b87cbf1c",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-12-06T21:43:44Z",
+            "subject": "[SCEV] Don't skip guards dominating merge blocks inside loops."
+        }
+    ],
+    "fhahn\/perf\/scev-nowrap-with-range": [
+        {
+            "hash": "de3d18cc5584e7a284669633a701b31db6674c0e",
+            "author_name": "Brad Smith",
+            "commit_date": "2026-12-06T16:20:52-05:00",
+            "subject": "[lldb][NetBSD] Set the process group and session IDs (#249330)"
+        },
+        {
+            "hash": "20ecd3b85a90c821750d1a3533220fa7ba730317",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-12-06T21:56:55Z",
+            "subject": "[SCEV] Add tests for no-wrap facts that need operand ranges (NFC)"
+        },
+        {
+            "hash": "6dca29f88eb18ae037ad4a94f26d35d33199d58c",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-12-06T21:57:11Z",
+            "subject": "[SCEV] Use operand ranges in willNotOverflow"
         }
     ]
 }
