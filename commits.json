@@ -324345,6 +324345,12 @@
             "author_name": "Alexey Bataev",
             "commit_date": "2026-12-06T08:08:22-05:00",
             "subject": "[SLP]Do not group predecessor loads without copyable elements"
+        },
+        {
+            "hash": "12a533201aeb88e2e8012d9fcac12562301e5dba",
+            "author_name": "Simon Pilgrim",
+            "commit_date": "2026-12-06T13:19:47Z",
+            "subject": "[X86] combineAndnp - don't call SimplifyDemandedVectorElts on ANDNP(X,0)\/ANDNP(-1,X) patterns (#248474)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
