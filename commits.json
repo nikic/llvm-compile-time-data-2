@@ -324351,6 +324351,12 @@
             "author_name": "Simon Pilgrim",
             "commit_date": "2026-12-06T13:19:47Z",
             "subject": "[X86] combineAndnp - don't call SimplifyDemandedVectorElts on ANDNP(X,0)\/ANDNP(-1,X) patterns (#248474)"
+        },
+        {
+            "hash": "c1568852c9bb4fb6744014b44573f4f30892bf0a",
+            "author_name": "Simon Pilgrim",
+            "commit_date": "2026-12-06T13:59:07Z",
+            "subject": "[X86] Don't create v8i16 vselects on pre-SSE41 targets after legalization (#249415)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
