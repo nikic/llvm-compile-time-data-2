@@ -325233,6 +325233,18 @@
             "author_name": "Chen Miao",
             "commit_date": "2026-12-07T12:14:06Z",
             "subject": "[clang] Gate the SVE arithmetic fence test on Arm targets (#249692)"
+        },
+        {
+            "hash": "9f65179f640a21ed0425fd2e81af45d4a2c40d55",
+            "author_name": "Bal\u00e1zs Benics",
+            "commit_date": "2026-12-07T13:17:41+01:00",
+            "subject": "[analyzer][NFC] Use `llvm::enumerate` for parameter-index loops (#249694)"
+        },
+        {
+            "hash": "f8a894da6a67263ca6d52e6a97177f11ce2d2d84",
+            "author_name": "Bill Wendling",
+            "commit_date": "2026-12-07T04:21:42-08:00",
+            "subject": "[PowerPC] Use 64-bit registers for wide \"r\" inline asm operands (#239128)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -355761,6 +355773,20 @@
             "author_name": "Alexis Engelke",
             "commit_date": "2026-12-07T10:50:12Z",
             "subject": "enable clangir"
+        }
+    ],
+    "llvmbot\/perf\/pr-240302": [
+        {
+            "hash": "5aaf82441adc447845c96d4c6296519f12642052",
+            "author_name": "Zeyi Xu",
+            "commit_date": "2026-12-07T08:36:44+08:00",
+            "subject": "[clang-tidy][docs] Rewrite performance check docs to Markdown [1\/2] (#249439)"
+        },
+        {
+            "hash": "3f629b671dda90cd7c331e9daf39e416d35f8257",
+            "author_name": "20000419",
+            "commit_date": "2026-12-07T12:18:03Z",
+            "subject": "[AArch64] Don't use X9 as prologue scratch when it is live-in or callee-saved (#\u200b240302)"
         }
     ]
 }
