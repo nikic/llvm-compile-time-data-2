@@ -325011,6 +325011,12 @@
             "author_name": "Benjamin Maxwell",
             "commit_date": "2026-12-07T09:33:40Z",
             "subject": "[SDAG] Fix incorrect aligment in expandVECTOR_COMPRESS (#239607)"
+        },
+        {
+            "hash": "e728563ecbedb4b666cef7ec45b88b7a68a6d625",
+            "author_name": "Brad Smith",
+            "commit_date": "2026-12-07T04:37:57-05:00",
+            "subject": "[Mips] Emit the interrupt prologue stub after the stack adjustment (#245941)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -355513,6 +355519,26 @@
             "author_name": "Vitaly Buka",
             "commit_date": "2026-12-06T20:19:37-08:00",
             "subject": "[asan] Optimize FakeStack::SetShadow with kShadowPattern and inline copy\/fill"
+        }
+    ],
+    "aengelke\/perf\/cirtest": [
+        {
+            "hash": "c866781d60846f16835412ea2a3b715b3fa92454",
+            "author_name": "hitmoon",
+            "commit_date": "2026-12-06T18:51:24+01:00",
+            "subject": "[compiler-rt][LoongArch]: Fix __clear_cache on FreeBSD (#249441)"
+        },
+        {
+            "hash": "e932883b933f5df614cbc084f83cef9585c62792",
+            "author_name": "Alexis Engelke",
+            "commit_date": "2026-12-07T09:36:09Z",
+            "subject": "build clangir"
+        },
+        {
+            "hash": "042a73b472d39e7ed28a51f4588e38dd26356212",
+            "author_name": "Alexis Engelke",
+            "commit_date": "2026-12-07T09:37:14Z",
+            "subject": "enable clangir"
         }
     ]
 }
