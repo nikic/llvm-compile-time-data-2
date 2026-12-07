@@ -325671,6 +325671,60 @@
             "author_name": "nodecoda",
             "commit_date": "2026-12-07T08:45:05-08:00",
             "subject": "[mlir][gpu] Keep cross-lane ops out of conditionally executed regions (#247142)"
+        },
+        {
+            "hash": "8710009f6247754f7c1db449549cb037a0bba4a3",
+            "author_name": "LU-JOHN",
+            "commit_date": "2026-12-07T10:50:00-06:00",
+            "subject": "[SelectionDAG][AMDGPU] Expand subword loads to i64 to use i32 extload (#248186)"
+        },
+        {
+            "hash": "ef182d1039ffef500e23ca73fcfa233c61c40413",
+            "author_name": "Raul Tambre",
+            "commit_date": "2026-12-07T18:51:09+02:00",
+            "subject": "[cmake][llvm] Use CMAKE_MSVC_DEBUG_INFORMATION_FORMAT (#246362)"
+        },
+        {
+            "hash": "61f0ebc6c87df0c5549974c06b4d14294444a5ca",
+            "author_name": "DaKnig",
+            "commit_date": "2026-12-07T16:51:59Z",
+            "subject": "[SDAG] Allow S\/Zext in select-abd pattern (#191207)"
+        },
+        {
+            "hash": "c22598529ba9a0dcccdf36f37e55ed8141a27c8b",
+            "author_name": "Daniel Chen",
+            "commit_date": "2026-12-07T11:52:26-05:00",
+            "subject": "[flang][Semantics] Diagnose MERGE with polymorphic TSOURCE and non-polymorphic FSOURCE as SELECT TYPE selector (#246499)"
+        },
+        {
+            "hash": "472e17065b5001e63a56d24962474b995636ebf7",
+            "author_name": "Daniel Chen",
+            "commit_date": "2026-12-07T11:53:27-05:00",
+            "subject": "[flang][Semantics] Don't give named constants implicit ASYNCHRONOUS attribute (#246504)"
+        },
+        {
+            "hash": "042f7afa90192d64b3b32950e7e118749036631f",
+            "author_name": "forking-google-bazel-bot[bot]",
+            "commit_date": "2026-12-07T10:53:45-06:00",
+            "subject": "[Bazel] Fixes 15c14fa (#249817)"
+        },
+        {
+            "hash": "a09cfc29636b380b845db138f0c9164d84560df2",
+            "author_name": "Alexey Bataev",
+            "commit_date": "2026-12-07T11:55:47-05:00",
+            "subject": "[SLP]Restrict width-1 add reductions to zext i1"
+        },
+        {
+            "hash": "fd8de1c549315a8395fcf51a2392bcb8456212c8",
+            "author_name": "Craig Topper",
+            "commit_date": "2026-12-07T08:59:40-08:00",
+            "subject": "[RISCV][GISel] Use concrete types in regbank select tests. NFC (#248801)"
+        },
+        {
+            "hash": "6bd76f8051011d1bf0ccaa68c644c93a0851497a",
+            "author_name": "Craig Topper",
+            "commit_date": "2026-12-07T09:01:29-08:00",
+            "subject": "[RISCV][GISel] Use concrete types in RVV regbank select tests. (#248806)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -353229,6 +353283,12 @@
             "author_name": "Jon Roelofs",
             "commit_date": "2026-11-15T10:00:10-08:00",
             "subject": "fix -Wdangling"
+        },
+        {
+            "hash": "c2fc33819a821a345dd3f0d5d6e9b7e52b94fb59",
+            "author_name": "Jon Roelofs",
+            "commit_date": "2026-12-07T09:00:45-08:00",
+            "subject": "consumed is abi breaking"
         }
     ],
     "llvmbot\/perf\/pr-242818": [
