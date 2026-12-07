@@ -325857,6 +325857,30 @@
             "author_name": "Adam Smith",
             "commit_date": "2026-12-07T17:54:10Z",
             "subject": "[CIR][NFC] Shorten the static operator comment in emitCall (#249822)"
+        },
+        {
+            "hash": "9f446d8416d990b0d893c83e2c16fc7fdb476e5c",
+            "author_name": "Alexis Engelke",
+            "commit_date": "2026-12-07T19:00:10+01:00",
+            "subject": "[AArch64][NFC] Move FixupKind definitions to .def file (#249418)"
+        },
+        {
+            "hash": "eb43383fe44b28fdadaffae1f1eb74a8a520f40b",
+            "author_name": "Razvan Lupusoru",
+            "commit_date": "2026-12-07T18:03:51Z",
+            "subject": "[CIR][OpenACC] Implement PointerLikeType and PartialEntityAccessOpInterface (#244703)"
+        },
+        {
+            "hash": "30b544b184f4e172615c7d344570dbc485a8ddd1",
+            "author_name": "Fangrui Song",
+            "commit_date": "2026-12-07T10:05:53-08:00",
+            "subject": "[ELF,test] Test the COMDAT owner diagnostic with a bitcode owner (#249841)"
+        },
+        {
+            "hash": "bbbd9d39d2748eb6d14e25a9cd609cde282cc767",
+            "author_name": "Przemys\u0142aw Le\u015bniak",
+            "commit_date": "2026-12-07T18:08:13Z",
+            "subject": "[X86][Znver4] Fix Scalar WriteFMA resource throughput (#248233)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -356563,6 +356587,20 @@
             "author_name": "Florian Hahn",
             "commit_date": "2026-12-07T17:25:51Z",
             "subject": "[SCEV] Don't skip guards dominating merge blocks inside loops."
+        }
+    ],
+    "llvmbot\/perf\/pr-249767": [
+        {
+            "hash": "a09cfc29636b380b845db138f0c9164d84560df2",
+            "author_name": "Alexey Bataev",
+            "commit_date": "2026-12-07T11:55:47-05:00",
+            "subject": "[SLP]Restrict width-1 add reductions to zext i1"
+        },
+        {
+            "hash": "df83b8e7af5b6425849cd0ac38381635f289483c",
+            "author_name": "osa1",
+            "commit_date": "2026-12-07T18:07:24Z",
+            "subject": "[SimplifyCFG] Add range metadata to switch lookup table loads (#\u200b249767)"
         }
     ]
 }
