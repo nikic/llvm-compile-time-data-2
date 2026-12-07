@@ -326223,6 +326223,48 @@
             "author_name": "Vitaly Buka",
             "commit_date": "2026-12-07T13:24:39-08:00",
             "subject": "[libFuzzer] Don't allocate in interrupt handler outside of -fork mode (#242114)"
+        },
+        {
+            "hash": "440b1d6b2485ea0000ea9128e831bcf8660d4ba8",
+            "author_name": "Matt Arsenault",
+            "commit_date": "2026-12-07T16:39:33-05:00",
+            "subject": "CloneFunction: Use depth_first_ext to find reachable blocks (#249273)"
+        },
+        {
+            "hash": "dd92a40cd3abaa94a38bd17fb2b6c2d19e64c4b3",
+            "author_name": "Matt Arsenault",
+            "commit_date": "2026-12-07T16:42:42-05:00",
+            "subject": "RuntimeLibcalls: Change UNKNOWN_LIBCALL to 0 (#249886)"
+        },
+        {
+            "hash": "4fcadd2156f4acf39c9da1c9e910dbad56a24f0f",
+            "author_name": "Sam Elliott",
+            "commit_date": "2026-12-07T21:43:24Z",
+            "subject": "[RISCV] Align and clean up foldMemoryOperandImpl  (#248746)"
+        },
+        {
+            "hash": "79063a6c194881d4d13e04e57e91d4d2e7bc431c",
+            "author_name": "Slava Zakharin",
+            "commit_date": "2026-12-07T13:44:07-08:00",
+            "subject": "[flang] Inline fir.is_contiguous_box for whole arrays of any rank (#249118)"
+        },
+        {
+            "hash": "0684df707d19c04529f5cf2c93f52282da823b76",
+            "author_name": "Slava Zakharin",
+            "commit_date": "2026-12-07T13:45:26-08:00",
+            "subject": "[flang] Make box inquiry operations conditionally speculatable (#249107)"
+        },
+        {
+            "hash": "b3cd20d342be5ca4328c6751346c8797adcfc79e",
+            "author_name": "Slava Zakharin",
+            "commit_date": "2026-12-07T13:45:53-08:00",
+            "subject": "[flang] Check copy-in contiguity with fir.is_contiguous_box (#249106)"
+        },
+        {
+            "hash": "d0bb3e2e42aef7e618dab8857d4d03b410a76b97",
+            "author_name": "Slava Zakharin",
+            "commit_date": "2026-12-07T13:46:11-08:00",
+            "subject": "[flang] Lower IS_CONTIGUOUS to fir.is_contiguous_box (#249125)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
