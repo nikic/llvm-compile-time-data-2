@@ -325371,6 +325371,24 @@
             "author_name": "Nico Weber",
             "commit_date": "2026-12-07T09:06:09-05:00",
             "subject": "[gn build] Port 2216b973699f (#249752)"
+        },
+        {
+            "hash": "9c229a8a88a4c5f0c843856a42ae9a6f7ac59b34",
+            "author_name": "Timm Baeder",
+            "commit_date": "2026-12-07T15:17:25+01:00",
+            "subject": "[clang][bytecode] Add `Pointer::isIndexZero()` (#249699)"
+        },
+        {
+            "hash": "1b4717da2b195aab0a19d29d1bb5f92c15248651",
+            "author_name": "Nikita Popov",
+            "commit_date": "2026-12-07T14:20:53Z",
+            "subject": "[CodeGen] Avoid getResultElementType() (NFC) (#249738)"
+        },
+        {
+            "hash": "d9876a4f7139a46cf97b38fb5550bb78c5e82633",
+            "author_name": "Stephan T. Lavavej",
+            "commit_date": "2026-12-07T09:21:12-05:00",
+            "subject": "[libc++][test] Update `msvc_stdlib_force_include.h`, restoring fewer features removed by C++20 (#249568)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -355965,6 +355983,52 @@
             "author_name": "Yafet Beyene",
             "commit_date": "2026-12-07T05:15:52-08:00",
             "subject": "[IR][MLIR][Flang][Delinearization] Attach array operand bundles directly to LoadInst and StoreInst"
+        }
+    ],
+    "llvmbot\/perf\/pr-243289": [
+        {
+            "hash": "8568696b67dace0a1612790b49f4c9b9bf2a2841",
+            "author_name": "Maksim Shelegov",
+            "commit_date": "2026-12-07T14:06:23+01:00",
+            "subject": "[GlobalISel] Preserve pointer-width truncation in i2p_to_p2i (#240959)"
+        },
+        {
+            "hash": "c934ed05de9d788635aff28fca979c33e3d4f9fd",
+            "author_name": "gaul",
+            "commit_date": "2026-12-07T14:19:04Z",
+            "subject": "[X86] Rewrite MOV32ri of 0 to XOR when EFLAGS is dead (#\u200b243289)"
+        }
+    ],
+    "momchil-velikov\/perf\/disable-pre-lto-vec-1207.1": [
+        {
+            "hash": "4c7e6bc389ec18160f6e179f947fc7ff50367063",
+            "author_name": "Victor Campos",
+            "commit_date": "2026-12-02T14:19:18Z",
+            "subject": "[libc] Create AArch64BaremetalTestUtils and refactor existing Arm 32-bit file (#247228)"
+        },
+        {
+            "hash": "aaf64514999bc7949d504e3ba11e4f4bf7d95840",
+            "author_name": "Momchil Velikov",
+            "commit_date": "2026-12-07T14:23:33Z",
+            "subject": "[InlineCost] Expose library call constant folding to inline cost analysis"
+        },
+        {
+            "hash": "90b873b74bb052735cf4390e92dffa0f169c57bd",
+            "author_name": "Momchil Velikov",
+            "commit_date": "2026-12-07T14:23:36Z",
+            "subject": "[LoopUnroll] Add store to load forwarding optimization"
+        },
+        {
+            "hash": "8927de979978ef8892d4954130733b57eecd8fd9",
+            "author_name": "Momchil Velikov",
+            "commit_date": "2026-12-07T14:23:36Z",
+            "subject": "[PassBuilder] Add extra ModuleInliner\/SROA\/SimplifyCFG\/LICM to late FullLTO passes (#197678)"
+        },
+        {
+            "hash": "1e1136d92f066b87197a56841d449335447f734e",
+            "author_name": "Momchil Velikov",
+            "commit_date": "2026-12-07T14:23:36Z",
+            "subject": "Disable pre-link LTO vectorisation and loop unroll for at O2 and O3 optimisation levels (#195886)"
         }
     ]
 }
