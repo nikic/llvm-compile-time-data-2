@@ -325965,6 +325965,54 @@
             "author_name": "Duo Wang",
             "commit_date": "2026-12-07T10:52:43-08:00",
             "subject": "[green-dragon] Run clang stage 2 jobs on macos-arm64-xcode-27 nodes (#249162)"
+        },
+        {
+            "hash": "4e22a3df24b7bb5716870f37ccf22232529bbd25",
+            "author_name": "forking-google-bazel-bot[bot]",
+            "commit_date": "2026-12-07T11:00:10-08:00",
+            "subject": "[Bazel] Fixes 3027143 (#249865)"
+        },
+        {
+            "hash": "43ad0c04dd4b562c73125f2af681a233ac7c68ad",
+            "author_name": "Roland McGrath",
+            "commit_date": "2026-12-07T19:02:18Z",
+            "subject": "[libc] Implement strverscmp (GNU extension) (#249478)"
+        },
+        {
+            "hash": "6eddf748f46144772f3ebaabe1ed81824c34b00c",
+            "author_name": "Razvan Lupusoru",
+            "commit_date": "2026-12-07T11:02:23-08:00",
+            "subject": "[mlir][acc] Add parallelism mapping strategy for compute region (#249117)"
+        },
+        {
+            "hash": "b7d9898e72fb014211f542fe900b2f8051d0a253",
+            "author_name": "Jaeyong Lee",
+            "commit_date": "2026-12-07T19:03:38Z",
+            "subject": "[CIR] Add MinusOp::fold tests for poison and nsw (#240820)"
+        },
+        {
+            "hash": "b6f636ce992a627ef503f5a8fef6a68889f8ae2e",
+            "author_name": "Vaisman",
+            "commit_date": "2026-12-07T20:04:29+01:00",
+            "subject": "[mlir][vector] Add scalable vector tests to vector-transfer-unroll.mlir (#248663)"
+        },
+        {
+            "hash": "939879f365d9b5113e1fc04e472f586680808a79",
+            "author_name": "Duo Wang",
+            "commit_date": "2026-12-07T11:05:01-08:00",
+            "subject": "[SandboxVec] Fix cyclic module dependency between SandboxIR and Transforms (#249165)"
+        },
+        {
+            "hash": "428e76442abcbe0816528d28c15baaf53731fb62",
+            "author_name": "Nerixyz",
+            "commit_date": "2026-12-07T20:06:00+01:00",
+            "subject": "[lldb][NativePDB] Support `LF_ALIAS` (#249499)"
+        },
+        {
+            "hash": "8826bcfaf824bb6926e7e521731f1b7a22ee063b",
+            "author_name": "Arseniy Obolenskiy",
+            "commit_date": "2026-12-07T20:07:22+01:00",
+            "subject": "[CIR][HIP] Disable sanitizers for CUDA\/HIP compiler generated globals (#239184)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -356667,10 +356715,10 @@
             "subject": "[X86](NFC) Set accurate liveness information on MIR tests (#246326)"
         },
         {
-            "hash": "6563e83cbb933041cb1379c085df85443b822e17",
+            "hash": "3140c58420a7d3168a202992d81044534c33a5bb",
             "author_name": "Florian Hahn",
-            "commit_date": "2026-12-07T17:25:51Z",
-            "subject": "[SCEV] Don't skip guards dominating merge blocks inside loops."
+            "commit_date": "2026-12-07T19:06:47Z",
+            "subject": "[SCEV] Use computeConstantRange for the range of SCEVUnknown"
         }
     ],
     "llvmbot\/perf\/pr-249767": [
