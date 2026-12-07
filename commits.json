@@ -325779,6 +325779,24 @@
             "author_name": "Bal\u00e1zs Benics",
             "commit_date": "2026-12-07T18:13:16+01:00",
             "subject": "[analyzer][NFC] Replace `LikelyFalsePositiveSuppressionBRVisitor` with a helper (#249806)"
+        },
+        {
+            "hash": "64c5d2ac93b2b944e64e8a768eacda823a32c8c7",
+            "author_name": "Nathan Corbyn",
+            "commit_date": "2026-12-07T17:20:56Z",
+            "subject": "[X86](NFC) Set accurate liveness information on MIR tests (#246326)"
+        },
+        {
+            "hash": "510bc619e370da48cd6f48e466b17287878c3d85",
+            "author_name": "Michael G. Kazakov",
+            "commit_date": "2026-12-07T17:25:44Z",
+            "subject": "[libc++] Allow produce_macros_definition_for_std() to place #undefs under feature guards (#249802)"
+        },
+        {
+            "hash": "0e3bffdcf40fec8678880240f3ada9dd1043555c",
+            "author_name": "Fangrui Song",
+            "commit_date": "2026-12-07T09:26:36-08:00",
+            "subject": "[BPF] Declare command line options in TableGen (#249473)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -356189,15 +356207,15 @@
     ],
     "fhahn\/perf\/scev-guard-walk": [
         {
-            "hash": "8f48937c9e245b178c237fc8fd8b9a157b7d7af9",
-            "author_name": "Brad Smith",
-            "commit_date": "2026-12-06T16:20:31-05:00",
-            "subject": "[lldb][NetBSD] Set the current thread when a thread stops (#249325)"
+            "hash": "64c5d2ac93b2b944e64e8a768eacda823a32c8c7",
+            "author_name": "Nathan Corbyn",
+            "commit_date": "2026-12-07T17:20:56Z",
+            "subject": "[X86](NFC) Set accurate liveness information on MIR tests (#246326)"
         },
         {
-            "hash": "72ca77b8493df0a90de3a6c726941fe8b87cbf1c",
+            "hash": "be8d52b59419c93747317b5a4bf4171aba8903ac",
             "author_name": "Florian Hahn",
-            "commit_date": "2026-12-06T21:43:44Z",
+            "commit_date": "2026-12-07T17:25:17Z",
             "subject": "[SCEV] Don't skip guards dominating merge blocks inside loops."
         }
     ],
@@ -356471,6 +356489,20 @@
             "author_name": "dhruvachak",
             "commit_date": "2026-12-07T17:09:31Z",
             "subject": "[4\/5][AMDGPU] Enable physical register tracking in GCN trackers (#\u200b184275)"
+        }
+    ],
+    "fhahn\/perf\/scev-compute-range-unknown": [
+        {
+            "hash": "64c5d2ac93b2b944e64e8a768eacda823a32c8c7",
+            "author_name": "Nathan Corbyn",
+            "commit_date": "2026-12-07T17:20:56Z",
+            "subject": "[X86](NFC) Set accurate liveness information on MIR tests (#246326)"
+        },
+        {
+            "hash": "6563e83cbb933041cb1379c085df85443b822e17",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-12-07T17:25:51Z",
+            "subject": "[SCEV] Don't skip guards dominating merge blocks inside loops."
         }
     ]
 }
