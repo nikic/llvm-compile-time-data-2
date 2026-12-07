@@ -325413,6 +325413,24 @@
             "author_name": "jeanPerier",
             "commit_date": "2026-12-07T15:47:40+01:00",
             "subject": "[flang][cuda] Free host temporaries of assignment data transfers (#245182)"
+        },
+        {
+            "hash": "54ab65d3f37852aa7df1f42c92c853ffc579abb0",
+            "author_name": "Nikita Popov",
+            "commit_date": "2026-12-07T15:50:52+01:00",
+            "subject": "[Scalarizer] Enable IRBuilder GEP canonicalization (#249745)"
+        },
+        {
+            "hash": "ea64f416e69e457824aff79becf2f508e89ee0ca",
+            "author_name": "richardmilles",
+            "commit_date": "2026-12-07T15:54:31+01:00",
+            "subject": "[docs][PDB] Fix MSF Free Block Map interval wording (#214677)"
+        },
+        {
+            "hash": "808167cca1923abd4fda62f60397001a5a70842f",
+            "author_name": "Aman Maurya",
+            "commit_date": "2026-12-07T20:26:16+05:30",
+            "subject": "[CIR] Support StmtExpr in CIRGenFunction::emitLValue (#246199)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -356053,6 +356071,20 @@
             "author_name": "Momchil Velikov",
             "commit_date": "2026-12-07T14:23:36Z",
             "subject": "Disable pre-link LTO vectorisation and loop unroll for at O2 and O3 optimisation levels (#195886)"
+        }
+    ],
+    "nikic\/perf\/sdag-range-meta": [
+        {
+            "hash": "d9876a4f7139a46cf97b38fb5550bb78c5e82633",
+            "author_name": "Stephan T. Lavavej",
+            "commit_date": "2026-12-07T09:21:12-05:00",
+            "subject": "[libc++][test] Update `msvc_stdlib_force_include.h`, restoring fewer features removed by C++20 (#249568)"
+        },
+        {
+            "hash": "e84bc8910fc2350aa0dc33433ffc7333f8813492",
+            "author_name": "Nikita Popov",
+            "commit_date": "2026-12-07T15:58:34+01:00",
+            "subject": "[SDAG] Convert range attribute to range metadata for MMO"
         }
     ]
 }
