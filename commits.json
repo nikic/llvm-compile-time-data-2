@@ -326199,6 +326199,12 @@
             "author_name": "Alex Langford",
             "commit_date": "2026-12-07T13:06:56-08:00",
             "subject": "[lldb] Map ValueObject synthetic children using llvm::StringMap (#244462)"
+        },
+        {
+            "hash": "89bdff06c7c2ee291f6858d1238ee0d6d13601bd",
+            "author_name": "Chibuoyim (Wilson) Ogbonna",
+            "commit_date": "2026-12-07T21:17:38Z",
+            "subject": "[CIR] Preserve used\/retain on static local variables (#249705)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -356933,6 +356939,38 @@
             "author_name": "arsenm",
             "commit_date": "2026-12-07T20:56:55Z",
             "subject": "CloneFunction: Use depth_first_ext to find reachable blocks (#\u200b249273)"
+        }
+    ],
+    "fhahn\/perf\/scev-guard-walk-full": [
+        {
+            "hash": "2cca1233e9a21db34cac854620cdd1f800b365a5",
+            "author_name": "Evgenii Kudriashov",
+            "commit_date": "2026-12-07T19:50:35+01:00",
+            "subject": "[X86][ACE] Drop an operand of bsrinit (#247675)"
+        },
+        {
+            "hash": "e17f3ff830190ef4674b6cab1c9215bccce5fac8",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-12-07T20:54:35Z",
+            "subject": "[SCEV] Skip range of rewritten expr if original range is full (NFC)."
+        },
+        {
+            "hash": "38f633af1afa9bfbfbb239531f10ecb0b5c4ccfc",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-12-07T20:54:46Z",
+            "subject": "[SCEV] Don't collect guards for constant incoming values of phis (NFC)."
+        },
+        {
+            "hash": "e2722397aead0b75631a342bf071e4e55e2678be",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-12-07T20:54:59Z",
+            "subject": "[SCEV] Fold constant directly when rewriting (C + A) with guards (NFC)."
+        },
+        {
+            "hash": "5f8e9a3a3e66cca4534133dc9cc24123f5a5f345",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-12-07T21:09:38Z",
+            "subject": "[SCEV] Don't skip guards dominating merge blocks inside loops."
         }
     ]
 }
