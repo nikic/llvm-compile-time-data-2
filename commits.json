@@ -326091,6 +326091,18 @@
             "author_name": "Abhay Kanhere",
             "commit_date": "2026-12-07T19:45:40Z",
             "subject": "[SCEV]  Add cond != 0 from switch edges collected (#240606)"
+        },
+        {
+            "hash": "f519749d5ab1ad91074ce57c5859bea4b792daed",
+            "author_name": "Arseniy Obolenskiy",
+            "commit_date": "2026-12-07T20:48:45+01:00",
+            "subject": "[CIR] Fix missing triple error in EH ABI lowering (#249588)"
+        },
+        {
+            "hash": "a036894ee5f3239646b11df9a24e6f326fcc55e8",
+            "author_name": "Ben Langmuir",
+            "commit_date": "2026-12-07T11:51:42-08:00",
+            "subject": "[clang][deps] Add dependency scanning support for #embed (#249882)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -356403,15 +356415,15 @@
     ],
     "llvmbot\/perf\/pr-248234": [
         {
-            "hash": "f6669c7e48180cc5947627a3df83e218ecada9a8",
-            "author_name": "Daniel Paoliello",
-            "commit_date": "2026-12-04T12:50:14-08:00",
-            "subject": "[llvm-pdbutil] Add support for PDB FIXUP streams (#248728)"
+            "hash": "664739def20013de62adf75e90a1a0b75ddf5476",
+            "author_name": "Kunal Pathak",
+            "commit_date": "2026-12-07T11:30:52-08:00",
+            "subject": "[llvm-profgen] Account for indirect-call promotion limits in the CS pre-inliner (#243631)"
         },
         {
-            "hash": "cdc9c4adf15207da84027d19c80469fc6d760925",
+            "hash": "963b86397aca6844847390801785d17aace07676",
             "author_name": "lialan",
-            "commit_date": "2026-12-04T20:52:55Z",
+            "commit_date": "2026-12-07T19:55:15Z",
             "subject": "[InstCombine] Fold loads from consecutive constant integer arrays (#\u200b248234)"
         }
     ],
