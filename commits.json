@@ -355116,5 +355116,61 @@
             "commit_date": "2026-12-06T21:57:11Z",
             "subject": "[SCEV] Use operand ranges in willNotOverflow"
         }
+    ],
+    "vitalybuka\/perf\/asan_uar": [
+        {
+            "hash": "8f48937c9e245b178c237fc8fd8b9a157b7d7af9",
+            "author_name": "Brad Smith",
+            "commit_date": "2026-12-06T16:20:31-05:00",
+            "subject": "[lldb][NetBSD] Set the current thread when a thread stops (#249325)"
+        },
+        {
+            "hash": "6cd3c440dcbdde458cf570feda29cdacb459224a",
+            "author_name": "Vitaly Buka",
+            "commit_date": "2026-12-06T17:25:14-08:00",
+            "subject": "LLVM_ENABLE_PROJECTS"
+        },
+        {
+            "hash": "7cbea96309817ffa04e0900e7890a1945e7c8421",
+            "author_name": "Vitaly Buka",
+            "commit_date": "2026-12-06T17:25:14-08:00",
+            "subject": "UseAsan"
+        },
+        {
+            "hash": "0ca212e3190b62c2f90b272e550d78603ad7ce17",
+            "author_name": "Vitaly Buka",
+            "commit_date": "2026-12-06T17:27:08-08:00",
+            "subject": "[NFC][sanitizer_common] Define __has_builtin fallback in sanitizer_internal_defs.h"
+        },
+        {
+            "hash": "0365f3176ebc25cb352a056dcf36010d35c9464f",
+            "author_name": "Vitaly Buka",
+            "commit_date": "2026-12-06T17:27:08-08:00",
+            "subject": "[asan] Use MEM_TO_SHADOW in FakeStack SetShadow"
+        },
+        {
+            "hash": "75eb6705fbb1fdc8706e85fd8db3831456478e71",
+            "author_name": "Vitaly Buka",
+            "commit_date": "2026-12-06T17:27:08-08:00",
+            "subject": "[sanitizer_common] Add CopyBytesInline and FillBytesInline helpers"
+        },
+        {
+            "hash": "f0b16471d38086ad53d07e6e83987d687b9ab143",
+            "author_name": "Vitaly Buka",
+            "commit_date": "2026-12-06T17:27:09-08:00",
+            "subject": "[NFC][asan] Templatize SetShadow<ClassId> and extract SetShadowSlow"
+        },
+        {
+            "hash": "f287ecaa772f7924e4a8f550417facb0a01039d9",
+            "author_name": "Vitaly Buka",
+            "commit_date": "2026-12-06T17:27:09-08:00",
+            "subject": "[asan] Add UNLIKELY hints and relax SetShadow CHECK to DCHECK"
+        },
+        {
+            "hash": "a17d9283ef95b2746a4d263bff267773bb51ff74",
+            "author_name": "Vitaly Buka",
+            "commit_date": "2026-12-06T17:27:09-08:00",
+            "subject": "[asan] Optimize FakeStack::SetShadow with kShadowPattern and inline copy\/fill"
+        }
     ]
 }
