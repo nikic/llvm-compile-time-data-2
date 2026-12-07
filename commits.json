@@ -325725,6 +325725,60 @@
             "author_name": "Craig Topper",
             "commit_date": "2026-12-07T09:01:29-08:00",
             "subject": "[RISCV][GISel] Use concrete types in RVV regbank select tests. (#248806)"
+        },
+        {
+            "hash": "56924d8ff61e6bd5c18c591b7307df7ceab2f180",
+            "author_name": "Vaisman",
+            "commit_date": "2026-12-07T18:03:36+01:00",
+            "subject": "[mlir][vector] Keep the accumulator when unrolling vector.reduction (#249200)"
+        },
+        {
+            "hash": "7d8dcbe37d7120dc056fb2a4d856cd613a066e40",
+            "author_name": "Deepak Shirke",
+            "commit_date": "2026-12-07T09:04:02-08:00",
+            "subject": "[RISCV][GISel] Legalize scalable vector G_EXTRACT_VECTOR_ELT (#249419)"
+        },
+        {
+            "hash": "13fd42928a2d951a6cbd1a786a006869350971f1",
+            "author_name": "Md Abdullah Shahneous Bari",
+            "commit_date": "2026-12-07T11:04:33-06:00",
+            "subject": "[MLIR][GPU][XeVM] Pass compiler options to mgpuModuleLoadJIT (#246264)"
+        },
+        {
+            "hash": "1183d345fe015561729eb909829409f6470d7c84",
+            "author_name": "Ramkumar Ramachandra",
+            "commit_date": "2026-12-07T17:05:09Z",
+            "subject": "[InstCombine] Simplify calls by folding ops into phi (#248961)"
+        },
+        {
+            "hash": "a6d21e3412b72cb18a655b71619ccf2490773eda",
+            "author_name": "Ivan Kelarev",
+            "commit_date": "2026-12-07T09:10:45-08:00",
+            "subject": "[Attributor] Assign a new GUID to internalized function copies (#248607)"
+        },
+        {
+            "hash": "8c6d186c833b2f316f92c3c43c9fed6c45c17275",
+            "author_name": "Bal\u00e1zs Benics",
+            "commit_date": "2026-12-07T18:11:11+01:00",
+            "subject": "[analyzer][NFC] Simplify loops in `CheckSecuritySyntaxOnly.cpp` (#249804)"
+        },
+        {
+            "hash": "327b37f056492fbb26ae263916de732bfa8ce6d3",
+            "author_name": "Andrew Gontarek",
+            "commit_date": "2026-12-07T11:11:44-06:00",
+            "subject": "[lldb] Preload symbols with one task per thread (#245828)"
+        },
+        {
+            "hash": "7a7f590de3eaa20653d545f7f84e9873f5be0560",
+            "author_name": "Daniel Paoliello",
+            "commit_date": "2026-12-07T09:11:59-08:00",
+            "subject": "[lld][COFF] Emit the PDB FIXUP stream, and add support for dumping it (#245841)"
+        },
+        {
+            "hash": "379436a2b3d28be527de0b1c60cdf9722124b8a0",
+            "author_name": "Bal\u00e1zs Benics",
+            "commit_date": "2026-12-07T18:13:16+01:00",
+            "subject": "[analyzer][NFC] Replace `LikelyFalsePositiveSuppressionBRVisitor` with a helper (#249806)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -356397,6 +356451,26 @@
             "author_name": "Nikita Popov",
             "commit_date": "2026-12-07T15:58:34+01:00",
             "subject": "[SDAG] Convert range attribute to range metadata for MMO"
+        }
+    ],
+    "llvmbot\/perf\/pr-184275": [
+        {
+            "hash": "25d02b86a84eb687e7989c53f128fd21fdb270a2",
+            "author_name": "Simon Pilgrim",
+            "commit_date": "2026-11-28T18:23:24Z",
+            "subject": "[X86] Add tests showing failure to fold fsh(X,Y,undef\/poison) (#246870)"
+        },
+        {
+            "hash": "286e2a452d07622bc8f74a0310ae8c000f289666",
+            "author_name": "llvmbot",
+            "commit_date": "2026-12-06T14:02:26-06:00",
+            "subject": "Stacked PR base at ef466c71309acebf55dbfa9fd3ae3fe29c22cd17"
+        },
+        {
+            "hash": "67a1f38d4bfe43cad3bf0ca0edf743d6d0c55f1a",
+            "author_name": "dhruvachak",
+            "commit_date": "2026-12-07T17:09:31Z",
+            "subject": "[4\/5][AMDGPU] Enable physical register tracking in GCN trackers (#\u200b184275)"
         }
     ]
 }
