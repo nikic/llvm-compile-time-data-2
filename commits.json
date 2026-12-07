@@ -325635,6 +325635,42 @@
             "author_name": "Alexey Bataev",
             "commit_date": "2026-12-07T11:31:27-05:00",
             "subject": "[SLP][NFC]Add tests with incorrect sext\/zext minbiw analysis, NFC"
+        },
+        {
+            "hash": "15c14fa076a006763e84b9677f42eb2320fc5808",
+            "author_name": "anoopkg6",
+            "commit_date": "2026-12-07T17:32:47+01:00",
+            "subject": "[OpenMP][Atomic] Extend C int arguments of runtime calls per target (#241030)"
+        },
+        {
+            "hash": "bf5e528c52e5361d21caab31ef2b763eeb639d13",
+            "author_name": "Akun",
+            "commit_date": "2026-12-07T16:35:42Z",
+            "subject": "[MLIR][Vector] Avoid invalid chained reduction folding (#240304)"
+        },
+        {
+            "hash": "f77c2cf301b14ffbdd525f52a10779f49d13ecff",
+            "author_name": "jiel-nv",
+            "commit_date": "2026-12-07T08:36:38-08:00",
+            "subject": "[flang][NFC] Represent constant arrays with a single repeated value as splats (#247554)"
+        },
+        {
+            "hash": "b686fed8bb60579141d5b9590e06d0b5c138ac20",
+            "author_name": "Ilia Kuklin",
+            "commit_date": "2026-12-07T16:41:17Z",
+            "subject": "[lldb] Retrieve TypeSystem from ValueObjects and create a language fallback in DIL (#244664)"
+        },
+        {
+            "hash": "d68d288024fe45da4e8e5d9dc0d9c3454c2af222",
+            "author_name": "etiennep-chromium",
+            "commit_date": "2026-12-07T17:42:00+01:00",
+            "subject": "[Clang][Sema] Infer lifetime_capture_by(this) for STL emplace methods (#247683)"
+        },
+        {
+            "hash": "410fe67fc16d731b77cd331c5fcedbdb8d65dc4b",
+            "author_name": "nodecoda",
+            "commit_date": "2026-12-07T08:45:05-08:00",
+            "subject": "[mlir][gpu] Keep cross-lane ops out of conditionally executed regions (#247142)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -356225,10 +356261,22 @@
             "subject": "[Bazel] Fixes fa8c673 (#239250)"
         },
         {
-            "hash": "90cd2b6658c6bce791c9ef1a853c2f90d64fb05a",
+            "hash": "0fba1c9bcf8adaaf4dd969969d6ff1f761937273",
             "author_name": "Yafet Beyene",
-            "commit_date": "2026-12-07T05:15:52-08:00",
+            "commit_date": "2026-12-07T08:41:18-08:00",
             "subject": "[IR][MLIR][Flang][Delinearization] Attach array operand bundles directly to LoadInst and StoreInst"
+        },
+        {
+            "hash": "9bc610b3099ec86ab7a34f2e0c8dc2b23346844f",
+            "author_name": "Yafet Beyene",
+            "commit_date": "2026-12-07T08:41:19-08:00",
+            "subject": "[IR][Transforms] Avoid Use::getOperandNo() waymark walks in load\/store bundle pointer checks"
+        },
+        {
+            "hash": "c24b0e642de7502fcfc9f27f10b235402badc16b",
+            "author_name": "Yafet Beyene",
+            "commit_date": "2026-12-07T08:41:19-08:00",
+            "subject": "[IR] Restore UnaryInstruction to FixedNumOperandTraits<1> and inherit LoadInst from Instruction"
         }
     ],
     "llvmbot\/perf\/pr-243289": [
