@@ -325053,6 +325053,42 @@
             "author_name": "Manasij Mukherjee",
             "commit_date": "2026-12-07T11:34:18+01:00",
             "subject": "[llvm-reduce] Use FileCheck instead of Python for interestingness tests when possible (NFC) (#249131)"
+        },
+        {
+            "hash": "4ac01deef780001d54a83a6f4f29a3f7a618e9f0",
+            "author_name": "Alok Kumar Sharma",
+            "commit_date": "2026-12-07T16:08:54+05:30",
+            "subject": "[WholeProgramDevirt] [NFC] Type single-impl devirt target as GlobalValue (#249574)"
+        },
+        {
+            "hash": "01e656d88b5dbd19bf1aab972b73d9451cc43096",
+            "author_name": "Brad Smith",
+            "commit_date": "2026-12-07T05:39:27-05:00",
+            "subject": "[lldb][OpenBSD] Add fork following and memory regions (#248634)"
+        },
+        {
+            "hash": "90d2d47ada55047f06a0e53b6415b1b92572d730",
+            "author_name": "Yihang \"Corvo\" Liu",
+            "commit_date": "2026-12-07T11:42:42+01:00",
+            "subject": "[InstCombine] Only fold sincos pairs that always run together (#249657)"
+        },
+        {
+            "hash": "772e3b90dca6d3050e9807b8f872cee3a04b2dde",
+            "author_name": "Arseniy Obolenskiy",
+            "commit_date": "2026-12-07T10:44:20Z",
+            "subject": "[CIR] Set cir.triple in Lowering tests instead of REQUIRES (NFC) (#249667)"
+        },
+        {
+            "hash": "0d81838ac0637e56ba187fedbc11bae4cf9cc8fd",
+            "author_name": "Arseniy Obolenskiy",
+            "commit_date": "2026-12-07T11:48:30+01:00",
+            "subject": "[mlir][SPIR-V] Add missing colons to CHECK directives (NFC) (#249646)"
+        },
+        {
+            "hash": "f1475aac5d7f54f4295d673a06563523ab19bea3",
+            "author_name": "Raphael Isemann",
+            "commit_date": "2026-12-07T10:50:37Z",
+            "subject": "[lldb][Clike] Add NamedType (#245577)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -355571,9 +355607,15 @@
             "subject": "build clangir"
         },
         {
-            "hash": "a9817e938126ae7ff7b1fc89a25731ac20313dca",
+            "hash": "4373da3a08f0974a41a92fe02006d18c08135a29",
             "author_name": "Alexis Engelke",
-            "commit_date": "2026-12-07T10:28:45Z",
+            "commit_date": "2026-12-07T10:50:12Z",
+            "subject": "disable debuginfo"
+        },
+        {
+            "hash": "c80fbcc83fa9aa8241afb6a3c1b4ee1e05b6b3b6",
+            "author_name": "Alexis Engelke",
+            "commit_date": "2026-12-07T10:50:12Z",
             "subject": "enable clangir"
         }
     ]
