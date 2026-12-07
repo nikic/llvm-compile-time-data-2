@@ -325305,6 +325305,24 @@
             "author_name": "Raphael Isemann",
             "commit_date": "2026-12-07T13:13:55Z",
             "subject": "[lldb][test] Skip SocketTest.TCPFindFreePort unless sockets work (#249717)"
+        },
+        {
+            "hash": "215ebd048799d5680566aacd3252666e94229f6d",
+            "author_name": "Petar Jovanovic",
+            "commit_date": "2026-12-07T14:18:42+01:00",
+            "subject": "[RISCV] Fix RVV callee-saves in realigned frames (#244795)"
+        },
+        {
+            "hash": "5666e03675c3cf059fd6462caa6b1cd47b8b0525",
+            "author_name": "Ivan Kosarev",
+            "commit_date": "2026-12-07T13:19:29Z",
+            "subject": "[AMDGPU][AsmParser][NFC] Remove address-mode ImmTy operands (#249715)"
+        },
+        {
+            "hash": "d8b507d4a111c6c9d92b0cdf9ac972d925e797fa",
+            "author_name": "Matt Arsenault",
+            "commit_date": "2026-12-07T08:22:36-05:00",
+            "subject": "LoongArch: Use LastSubtargetCache in getSubtargetImpl (#248795)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -355847,6 +355865,44 @@
             "author_name": "20000419",
             "commit_date": "2026-12-07T12:18:03Z",
             "subject": "[AArch64] Don't use X9 as prologue scratch when it is live-in or callee-saved (#\u200b240302)"
+        }
+    ],
+    "momchil-velikov\/perf\/disable-pre-lto-vec-1207": [
+        {
+            "hash": "4c7e6bc389ec18160f6e179f947fc7ff50367063",
+            "author_name": "Victor Campos",
+            "commit_date": "2026-12-02T14:19:18Z",
+            "subject": "[libc] Create AArch64BaremetalTestUtils and refactor existing Arm 32-bit file (#247228)"
+        },
+        {
+            "hash": "09aa599391445703f9666b1123b0269eed1f89fe",
+            "author_name": "Momchil Velikov",
+            "commit_date": "2026-12-07T12:57:38Z",
+            "subject": "[InlineCost] Expose library call constant folding to inline cost analysis"
+        },
+        {
+            "hash": "6b17c4bafb50c2f9f75cecd38ee8a6e332652fe5",
+            "author_name": "Momchil Velikov",
+            "commit_date": "2026-12-07T12:57:49Z",
+            "subject": "[fixup] Enable libcall folding for inline cost only in pre-link FullLTO"
+        },
+        {
+            "hash": "fb984ea377b38ae20497ec54047eff56bc3d8fd8",
+            "author_name": "Momchil Velikov",
+            "commit_date": "2026-12-07T12:59:14Z",
+            "subject": "[LoopUnroll] Add store to load forwarding optimization"
+        },
+        {
+            "hash": "cb554a0ab537aa3530e14a485174d47baffc78ba",
+            "author_name": "Momchil Velikov",
+            "commit_date": "2026-12-07T12:59:38Z",
+            "subject": "[PassBuilder] Add extra ModuleInliner\/SROA\/SimplifyCFG\/LICM to late FullLTO passes (#197678)"
+        },
+        {
+            "hash": "0561dec91f337eac4f78bec8182a9f2225dd6ca4",
+            "author_name": "Momchil Velikov",
+            "commit_date": "2026-12-07T13:00:33Z",
+            "subject": "[fixup] Fix formatting"
         }
     ]
 }
