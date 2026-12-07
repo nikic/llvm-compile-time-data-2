@@ -326175,6 +326175,12 @@
             "author_name": "Stephan T. Lavavej",
             "commit_date": "2026-12-07T12:43:44-08:00",
             "subject": "[libc++][test] Revert `<charconv>` test coverage back to `char` and all signed and unsigned integer types (#249272)"
+        },
+        {
+            "hash": "268784b823027201e071565b3a47ea9453be8599",
+            "author_name": "Yaxun (Sam) Liu",
+            "commit_date": "2026-12-07T15:53:47-05:00",
+            "subject": "[HIP] Search include\/hipccl by default (#248798)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -356895,6 +356901,20 @@
             "author_name": "osa1",
             "commit_date": "2026-12-07T18:07:24Z",
             "subject": "[SimplifyCFG] Add range metadata to switch lookup table loads (#\u200b249767)"
+        }
+    ],
+    "llvmbot\/perf\/pr-249273": [
+        {
+            "hash": "d9e90fd83ac2cb43cac950872493cdb2f723335c",
+            "author_name": "Raphael Isemann",
+            "commit_date": "2026-12-07T13:13:55Z",
+            "subject": "[lldb][test] Skip SocketTest.TCPFindFreePort unless sockets work (#249717)"
+        },
+        {
+            "hash": "47b449d3951625ac55d4832f5bc459fee0f4126e",
+            "author_name": "arsenm",
+            "commit_date": "2026-12-07T20:56:55Z",
+            "subject": "CloneFunction: Use depth_first_ext to find reachable blocks (#\u200b249273)"
         }
     ]
 }
