@@ -327057,6 +327057,30 @@
             "author_name": "Michele Dionisio",
             "commit_date": "2026-12-08T11:01:59Z",
             "subject": "[AArch64] Fix Cortex-A53 floating-point latencies (#237524)"
+        },
+        {
+            "hash": "415d0340af626266708a3b40787686b7d01975b0",
+            "author_name": "Kristina Bessonova",
+            "commit_date": "2026-12-08T13:03:40+02:00",
+            "subject": "[llvm-dwarfutil] Preserve live global and TLS variables (#242342)"
+        },
+        {
+            "hash": "ee604c751d07c707326e24826ecce684977ebd2e",
+            "author_name": "Petar Jovanovic",
+            "commit_date": "2026-12-08T12:05:29+01:00",
+            "subject": "[SystemZ] Enable SlotIndexes compaction by default (#249746)"
+        },
+        {
+            "hash": "91f6cf8b23de6ee8ed401af3931e8e5c8f4026fe",
+            "author_name": "Pawe\u0142 Bylica",
+            "commit_date": "2026-12-08T12:09:03+01:00",
+            "subject": "[LoongArch] Match BSTRINS when an OR operand is already a BSTRPICK (#243557)"
+        },
+        {
+            "hash": "f426b720548fc61cd5d11bc727b7d61d760b3b2f",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-12-08T11:09:33Z",
+            "subject": "[ADT] Add DepthFirstTraversal, return it from depth_first (NFC). (#248029)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -357741,15 +357765,15 @@
     ],
     "fhahn\/perf\/scev-compute-range-unknown": [
         {
-            "hash": "64c5d2ac93b2b944e64e8a768eacda823a32c8c7",
-            "author_name": "Nathan Corbyn",
-            "commit_date": "2026-12-07T17:20:56Z",
-            "subject": "[X86](NFC) Set accurate liveness information on MIR tests (#246326)"
+            "hash": "f426b720548fc61cd5d11bc727b7d61d760b3b2f",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-12-08T11:09:33Z",
+            "subject": "[ADT] Add DepthFirstTraversal, return it from depth_first (NFC). (#248029)"
         },
         {
-            "hash": "3140c58420a7d3168a202992d81044534c33a5bb",
+            "hash": "e76eb0ff9a8a8e91b6be017c5e07eae61be1984f",
             "author_name": "Florian Hahn",
-            "commit_date": "2026-12-07T19:06:47Z",
+            "commit_date": "2026-12-08T11:10:23Z",
             "subject": "[SCEV] Use computeConstantRange for the range of SCEVUnknown"
         }
     ],
