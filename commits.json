@@ -326619,6 +326619,18 @@
             "author_name": "Chen Miao",
             "commit_date": "2026-12-08T11:32:57+08:00",
             "subject": "[clang][Lex] Assert that the framework directory lookup succeeds (#242800)"
+        },
+        {
+            "hash": "98a7725a0a7aa19e0c7fc732d4eab29fff61ab90",
+            "author_name": "Timm Baeder",
+            "commit_date": "2026-12-08T04:42:49+01:00",
+            "subject": "[clang][bytecode][NFC] Simplify Pointer::toRValue() (#249773)"
+        },
+        {
+            "hash": "7d24ef6d706a4516a144cdccd0f9ecfb2cadab66",
+            "author_name": "Timm Baeder",
+            "commit_date": "2026-12-08T04:46:20+01:00",
+            "subject": "[clang][bytecode] Check for unknown-size arrays in `Pointer::toRValue()` (#249755)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -357405,6 +357417,20 @@
             "author_name": "Jon Roelofs",
             "commit_date": "2026-12-07T16:38:30-08:00",
             "subject": "[ConstraintElim] Also try the inverse predicate when splitting signed min\/max"
+        }
+    ],
+    "arsenm\/perf\/cloner-reachable-blocks-block-numbers": [
+        {
+            "hash": "1d0a3818e7da1ddfd72153c4220d76632935f972",
+            "author_name": "Zack Johnson",
+            "commit_date": "2026-12-07T21:51:41-05:00",
+            "subject": "[lldb] Don't erase another section's entry in SetSectionUnloaded (#249835)"
+        },
+        {
+            "hash": "dd47c8a47ef0a3a635d7e5af5b54ae4295a0936b",
+            "author_name": "Matt Arsenault",
+            "commit_date": "2026-12-07T21:59:49-05:00",
+            "subject": "CloneFunction: Use block numbers to find unreachable cloned blocks"
         }
     ]
 }
