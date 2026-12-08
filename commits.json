@@ -327837,6 +327837,18 @@
             "author_name": "Julian Nagele",
             "commit_date": "2026-12-08T19:44:53Z",
             "subject": "[VPlan] Intersect GEP flags of sunk predicated store addresses (#247684)"
+        },
+        {
+            "hash": "ce64d77e5de7b81204a61dc27a24322fd17bbcab",
+            "author_name": "Brad Smith",
+            "commit_date": "2026-12-08T14:50:41-05:00",
+            "subject": "[Mips] Skip instructions that emit no code at a delay slot branch target (#248770)"
+        },
+        {
+            "hash": "f443885415bbfc3857e11df48a234f34fa54917b",
+            "author_name": "Brad Smith",
+            "commit_date": "2026-12-08T14:51:35-05:00",
+            "subject": "[Mips] Support llvm.eh.return in MIPS16 mode (#247824)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -358527,15 +358539,15 @@
     ],
     "fhahn\/perf\/scev-compute-range-unknown": [
         {
-            "hash": "f426b720548fc61cd5d11bc727b7d61d760b3b2f",
+            "hash": "f8e22ac9bf7a3d784959aaac09a3d07f9fe630ba",
             "author_name": "Florian Hahn",
-            "commit_date": "2026-12-08T11:09:33Z",
-            "subject": "[ADT] Add DepthFirstTraversal, return it from depth_first (NFC). (#248029)"
+            "commit_date": "2026-12-08T16:49:51Z",
+            "subject": "[SCEV] Skip range of rewritten expr if original range is full (NFC). (#250155)"
         },
         {
-            "hash": "e76eb0ff9a8a8e91b6be017c5e07eae61be1984f",
+            "hash": "cf85fa27c35e804f9ca2799c747127f0bd3957bf",
             "author_name": "Florian Hahn",
-            "commit_date": "2026-12-08T11:10:23Z",
+            "commit_date": "2026-12-08T19:49:38Z",
             "subject": "[SCEV] Use computeConstantRange for the range of SCEVUnknown"
         }
     ],
