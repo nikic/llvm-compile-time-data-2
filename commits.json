@@ -327945,6 +327945,48 @@
             "author_name": "rusat",
             "commit_date": "2026-12-08T13:00:22-08:00",
             "subject": "[libc] Enable mega table when LIBC_COPT_FLOAT_TO_STR_NO_SPECIALIZE_LD is set (#250202)"
+        },
+        {
+            "hash": "4345842bd116b3007e64b24a5c5d6ec63d519474",
+            "author_name": "Jianguo Yang",
+            "commit_date": "2026-12-08T21:10:23Z",
+            "subject": "[MLIR] Fix filtering of dynamically impossible rewrite patterns (#250051)"
+        },
+        {
+            "hash": "ca277249a2b064cf1b809c5e620e92121a13a995",
+            "author_name": "Craig Topper",
+            "commit_date": "2026-12-08T13:11:21-08:00",
+            "subject": "[GlobalISel][RISCV] Ensure integer trunc input in call lowering. (#249559)"
+        },
+        {
+            "hash": "c3743286d05610fe41e043f229eea270fb186558",
+            "author_name": "Raiyyan 3",
+            "commit_date": "2026-12-08T13:12:06-08:00",
+            "subject": "[cir] preserve side effects in expect builtins at -O0 (#250010)"
+        },
+        {
+            "hash": "809d515a17f0bb063eb2562b10fbcfa82c4d15e3",
+            "author_name": "Mike Lothian",
+            "commit_date": "2026-12-08T13:14:37-08:00",
+            "subject": "[libc] Add DTTOIF and IFTODT (#241690)"
+        },
+        {
+            "hash": "0bed6293d21382d77a7b3287c1a8b3d1701a0158",
+            "author_name": "Mike Lothian",
+            "commit_date": "2026-12-08T13:16:23-08:00",
+            "subject": "[libc] Return EBUSY from pthread_mutex_destroy on a locked mutex (#239986)"
+        },
+        {
+            "hash": "a0148003fda4d6b424816da68433b2175ce75fc4",
+            "author_name": "Raphael Moreira Zinsly",
+            "commit_date": "2026-12-08T13:16:43-08:00",
+            "subject": "[libc] Include limits.h in string_length.h (#249826)"
+        },
+        {
+            "hash": "b2815e8872417e0622a308a45a5ad4e6e6d5099c",
+            "author_name": "Mike Lothian",
+            "commit_date": "2026-12-08T13:16:57-08:00",
+            "subject": "[libc] Accept the ' flag in printf (#239981)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -358363,21 +358405,21 @@
     ],
     "fhahn\/perf\/scev-nowrap-with-range": [
         {
-            "hash": "de3d18cc5584e7a284669633a701b31db6674c0e",
+            "hash": "f443885415bbfc3857e11df48a234f34fa54917b",
             "author_name": "Brad Smith",
-            "commit_date": "2026-12-06T16:20:52-05:00",
-            "subject": "[lldb][NetBSD] Set the process group and session IDs (#249330)"
+            "commit_date": "2026-12-08T14:51:35-05:00",
+            "subject": "[Mips] Support llvm.eh.return in MIPS16 mode (#247824)"
         },
         {
-            "hash": "20ecd3b85a90c821750d1a3533220fa7ba730317",
+            "hash": "3ca87e52bfa15e955b77ec1ecd0acc58da749d21",
             "author_name": "Florian Hahn",
-            "commit_date": "2026-12-06T21:56:55Z",
+            "commit_date": "2026-12-08T21:14:58Z",
             "subject": "[SCEV] Add tests for no-wrap facts that need operand ranges (NFC)"
         },
         {
-            "hash": "6dca29f88eb18ae037ad4a94f26d35d33199d58c",
+            "hash": "fbc6ae5cc789e7e66f74de1d1e8dce2ab4ba26a7",
             "author_name": "Florian Hahn",
-            "commit_date": "2026-12-06T21:57:11Z",
+            "commit_date": "2026-12-08T21:14:59Z",
             "subject": "[SCEV] Use operand ranges in willNotOverflow"
         }
     ],
