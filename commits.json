@@ -327807,6 +327807,36 @@
             "author_name": "Chris Apple",
             "commit_date": "2026-12-08T11:30:50-08:00",
             "subject": "Revert \"[ubsan] Introduce weak handle_error_begin and end hooks (#198\u2026 (#250315)"
+        },
+        {
+            "hash": "1d90dc5fd7f6f1b1537a65483239dcbcfa69b57b",
+            "author_name": "Matt Arsenault",
+            "commit_date": "2026-12-08T19:39:51Z",
+            "subject": "CloneFunction: Use block numbers to find unreachable cloned blocks (#250292)"
+        },
+        {
+            "hash": "83a375391646bbcc3bfca9bf831e079e462b8b96",
+            "author_name": "Vasileios Porpodas",
+            "commit_date": "2026-12-08T11:41:48-08:00",
+            "subject": "[SandboxVec][BundleVec] Move createPack() to VecUtils (NFC) (#250273)"
+        },
+        {
+            "hash": "4e3dcd036c23e92d0f5cd92db54e5317ef5c3f87",
+            "author_name": "Panagiotis Karouzakis",
+            "commit_date": "2026-12-08T19:42:44Z",
+            "subject": "[SLP][X86] Skip vectorizing on loop-carried indices when it's not profitable (#247336)"
+        },
+        {
+            "hash": "0328eef808a047aa63eeb551ff27418832d793b8",
+            "author_name": "Jonas Devlieghere",
+            "commit_date": "2026-12-08T19:43:05Z",
+            "subject": "[lldb] Fix the Python bindings build against Python 3.8 (#250312)"
+        },
+        {
+            "hash": "699f6725a9a1f49d00f158b942a479370cb673c8",
+            "author_name": "Julian Nagele",
+            "commit_date": "2026-12-08T19:44:53Z",
+            "subject": "[VPlan] Intersect GEP flags of sunk predicated store addresses (#247684)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -358205,16 +358235,22 @@
     ],
     "fhahn\/perf\/scev-guard-walk": [
         {
-            "hash": "64c5d2ac93b2b944e64e8a768eacda823a32c8c7",
-            "author_name": "Nathan Corbyn",
-            "commit_date": "2026-12-07T17:20:56Z",
-            "subject": "[X86](NFC) Set accurate liveness information on MIR tests (#246326)"
+            "hash": "f8e22ac9bf7a3d784959aaac09a3d07f9fe630ba",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-12-08T16:49:51Z",
+            "subject": "[SCEV] Skip range of rewritten expr if original range is full (NFC). (#250155)"
         },
         {
-            "hash": "be8d52b59419c93747317b5a4bf4171aba8903ac",
+            "hash": "db689b50cf261e73061b82d36b464e95805e4952",
             "author_name": "Florian Hahn",
-            "commit_date": "2026-12-07T17:25:17Z",
-            "subject": "[SCEV] Don't skip guards dominating merge blocks inside loops."
+            "commit_date": "2026-12-08T19:32:36Z",
+            "subject": "[SCEV] Add test for guard dominating merge block in outer loop (NFC)."
+        },
+        {
+            "hash": "76048544a867e67e5ec7683e4795013dd01a5b15",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-12-08T19:43:55Z",
+            "subject": "[SCEV] Continue at IDom of merge blocks inside loops for guards."
         }
     ],
     "fhahn\/perf\/scev-nowrap-with-range": [
@@ -358691,6 +358727,20 @@
             "author_name": "dhruvachak",
             "commit_date": "2026-12-08T17:38:44Z",
             "subject": "[5\/5][AMDGPU] Enabled GCNTrackers in GCNMaxOccupancySchedStrategy (#\u200b210547)"
+        }
+    ],
+    "llvmbot\/perf\/pr-250226": [
+        {
+            "hash": "0328eef808a047aa63eeb551ff27418832d793b8",
+            "author_name": "Jonas Devlieghere",
+            "commit_date": "2026-12-08T19:43:05Z",
+            "subject": "[lldb] Fix the Python bindings build against Python 3.8 (#250312)"
+        },
+        {
+            "hash": "74334d2a39cb71f6b7bcd0e8327db5609388d22d",
+            "author_name": "arsenm",
+            "commit_date": "2026-12-08T19:46:46Z",
+            "subject": "Inliner: Move instead of clone the last use of a callee (#\u200b250226)"
         }
     ]
 }
