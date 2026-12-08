@@ -327441,6 +327441,42 @@
             "author_name": "Kazu Hirata",
             "commit_date": "2026-12-08T08:29:08-08:00",
             "subject": "[clang][AST] Remove unused and write-only member variables (NFC) (#250105)"
+        },
+        {
+            "hash": "1cd19285cadb53c7d1c67c9e668267d84c9c8720",
+            "author_name": "lrzlin",
+            "commit_date": "2026-12-09T00:34:12+08:00",
+            "subject": "[LoongArch] Use movfr[h]2gr \/ vpickve2gr for low vector element extracts to GPR (#249606)"
+        },
+        {
+            "hash": "13b9e5acfd08662ebde0cd6bbdcf945cce086111",
+            "author_name": "Victor Campos",
+            "commit_date": "2026-12-08T16:35:00Z",
+            "subject": "[libc] Enable baremetal Armv8.1-M.Main no-FP premerge tests (#243443)"
+        },
+        {
+            "hash": "4f83e6d00e4f9263e1176704f56b3815d764eb6c",
+            "author_name": "Charles Zablit",
+            "commit_date": "2026-12-08T17:37:50+01:00",
+            "subject": "[CodeView] Describe the include paths of imported modules in an S_ENVBLOCK (#247707)"
+        },
+        {
+            "hash": "76135f4bf93853768a219f9b47ddd6064c0b77a8",
+            "author_name": "Vasileios Porpodas",
+            "commit_date": "2026-12-08T08:40:28-08:00",
+            "subject": "[SandboxVec][LoadStoreVec] Precommit test (#249970)"
+        },
+        {
+            "hash": "c4ebd3c5e8c34eccfc545d62b74c3a2721da3baa",
+            "author_name": "Anup Kumar",
+            "commit_date": "2026-12-08T08:44:49-08:00",
+            "subject": "[MachineLateInstrsCleanup] Reuse redundant spill-slot reloads (#220180)"
+        },
+        {
+            "hash": "ba21c28d58d77e1801547ee53ec57c1ffa87e2de",
+            "author_name": "leovance",
+            "commit_date": "2026-12-08T08:46:23-08:00",
+            "subject": "[flang] Test inline contiguity checks for zero-length character elements (#250016)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -358291,6 +358327,20 @@
             "author_name": "iskyil",
             "commit_date": "2026-12-08T15:47:42Z",
             "subject": "[clang][Lex] Make expandUCNs bounds-checked on malformed spellings (#\u200b250221)"
+        }
+    ],
+    "llvmbot\/perf\/pr-250263": [
+        {
+            "hash": "0523313935e4b381b0fe9b4243c204f002073083",
+            "author_name": "Arseniy Obolenskiy",
+            "commit_date": "2026-12-08T16:16:47Z",
+            "subject": "[SPIR-V][GlobalISel] Use shared G_IS_FPCLASS lowering (#248949)"
+        },
+        {
+            "hash": "ca3f4030d8641c87f8f0a8b75e50e487b20b240b",
+            "author_name": "lialan",
+            "commit_date": "2026-12-08T16:40:59Z",
+            "subject": "[MachineLICM] Hoist instructions that CSE under high register pressure (#\u200b250263)"
         }
     ]
 }
