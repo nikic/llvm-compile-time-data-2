@@ -327015,6 +327015,12 @@
             "author_name": "woruyu",
             "commit_date": "2026-12-08T18:31:57+08:00",
             "subject": "[VectorCombine] Validate reused operand groups before widening (#246567)"
+        },
+        {
+            "hash": "211fe5ec522a456ba2bb11020a1c5b2613b84813",
+            "author_name": "Kenzo Tjandra",
+            "commit_date": "2026-12-08T11:32:45+01:00",
+            "subject": "[InstCombine] Fold scmp(X, 0) to X when only the sign bit is demanded (#249850)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -357817,6 +357823,26 @@
             "author_name": "aeubanks",
             "commit_date": "2026-12-08T10:09:05Z",
             "subject": "[ScheduleDAG] Clear analyzable frontier entries when promoting unanalyzable sequencing store (#\u200b249991)"
+        }
+    ],
+    "zyn0217\/perf\/concepts": [
+        {
+            "hash": "fb288ec4774f8664b165f6e302db5be8b30a41da",
+            "author_name": "Eugene Epshteyn",
+            "commit_date": "2026-11-04T02:21:54Z",
+            "subject": "[flang][NFC] Explain the -Waix-compat suppression in real-value.h (#238635)"
+        },
+        {
+            "hash": "e11e321f10d9daf063c9c1092a1e5269b49186ce",
+            "author_name": "Younan Zhang",
+            "commit_date": "2026-12-08T15:36:35+08:00",
+            "subject": "[Clang] Fix a concept normalization bug"
+        },
+        {
+            "hash": "3e0b74e1ca1f1b365123c774b307a362cb6a8b8f",
+            "author_name": "Younan Zhang",
+            "commit_date": "2026-12-08T18:36:49+08:00",
+            "subject": "Bypass PMIC for top-level concept ids"
         }
     ]
 }
