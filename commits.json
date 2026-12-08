@@ -326397,6 +326397,18 @@
             "author_name": "Zhijie Wang",
             "commit_date": "2026-12-07T15:43:31-08:00",
             "subject": "[mlir][vector] Mask the swapped write in SwapExtractSliceOfTransferWrite instead of using in_bounds (#245101)"
+        },
+        {
+            "hash": "a3d40257ac7b3fe1386bc1eeb922cc70ff3c2492",
+            "author_name": "jiel-nv",
+            "commit_date": "2026-12-07T15:48:45-08:00",
+            "subject": "[flang-rt] Make RANDOM_NUMBER uniform for all REAL and UNSIGNED kinds (#248367)"
+        },
+        {
+            "hash": "d262c5970214c2c295c8bbc94bc9ba30e0b2294f",
+            "author_name": "Alexey Bataev",
+            "commit_date": "2026-12-07T18:50:42-05:00",
+            "subject": "[SLP]Check poison propagation before replacing undef lanes in gathers"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -357163,6 +357175,26 @@
             "author_name": "Florian Hahn",
             "commit_date": "2026-12-07T21:09:38Z",
             "subject": "[SCEV] Don't skip guards dominating merge blocks inside loops."
+        }
+    ],
+    "jroelofs\/perf\/users\/jroelofs\/constraint-elim-minmax-4": [
+        {
+            "hash": "9ee2b3f9eccac4ba2bcbe780c26fabb0eb7ab324",
+            "author_name": "Craig Topper",
+            "commit_date": "2026-12-04T09:26:51-08:00",
+            "subject": "[RISCV] Add FeatureStdExtZvdot4a8i to sifive-p870-d. (#248678)"
+        },
+        {
+            "hash": "762e8e07e10c8899c26edec7423ba009d4f0c9cb",
+            "author_name": "Jon Roelofs",
+            "commit_date": "2026-12-07T15:34:29-08:00",
+            "subject": "[ConstraintElim] Split signed min\/max across their operands when checking a compare"
+        },
+        {
+            "hash": "6cb43c82267b275b05ac5534eb50d51290c2984d",
+            "author_name": "Jon Roelofs",
+            "commit_date": "2026-12-07T15:51:59-08:00",
+            "subject": "[ConstraintElim] Also try the inverse predicate when splitting signed min\/max"
         }
     ]
 }
