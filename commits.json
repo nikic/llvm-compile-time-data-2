@@ -326991,6 +326991,12 @@
             "author_name": "Pawe\u0142 Bylica",
             "commit_date": "2026-12-08T11:02:30+01:00",
             "subject": "[LoongArch] Add BSTRINS tests with funnel shifts (NFC) (#249824)"
+        },
+        {
+            "hash": "7f73d330f60198786918f144daffeba53f455863",
+            "author_name": "Julian Oppermann",
+            "commit_date": "2026-12-08T10:04:04Z",
+            "subject": "[mlir][x86] Fuse unary ops during multi-level unroll transform (#248531)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -357779,6 +357785,20 @@
             "author_name": "Matt Arsenault",
             "commit_date": "2026-12-07T21:59:49-05:00",
             "subject": "CloneFunction: Use block numbers to find unreachable cloned blocks"
+        }
+    ],
+    "llvmbot\/perf\/pr-249991": [
+        {
+            "hash": "dba226ceccb19a98bc61a257fea1755d5389bcd8",
+            "author_name": "Folkert de Vries",
+            "commit_date": "2026-12-08T00:09:42Z",
+            "subject": "[InstCombine] simplify `ctlz(X | 1)` when X is non-zero (#249495)"
+        },
+        {
+            "hash": "c1fd8b82394951847520fbf73bd6453d23c14a20",
+            "author_name": "aeubanks",
+            "commit_date": "2026-12-08T10:09:05Z",
+            "subject": "[ScheduleDAG] Clear analyzable frontier entries when promoting unanalyzable sequencing store (#\u200b249991)"
         }
     ]
 }
