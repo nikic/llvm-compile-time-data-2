@@ -326793,6 +326793,18 @@
             "author_name": "Brooks Moses",
             "commit_date": "2026-12-07T22:28:29-08:00",
             "subject": "[libc] Remove duplicate preadv\/pwritev entries in sys\/uio.yaml (#250063)"
+        },
+        {
+            "hash": "73103ce5657ed9c4b1bf9f3d304b8673d37d059d",
+            "author_name": "Brooks Moses",
+            "commit_date": "2026-12-07T22:38:11-08:00",
+            "subject": "[libc] Always pass pos_l and pos_h to preadv\/pwritev on 32-bit Linux (#250056)"
+        },
+        {
+            "hash": "2a54dff28c5967d97694589d497ccabde8605eb5",
+            "author_name": "Vitaly Buka",
+            "commit_date": "2026-12-07T22:39:46-08:00",
+            "subject": "[sanitizer_common] Add CopyBytesInline and FillBytesInline helpers (#249633)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -356539,34 +356551,22 @@
     ],
     "tbaederr\/perf\/exceptions": [
         {
-            "hash": "222992be9d1196b2bb4842e8cc3f9a91acaba304",
-            "author_name": "Lang Hames",
-            "commit_date": "2026-12-04T18:27:54+11:00",
-            "subject": "[orc-rt] Fix UB in IntervalMap::erase before first range. (#248813)"
+            "hash": "98a7725a0a7aa19e0c7fc732d4eab29fff61ab90",
+            "author_name": "Timm Baeder",
+            "commit_date": "2026-12-08T04:42:49+01:00",
+            "subject": "[clang][bytecode][NFC] Simplify Pointer::toRValue() (#249773)"
         },
         {
-            "hash": "0e0bfa586d3449c99c48e86a0fd0df7e4a78ce6f",
+            "hash": "50529847df27402cdbc64aae7cdd3af7300a7d8e",
             "author_name": "Timm B\u00e4der",
-            "commit_date": "2026-12-04T09:05:12+01:00",
+            "commit_date": "2026-12-08T07:41:05+01:00",
             "subject": "Test"
         },
         {
-            "hash": "ba12ce00fb12af9bbf3f4063541e35deb18a3ede",
+            "hash": "ca3645e30faebf720db85627df3dd72227ac5c1e",
             "author_name": "Timm B\u00e4der",
-            "commit_date": "2026-12-04T09:05:12+01:00",
-            "subject": "[clang][bytecode] Add Record::HasNothrowDtor flag"
-        },
-        {
-            "hash": "e78703b76ae5e8d1ffa5919debe7c868208dff97",
-            "author_name": "Timm B\u00e4der",
-            "commit_date": "2026-12-04T10:49:37+01:00",
+            "commit_date": "2026-12-08T07:41:05+01:00",
             "subject": "Exceptions"
-        },
-        {
-            "hash": "d990b922c39633987b22f664d2b6975b4e8ee0c3",
-            "author_name": "Timm B\u00e4der",
-            "commit_date": "2026-12-04T10:55:58+01:00",
-            "subject": "simplify"
         }
     ],
     "nikic\/perf\/instsimplify-drop-flags": [
