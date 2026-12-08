@@ -327315,6 +327315,24 @@
             "author_name": "EugeneZelenko",
             "commit_date": "2026-12-08T06:53:39-08:00",
             "subject": "New issues labeler: add typical platforms and HLSL. (#249073)"
+        },
+        {
+            "hash": "a360195b382efa903aa280e7c67f8e798682a08f",
+            "author_name": "Charles Zablit",
+            "commit_date": "2026-12-08T16:00:22+01:00",
+            "subject": "[CodeView] Emit S_UNAMESPACE for function-local imports and imported variables (#249714)"
+        },
+        {
+            "hash": "df90e63ed30477b9ef6f9774c59f3962dfdee5c6",
+            "author_name": "Siddh Patel",
+            "commit_date": "2026-12-08T15:04:45Z",
+            "subject": "[X86][GlobalISel] Remove VLX limit for v2i64\/v4i64 G_MUL (#249453)"
+        },
+        {
+            "hash": "8ea10b2774d81284d87f5ab573f757ee17327a24",
+            "author_name": "Tharun V K",
+            "commit_date": "2026-12-08T15:08:12Z",
+            "subject": "[X86] Handle NOT through VBROADCAST in IsNOT (#250090)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -358137,6 +358155,20 @@
             "author_name": "Younan Zhang",
             "commit_date": "2026-12-08T18:36:49+08:00",
             "subject": "Bypass PMIC for top-level concept ids"
+        }
+    ],
+    "llvmbot\/perf\/pr-249819": [
+        {
+            "hash": "9bada34f4f06f7a0807b1cf2293cf1c7aa4aa21c",
+            "author_name": "hanbeom",
+            "commit_date": "2026-12-08T16:45:31+09:00",
+            "subject": "[ConstantFolding][X86] Fold constant vcvtps2ph intrinsics (#233379)"
+        },
+        {
+            "hash": "8a1469e0dfedcea1b1ee338af5ed70c4513ec7b6",
+            "author_name": "etiennep-chromium",
+            "commit_date": "2026-12-08T14:58:44Z",
+            "subject": "[Clang][Sema] Refactor STL lifetime_capture_by inference into rule table (NFC) (#\u200b249819)"
         }
     ]
 }
