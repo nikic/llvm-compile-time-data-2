@@ -327375,6 +327375,18 @@
             "author_name": "Chris Apple",
             "commit_date": "2026-12-08T07:35:21-08:00",
             "subject": "[ubsan] Introduce weak handle_error_begin and end hooks (#198916)"
+        },
+        {
+            "hash": "8d6825cd6b009bd65d6a204223b6c80b68f8b96f",
+            "author_name": "Avi Kivity",
+            "commit_date": "2026-12-08T23:41:08+08:00",
+            "subject": "[clang] Profile variable templates found through using-declarations by declaration (#249391)"
+        },
+        {
+            "hash": "14f3b87cd4d2407fd57e8765c86c2276d80df184",
+            "author_name": "Peter Brown",
+            "commit_date": "2026-12-08T09:44:49-06:00",
+            "subject": "[lldb] Track register writes in ProcessModID (#249776)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -358211,6 +358223,20 @@
             "author_name": "etiennep-chromium",
             "commit_date": "2026-12-08T14:58:44Z",
             "subject": "[Clang][Sema] Refactor STL lifetime_capture_by inference into rule table (NFC) (#\u200b249819)"
+        }
+    ],
+    "llvmbot\/perf\/pr-250221": [
+        {
+            "hash": "c5bb1c5ad412b4b9894f4e5f35080a0919d204ee",
+            "author_name": "Matthias Wippich",
+            "commit_date": "2026-12-08T15:41:15+01:00",
+            "subject": "[clang][sarif] remove SARIFDiagnostic::emitFilename (#245832)"
+        },
+        {
+            "hash": "3dc212066abb2f1e3b34c4309d19253e0f1af803",
+            "author_name": "iskyil",
+            "commit_date": "2026-12-08T15:47:42Z",
+            "subject": "[clang][Lex] Make expandUCNs bounds-checked on malformed spellings (#\u200b250221)"
         }
     ]
 }
