@@ -328137,6 +328137,18 @@
             "author_name": "Valentin Clement (\u30d0\u30ec\u30f3\u30bf\u30a4\u30f3 \u30af\u30ec\u30e1\u30f3)",
             "commit_date": "2026-12-08T23:33:05Z",
             "subject": "[cir] Support cir.global nested in gpu.module (#250302)"
+        },
+        {
+            "hash": "c05ae7a6b66f54171cb2c45769a023c07a112c64",
+            "author_name": "Andy Kaylor",
+            "commit_date": "2026-12-08T23:39:33Z",
+            "subject": "[CIR] Align terminate handling with classic codegen (#250334)"
+        },
+        {
+            "hash": "b939b83f40ac367b66117e931a27777429eb77ca",
+            "author_name": "Eric Ross",
+            "commit_date": "2026-12-08T17:45:56-06:00",
+            "subject": "[InstCombine] Fix fmul\/fdiv demanded classes for zero and NaN results (#241971)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -359041,6 +359053,34 @@
             "author_name": "arsenm",
             "commit_date": "2026-12-08T19:46:46Z",
             "subject": "Inliner: Move instead of clone the last use of a callee (#\u200b250226)"
+        }
+    ],
+    "llvmbot\/perf\/pr-250349": [
+        {
+            "hash": "0bed6293d21382d77a7b3287c1a8b3d1701a0158",
+            "author_name": "Mike Lothian",
+            "commit_date": "2026-12-08T13:16:23-08:00",
+            "subject": "[libc] Return EBUSY from pthread_mutex_destroy on a locked mutex (#239986)"
+        },
+        {
+            "hash": "fd5b03b2ce779390c1328fb3da8ee1b738663ded",
+            "author_name": "AbhayKanhere",
+            "commit_date": "2026-12-08T23:51:58Z",
+            "subject": "[SCEV] Use switch extreme value in loopguards (#\u200b250349)"
+        }
+    ],
+    "llvmbot\/perf\/pr-250393": [
+        {
+            "hash": "7ba44823be790e1e2a428ecd14785dec3963103f",
+            "author_name": "Valentin Clement (\u30d0\u30ec\u30f3\u30bf\u30a4\u30f3 \u30af\u30ec\u30e1\u30f3)",
+            "commit_date": "2026-12-08T23:33:05Z",
+            "subject": "[cir] Support cir.global nested in gpu.module (#250302)"
+        },
+        {
+            "hash": "6f20b260eeebca2b6b83e1500bdbe082775666ea",
+            "author_name": "AbhayKanhere",
+            "commit_date": "2026-12-08T23:53:23Z",
+            "subject": "[ConstraintElim] Accept induction PN with identical back edges (#\u200b250393)"
         }
     ]
 }
