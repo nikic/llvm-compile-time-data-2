@@ -328989,6 +328989,60 @@
             "author_name": "Antonio Frighetto",
             "commit_date": "2026-12-09T15:47:29+01:00",
             "subject": "[MemoryDependenceAnalysis] Record select dependencies per visited block (#250152)"
+        },
+        {
+            "hash": "124da1a9bf1edae11093722be7e8c4e71a6f175e",
+            "author_name": "Csan\u00e1d Hajd\u00fa",
+            "commit_date": "2026-12-09T14:56:57Z",
+            "subject": "[BOLT][CFI] Fix handling of leading .cfi_negate_ra_state (#249721)"
+        },
+        {
+            "hash": "66020352a7ffb4e6722df2ca1078f82898217def",
+            "author_name": "Don\u00e1t Nagy",
+            "commit_date": "2026-12-09T15:58:02+01:00",
+            "subject": "[analyzer] Regularize Pre\/Post visit of DeclStmt (#250134)"
+        },
+        {
+            "hash": "9050e9482bfe25ede0fd973d2aa5f9aa5a1dc24f",
+            "author_name": "Simon Pilgrim",
+            "commit_date": "2026-12-09T14:59:19Z",
+            "subject": "[Hexagon] insertCFIInstructionsAt - silence MSVC \"truncation of constant value\" warnings. NFC. (#250536)"
+        },
+        {
+            "hash": "2f107cef46e6b6dc6ca02a2c71bdcbf8366b8b69",
+            "author_name": "Aleksandar Djajic",
+            "commit_date": "2026-12-09T15:00:06Z",
+            "subject": "[SelectionDAG] Don't fold to FP vector constants of illegal scalars (#247214)"
+        },
+        {
+            "hash": "9a6e4b91c161c27b287a961179325427e3864ab8",
+            "author_name": "Simon Pilgrim",
+            "commit_date": "2026-12-09T15:00:30Z",
+            "subject": "[analysis] isNullVTableSlot - silence MSVC \"signed\/unsigned mismatch\" warning. NFC. (#250535)"
+        },
+        {
+            "hash": "d36032f6b800c70c0aebd81f0e59bdbeb97ceb34",
+            "author_name": "Ambuj A.",
+            "commit_date": "2026-12-09T16:00:46+01:00",
+            "subject": "[VectorCombine] Fix crash in foldSelectShuffle with a callbr operand (#250590)"
+        },
+        {
+            "hash": "ec232ccd926938d691c646c4ea47c9b0e0571e43",
+            "author_name": "Petar Jovanovic",
+            "commit_date": "2026-12-09T16:00:59+01:00",
+            "subject": "[AArch64] Enable SlotIndexes compaction by default (#250514)"
+        },
+        {
+            "hash": "75a8fca4cec9644017053e575cdd59b65472bfb1",
+            "author_name": "Petr Hosek",
+            "commit_date": "2026-12-09T10:03:13-05:00",
+            "subject": "[sanitizer_common] Skip libc++\/libc++abi source frames in error summary (#248818)"
+        },
+        {
+            "hash": "67c2e21ac9732da721ef9aff121d9a1685bd4ed9",
+            "author_name": "Simon Pilgrim",
+            "commit_date": "2026-12-09T15:03:42Z",
+            "subject": "[X86] knownbits-vpmadd52.ll - add AVX512IFMA NoVLX test coverage (#250589)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
