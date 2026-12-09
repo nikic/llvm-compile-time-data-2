@@ -328575,6 +328575,48 @@
             "author_name": "Yongqiang Tian",
             "commit_date": "2026-12-09T22:29:49+13:00",
             "subject": "[PowerPC][NFC] Add test for debug uses of a dead CRSET\/CRUNSET (#250356)"
+        },
+        {
+            "hash": "6d906d004cd5b78d24cf0c6db4badce6afec7371",
+            "author_name": "Luke Lau",
+            "commit_date": "2026-12-09T09:41:13Z",
+            "subject": "[InstCombine] Fold ctpop(X >> C) + ctpop(X & M) -> ctpop(X & (M | (-1 << C))) (#231321)"
+        },
+        {
+            "hash": "a159c346ffb46eded7adfdf5c8a695251ae49e1d",
+            "author_name": "Pierre van Houtryve",
+            "commit_date": "2026-12-09T10:41:49+01:00",
+            "subject": "[lld] Add caching for `--lto-partitions` (#212203)"
+        },
+        {
+            "hash": "981ca804729305f0f544d2403dad072005c27f09",
+            "author_name": "Jack",
+            "commit_date": "2026-12-09T09:44:10Z",
+            "subject": "[mlir][SPIR-V] Fix deserializing OpConstantComposite of matrix type (#250153)"
+        },
+        {
+            "hash": "398175e108b2642a889d298d57ecacd87ebfb127",
+            "author_name": "Aayush Sakariya",
+            "commit_date": "2026-12-09T10:45:53+01:00",
+            "subject": "[MemCpyOpt] Don't insert memset after musttail call (#247570)"
+        },
+        {
+            "hash": "1d4eb1b3af893f5025cfc34beaf7fa68dcac877b",
+            "author_name": "Ambuj A.",
+            "commit_date": "2026-12-09T10:49:51+01:00",
+            "subject": "[IndVars] Don't sink invariants into an exit block with a catchswitch (#248114)"
+        },
+        {
+            "hash": "3cfeffa9c09d5252e6ced6e6594a7fe99755fa62",
+            "author_name": "Jay Foad",
+            "commit_date": "2026-12-09T09:50:13Z",
+            "subject": "[AMDGPU] Select lane mask operations combined with a NOT (#247655)"
+        },
+        {
+            "hash": "f04681f1e00fd628e7550872875e80493eb6b15c",
+            "author_name": "Bal\u00e1zs Benics",
+            "commit_date": "2026-12-09T10:50:26+01:00",
+            "subject": "[analyzer][NFC] Tidy `SMTConstraintManager.h` (#250161)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -359533,6 +359575,20 @@
             "author_name": "Craig Topper",
             "commit_date": "2026-12-08T17:37:41-08:00",
             "subject": "fixup! Remove addInteger"
+        }
+    ],
+    "llvmbot\/perf\/pr-250529": [
+        {
+            "hash": "482d997436386fb881078641a31a00c7e39f0394",
+            "author_name": "Hsiang-Chieh Tsou",
+            "commit_date": "2026-12-09T10:19:31+01:00",
+            "subject": "[mlir][bufferize] Use `SetVector` for deterministic iteration (#249026)"
+        },
+        {
+            "hash": "08acb01ffcd765df6429be33ad883e4d8a4008af",
+            "author_name": "jayfoad",
+            "commit_date": "2026-12-09T09:40:41Z",
+            "subject": "[SSAUpdater] Resolve singular blocks before searching for existing PHIs (#\u200b250529)"
         }
     ]
 }
