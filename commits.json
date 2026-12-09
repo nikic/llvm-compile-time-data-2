@@ -329247,6 +329247,30 @@
             "author_name": "Jay Foad",
             "commit_date": "2026-12-09T18:01:35Z",
             "subject": "[TableGen] Store only the fields that defs do not inherit unchanged (#236049)"
+        },
+        {
+            "hash": "2813916da8a86a4e776676a8302a3ec76d404cd6",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-12-09T18:05:31Z",
+            "subject": "[SCEV] Use use-flags for expressions evaluated at scope. (#248048)"
+        },
+        {
+            "hash": "d8c6d0d695cdc62c2ab7f7ee07e2995f2ee86722",
+            "author_name": "Marina Taylor",
+            "commit_date": "2026-12-09T18:07:28Z",
+            "subject": "Reland \"[CodeGen][Remarks] Add remarks for tail calls (#247750)\" (#250309)"
+        },
+        {
+            "hash": "dfea255af4e84b9dc7d01c1a7fee155d1034ca38",
+            "author_name": "Scott Manley",
+            "commit_date": "2026-12-09T12:18:11-06:00",
+            "subject": "[MLIR][Affine] Fix static analysis findings in affine utilities (#250207)"
+        },
+        {
+            "hash": "6a10f87cac8c21d45b44794ff8a7f37f3c8654cc",
+            "author_name": "Mehdi Amini",
+            "commit_date": "2026-12-09T19:21:25+01:00",
+            "subject": "Revert \"[MLIR] Move the `mlir-generate-reproducer` option to be a PassManager option instead of mlir-opt\" (#250726)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -359961,15 +359985,21 @@
     ],
     "fhahn\/perf\/scev-compute-range-unknown": [
         {
-            "hash": "f8e22ac9bf7a3d784959aaac09a3d07f9fe630ba",
-            "author_name": "Florian Hahn",
-            "commit_date": "2026-12-08T16:49:51Z",
-            "subject": "[SCEV] Skip range of rewritten expr if original range is full (NFC). (#250155)"
+            "hash": "aa6354b1e9994aba5ff553f45c6986e4304ce1a5",
+            "author_name": "Jay Foad",
+            "commit_date": "2026-12-09T18:01:35Z",
+            "subject": "[TableGen] Store only the fields that defs do not inherit unchanged (#236049)"
         },
         {
-            "hash": "cf85fa27c35e804f9ca2799c747127f0bd3957bf",
+            "hash": "46a492f3d83a1ccc6955fd024009543cc1205d9e",
             "author_name": "Florian Hahn",
-            "commit_date": "2026-12-08T19:49:38Z",
+            "commit_date": "2026-12-09T18:22:42Z",
+            "subject": "[SCEV] Add tests for ranges of srem by constant (NFC)"
+        },
+        {
+            "hash": "ea64ff65aa7449ebb672426338dff5dacf267df7",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-12-09T18:22:49Z",
             "subject": "[SCEV] Use computeConstantRange for the range of SCEVUnknown"
         }
     ],
@@ -360277,6 +360307,34 @@
             "author_name": "chfast",
             "commit_date": "2026-12-09T17:59:33Z",
             "subject": "[X86] Read constant pool vector elements directly (NFC) (#\u200b250659)"
+        }
+    ],
+    "MacDue\/perf\/ma_opc": [
+        {
+            "hash": "74b4b84f39fb1beae8a7c34dc5348ca0f609f047",
+            "author_name": "michaelselehov",
+            "commit_date": "2026-12-09T09:38:04-06:00",
+            "subject": "[AMDGPU] Align runs of full-rate 8-byte VALU instructions in loops (#249893)"
+        },
+        {
+            "hash": "c64df60d61f4e06de29ed3976c34b594547c258b",
+            "author_name": "Benjamin Maxwell",
+            "commit_date": "2026-12-09T17:58:02Z",
+            "subject": "[SelectionDAG] Add OPC_MoveAncestors{2,3,4} operations"
+        }
+    ],
+    "llvmbot\/perf\/pr-241067": [
+        {
+            "hash": "18d06f9f110d5b642c08af4f89feca8161076fc5",
+            "author_name": "Jan Leyonberg",
+            "commit_date": "2026-12-09T13:38:45Z",
+            "subject": "[CIR] Fix compound_literal.cpp after GEP canonicalization (#250593)"
+        },
+        {
+            "hash": "741fbab65b42848d94a7ee568afdc85c049eae85",
+            "author_name": "akasakariko",
+            "commit_date": "2026-12-09T18:08:08Z",
+            "subject": "[DFAJumpThreading] Do not treat blocks with live-through state as determinators (#\u200b241067)"
         }
     ]
 }
