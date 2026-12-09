@@ -328863,6 +328863,24 @@
             "author_name": "Luke Lau",
             "commit_date": "2026-12-09T21:03:00+08:00",
             "subject": "[InstCombine] Fold trunc(ctpop(A)) + trunc(ctpop(B)) -> trunc(ctpop(A) + ctpop(B)) (#231332)"
+        },
+        {
+            "hash": "5af55fbb93686895bb59c9c8d0b375f440b3fd10",
+            "author_name": "Simon Pilgrim",
+            "commit_date": "2026-12-09T13:06:10Z",
+            "subject": "[X86] Fix WritePBLENDD resource usage (#250351)"
+        },
+        {
+            "hash": "d5cd58e911e2a633c68da953c8fc48d0a955b6a9",
+            "author_name": "Simon Pilgrim",
+            "commit_date": "2026-12-09T13:06:50Z",
+            "subject": "[X86] lowerShuffleAsBitBlend - expand to OR(AND(FREEZE(LHS),MASK),AND(FREEZE(RHS),~MASK)) pattern (#243178)"
+        },
+        {
+            "hash": "9ed0389fbaf1df1dac551599416d64dd771a6f22",
+            "author_name": "Chen Miao",
+            "commit_date": "2026-12-09T21:11:15+08:00",
+            "subject": "[clang] Handle __pragma(mark) without a character lexer (#230937)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
