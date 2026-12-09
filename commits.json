@@ -329229,6 +329229,24 @@
             "author_name": "Raiyyan 3",
             "commit_date": "2026-12-09T09:54:18-08:00",
             "subject": "[CIR] support naked functions in CIRGen (#250391)"
+        },
+        {
+            "hash": "754977278109df9102c290306a173eadb6a20f0b",
+            "author_name": "Mehdi Amini",
+            "commit_date": "2026-12-09T17:55:37Z",
+            "subject": "[MLIR] Move the `mlir-generate-reproducer` option to be a PassManager option instead of mlir-opt (#159004)"
+        },
+        {
+            "hash": "1ed24d76e6fe2175dbbba8bda86b56ea6ec0eed7",
+            "author_name": "ivanrodriguez3753",
+            "commit_date": "2026-12-09T12:00:26-06:00",
+            "subject": "[flang][semantics] Add parsing and rewrite support for rank-1 array bounds in ALLOCATE"
+        },
+        {
+            "hash": "aa6354b1e9994aba5ff553f45c6986e4304ce1a5",
+            "author_name": "Jay Foad",
+            "commit_date": "2026-12-09T18:01:35Z",
+            "subject": "[TableGen] Store only the fields that defs do not inherit unchanged (#236049)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -358393,15 +358411,15 @@
     ],
     "MaskRay\/perf\/direct-codegen": [
         {
-            "hash": "ceec8594dbb7d92f4b0b31c93af9504f31a0dc8b",
-            "author_name": "Fabian Ritter",
-            "commit_date": "2026-12-01T23:18:41-05:00",
-            "subject": "[AMDGPU] Revert to not respect acquires when inferring noclobber (#247616)"
+            "hash": "4f8bb6717987322d32d364f502742bdab94f28bd",
+            "author_name": "Mikhail R. Gadelha",
+            "commit_date": "2026-12-09T14:51:19-03:00",
+            "subject": "[libc] Fix pause build on riscv32 via ppoll wrapper (#231959)"
         },
         {
-            "hash": "86644b54fde8e197b3943cb98d3e3348498a82d2",
+            "hash": "0bfceac08887705536376dc2b6b7f9f02049923e",
             "author_name": "Fangrui Song",
-            "commit_date": "2026-12-01T21:42:08-08:00",
+            "commit_date": "2026-12-09T09:57:47-08:00",
             "subject": "[CodeGen][X86][AArch64] Add a direct -O0 code generator, on by default in clang"
         }
     ],
@@ -360239,6 +360257,26 @@
             "author_name": "Florian Hahn",
             "commit_date": "2026-12-09T11:07:31Z",
             "subject": "[ADT] Use CRTP base for DepthFirstTraversal (NFC)."
+        }
+    ],
+    "llvmbot\/perf\/pr-250659": [
+        {
+            "hash": "f92ab2e9c2499130dba0d6a3ce3a1c0c92766640",
+            "author_name": "Sumanth Gundapaneni",
+            "commit_date": "2026-12-08T12:35:52-06:00",
+            "subject": "[Hexagon] Fix HVX multiply-high miscompiles with a shifted product (#249920)"
+        },
+        {
+            "hash": "f0bbad95e6b7ebe6bbbc676a6779f584351921d4",
+            "author_name": "llvmbot",
+            "commit_date": "2026-12-09T01:14:45+01:00",
+            "subject": "Stacked PR base at a032300f255ef2f6abb1d02c7d2ddd348c2f71f1"
+        },
+        {
+            "hash": "19ac8ad522324ceb757d5d4209b0fd595ebf0c41",
+            "author_name": "chfast",
+            "commit_date": "2026-12-09T17:59:33Z",
+            "subject": "[X86] Read constant pool vector elements directly (NFC) (#\u200b250659)"
         }
     ]
 }
