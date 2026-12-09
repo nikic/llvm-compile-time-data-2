@@ -328935,6 +328935,24 @@
             "author_name": "Daniel Cederman",
             "commit_date": "2026-12-09T15:20:59+01:00",
             "subject": "[SPARC] Use stbar #StoreLoad as the full barrier on LEON5 (#249713)"
+        },
+        {
+            "hash": "f1ad50279cb744d6ead571827e238dfea16dcc7d",
+            "author_name": "Raphael Isemann",
+            "commit_date": "2026-12-09T14:23:03Z",
+            "subject": "[lldb] Cache FormatManager::GetCandidateLanguages per language (#248032)"
+        },
+        {
+            "hash": "96917e811d2ff085fc3eaec151b045e6d24e5743",
+            "author_name": "Xaver Fabian",
+            "commit_date": "2026-12-09T06:25:29-08:00",
+            "subject": "[PowerPC] Port PPCExpandAtomicPseudo to NewPM (#250347)"
+        },
+        {
+            "hash": "157330a5228a8d36501786382b78cfb4180f0c72",
+            "author_name": "Kai Nacke",
+            "commit_date": "2026-12-09T09:29:18-05:00",
+            "subject": "[SystemZ][z\/OS] Weak symbols need global binding scope (#250253)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -356079,6 +356097,12 @@
             "author_name": "Brandon Wu",
             "commit_date": "2026-12-09T00:55:00-08:00",
             "subject": "fixup! improve compile time"
+        },
+        {
+            "hash": "3f677d164a04b3bc5f2b9fe7be164f73304cd79e",
+            "author_name": "Brandon Wu",
+            "commit_date": "2026-12-09T06:24:20-08:00",
+            "subject": "Merge remote-tracking branch 'origin\/main' into perf\/reland_sifive_xsfmm_attr"
         }
     ],
     "arsenm\/perf\/attributes-inline": [
@@ -358823,15 +358847,15 @@
     ],
     "llvmbot\/perf\/pr-241642": [
         {
-            "hash": "bb6c5944ad071d9646916ac0d7fc40bb35443d58",
-            "author_name": "Edgar Aguilar",
-            "commit_date": "2026-12-02T02:32:13Z",
-            "subject": "[libFuzzer] Use TerminateProcess for immediate exits on Windows (#247877)"
+            "hash": "f1ad50279cb744d6ead571827e238dfea16dcc7d",
+            "author_name": "Raphael Isemann",
+            "commit_date": "2026-12-09T14:23:03Z",
+            "subject": "[lldb] Cache FormatManager::GetCandidateLanguages per language (#248032)"
         },
         {
-            "hash": "239f6ff7f48055899eb64d6b94cf07c4039b6b2f",
+            "hash": "8e9d3c69d418e4621d4f5568e0301b738ba38d74",
             "author_name": "4vtomat",
-            "commit_date": "2026-12-02T02:45:37Z",
+            "commit_date": "2026-12-09T14:27:23Z",
             "subject": "Reapply \"[RISCV][clang] Support XSfmm ABI attributes (#\u200b206260)\"  (#\u200b241642)"
         }
     ],
