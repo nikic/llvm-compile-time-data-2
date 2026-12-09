@@ -329643,6 +329643,24 @@
             "author_name": "Namish Kukreja",
             "commit_date": "2026-12-09T21:43:00Z",
             "subject": "[SelectionDAG] Propagate flags on splitting masked stores (#249881)"
+        },
+        {
+            "hash": "89a4165f999f272921622f175d6c88d50d997792",
+            "author_name": "Conscat",
+            "commit_date": "2026-12-09T13:50:49-08:00",
+            "subject": "[clang-format] Don't unconditionally rotate qualifiers past `typeof_unqual` (#200970)"
+        },
+        {
+            "hash": "66a30951715ef03566091a0239bce18a7c0576ec",
+            "author_name": "Mehdi Amini",
+            "commit_date": "2026-12-09T22:52:32+01:00",
+            "subject": "[ClangIR] Link clangFrontendTool against CIR-to-LLVM lowering (#250813)"
+        },
+        {
+            "hash": "b9e3d895a6996b21ec78e431409816a43c7913bd",
+            "author_name": "Bruno Cardoso Lopes",
+            "commit_date": "2026-12-09T21:53:21Z",
+            "subject": "[CIR] Add bytecode encodings for enum attributes (#250488)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -357231,6 +357249,12 @@
             "author_name": "Jon Roelofs",
             "commit_date": "2026-12-09T09:46:58-08:00",
             "subject": "in-place as static member, which should be harder to mis-use accidentally"
+        },
+        {
+            "hash": "02f396f55dda0b62f12605a449e8ebc526b714a3",
+            "author_name": "Jon Roelofs",
+            "commit_date": "2026-12-09T13:46:16-08:00",
+            "subject": "only copy the constraint system after trivial implication failed"
         }
     ],
     "llvmbot\/perf\/pr-242818": [
