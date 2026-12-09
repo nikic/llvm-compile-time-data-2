@@ -360648,5 +360648,19 @@
             "commit_date": "2026-12-09T18:08:08Z",
             "subject": "[DFAJumpThreading] Do not treat blocks with live-through state as determinators (#\u200b241067)"
         }
+    ],
+    "nikic\/perf\/cgbuilder-ptradd": [
+        {
+            "hash": "9486668a4eab40085b0848842ea5354cff206ee6",
+            "author_name": "Fabrice de Gans",
+            "commit_date": "2026-12-09T11:38:51-08:00",
+            "subject": "[SandboxIR] Define the SwitchInst case handle accessors inline (#250673)"
+        },
+        {
+            "hash": "4888024907f7f874c03ade37fe33022c926e06d4",
+            "author_name": "Nikita Popov",
+            "commit_date": "2026-12-09T21:46:27+01:00",
+            "subject": "[CGBuilder] Directly emit ptradd for constant offset GEPs"
+        }
     ]
 }
