@@ -329187,6 +329187,48 @@
             "author_name": "gulfemsavrun",
             "commit_date": "2026-12-09T09:40:38-08:00",
             "subject": "[SampleProf] Support data access profiles in SampleProf (#238631)"
+        },
+        {
+            "hash": "08c28131e7bacb3d1585e695ca9e9e6422cdf4f9",
+            "author_name": "Jay Foad",
+            "commit_date": "2026-12-09T17:47:09Z",
+            "subject": "[AMDGPU] Only use SALU delays for instructions executed by the scalar ALU (#246054)"
+        },
+        {
+            "hash": "8c9accfff4aeab23e84095970d6b81c00388422a",
+            "author_name": "Fangrui Song",
+            "commit_date": "2026-12-09T09:49:48-08:00",
+            "subject": "[IR] Add Instruction::getNumber (#245072)"
+        },
+        {
+            "hash": "e474be3aa7040668c9493b36fc7c8069d8cc317b",
+            "author_name": "Jay Foad",
+            "commit_date": "2026-12-09T17:50:44Z",
+            "subject": "AMDGPU: Fix lower-module-lds analysis test in EXPENSIVE_CHECKS builds (#250679)"
+        },
+        {
+            "hash": "7fbd2b2202995831f9541614e02d764bfaa83d55",
+            "author_name": "Charles Zablit",
+            "commit_date": "2026-12-09T17:50:59Z",
+            "subject": "[lldb][Windows] Only undo lldb-server's own thread suspension on resume (#250666)"
+        },
+        {
+            "hash": "4f8bb6717987322d32d364f502742bdab94f28bd",
+            "author_name": "Mikhail R. Gadelha",
+            "commit_date": "2026-12-09T14:51:19-03:00",
+            "subject": "[libc] Fix pause build on riscv32 via ppoll wrapper (#231959)"
+        },
+        {
+            "hash": "a984f73f3d41ae3efc7bde0016c40b67a802330e",
+            "author_name": "Raiyyan 3",
+            "commit_date": "2026-12-09T09:53:58-08:00",
+            "subject": "[CIR] support the preserve_none calling convention (#250396)"
+        },
+        {
+            "hash": "e4a2fb1e57960108907aa61bffe4f7ae16baeb48",
+            "author_name": "Raiyyan 3",
+            "commit_date": "2026-12-09T09:54:18-08:00",
+            "subject": "[CIR] support naked functions in CIRGen (#250391)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -356769,6 +356811,12 @@
             "author_name": "Jon Roelofs",
             "commit_date": "2026-12-09T09:18:29-08:00",
             "subject": "antonio is right, I'm overthinking it. simplify"
+        },
+        {
+            "hash": "8c8b7563aa398c9f6ef0f01c2ab3d0d2bd563c95",
+            "author_name": "Jon Roelofs",
+            "commit_date": "2026-12-09T09:46:58-08:00",
+            "subject": "in-place as static member, which should be harder to mis-use accidentally"
         }
     ],
     "llvmbot\/perf\/pr-242818": [
