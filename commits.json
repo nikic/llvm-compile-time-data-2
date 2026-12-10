@@ -330753,6 +330753,48 @@
             "author_name": "Chen Miao",
             "commit_date": "2026-12-10T16:09:24Z",
             "subject": "[clang][Lex][NFC] Remove redundant moves in module map parsing (#251035)"
+        },
+        {
+            "hash": "4931cbef09649f798a22f959ebda35737b542ebd",
+            "author_name": "Jack Slingsby",
+            "commit_date": "2026-12-10T16:12:52Z",
+            "subject": "[mlir][SPIR-V] Tidy constant.mlir file using CHECK{LITERAL} (NFC) (#250578)"
+        },
+        {
+            "hash": "bcc35faacaf4a9e056f8e550d528cc23c8edff43",
+            "author_name": "Nico Weber",
+            "commit_date": "2026-12-10T11:18:14-05:00",
+            "subject": "[gn] port c2f403fd8c80 (#251057)"
+        },
+        {
+            "hash": "2e755932f64457e44b38407e90f37eac32da4a35",
+            "author_name": "Nico Weber",
+            "commit_date": "2026-12-10T11:18:34-05:00",
+            "subject": "[gn] port 74b4b84f39fb (#251058)"
+        },
+        {
+            "hash": "12610ec3deabfe6069786aa5af785bcbc6725b5c",
+            "author_name": "Nico Weber",
+            "commit_date": "2026-12-10T11:19:03-05:00",
+            "subject": "[gn] port 8c9accfff4ae (#251059)"
+        },
+        {
+            "hash": "e23b8d4b9ca3d5ec5fc446e45da7a4fdd3d8cfff",
+            "author_name": "Nico Weber",
+            "commit_date": "2026-12-10T11:19:22-05:00",
+            "subject": "[gn] port b9e3d895a699 (#251060)"
+        },
+        {
+            "hash": "a844c1313c0d8bc32995a08cb97ac2e5b1f3ec8f",
+            "author_name": "Nico Weber",
+            "commit_date": "2026-12-10T11:19:42-05:00",
+            "subject": "[gn] port 2a54dff28c59 (#251061)"
+        },
+        {
+            "hash": "3968a81747d5046a30b0b216ff9221622be1dedb",
+            "author_name": "Ethan Wu",
+            "commit_date": "2026-12-10T16:20:00Z",
+            "subject": "[X86] Add AVX2 VPBROADCASTW patterns for v8bf16\/v16bf16 (#250801)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -361949,6 +361991,26 @@
             "author_name": "David Truby",
             "commit_date": "2026-12-10T15:45:00Z",
             "subject": "Rebased and squashed array remapping pass"
+        }
+    ],
+    "artagnon\/perf\/scev-phi-allowed-ops": [
+        {
+            "hash": "422e88ab87327b98c7e52145bfd6598035324800",
+            "author_name": "Corentin Jabot",
+            "commit_date": "2026-12-10T12:12:55+01:00",
+            "subject": "[Clang][NFC] Use an enum rather than a bool for the escalation diagnostic reason (#250668)"
+        },
+        {
+            "hash": "8c88153504d7d6958b3930afd048750b7951289a",
+            "author_name": "Ramkumar Ramachandra",
+            "commit_date": "2026-12-10T15:51:31Z",
+            "subject": "[SCEV] Pre-commit unknown_phis test"
+        },
+        {
+            "hash": "f22c75843c1016aa9eab509f163559f45887e46a",
+            "author_name": "Ramkumar Ramachandra",
+            "commit_date": "2026-12-10T16:16:24Z",
+            "subject": "[SCEV] Rework RangeRefPHIAllowedOperands"
         }
     ]
 }
