@@ -330723,6 +330723,36 @@
             "author_name": "JRP-arm",
             "commit_date": "2026-12-10T15:51:57Z",
             "subject": "[Flang][OpenMP] Deduplicate privatisation bindings by symbol (#249708)"
+        },
+        {
+            "hash": "6567b5bbe564598e14a39720af8208b1d3d6766e",
+            "author_name": "Atharva Ajmera",
+            "commit_date": "2026-12-10T16:04:26Z",
+            "subject": "[InstCombine] Store of an aggregate built from a vector with non-byte-sized elements is rewritten as a bit-packed vector (#234612)"
+        },
+        {
+            "hash": "c8c0987abbf17e3fb54a5ee5929057aa2144b3b6",
+            "author_name": "blazej-smorawski",
+            "commit_date": "2026-12-10T16:07:32Z",
+            "subject": "Revert \"[Offload] Fix queue reuse in OffloadImpl.cpp (#233847)\" (#251054)"
+        },
+        {
+            "hash": "b6f5d5be4e83b2848b5dccc9935e73dbe5392351",
+            "author_name": "Prajwal KP",
+            "commit_date": "2026-12-10T17:08:45+01:00",
+            "subject": "[SPIR-V] Emit integer wrap decorations only with ArithmeticPoisonKHR (#247952)"
+        },
+        {
+            "hash": "daa4c16c0550396d7b7a1e78a5ff52d222c458eb",
+            "author_name": "Phoebe Wang",
+            "commit_date": "2026-12-10T16:09:14Z",
+            "subject": "[clang][TableGen] Emit required features for TargetLibBuiltin (#244107)"
+        },
+        {
+            "hash": "ca433be6d9fa65f5e0fa2c46a64794f78b346640",
+            "author_name": "Chen Miao",
+            "commit_date": "2026-12-10T16:09:24Z",
+            "subject": "[clang][Lex][NFC] Remove redundant moves in module map parsing (#251035)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -361881,6 +361911,44 @@
             "author_name": "jroelofs",
             "commit_date": "2026-12-10T13:25:03Z",
             "subject": "[ConstraintElim] Split unsigned min\/max across their operands when checking a compare (#\u200b250863)"
+        }
+    ],
+    "MDevereau\/perf\/davtru01-array-remap": [
+        {
+            "hash": "4c7e6bc389ec18160f6e179f947fc7ff50367063",
+            "author_name": "Victor Campos",
+            "commit_date": "2026-12-02T14:19:18Z",
+            "subject": "[libc] Create AArch64BaremetalTestUtils and refactor existing Arm 32-bit file (#247228)"
+        },
+        {
+            "hash": "aaf64514999bc7949d504e3ba11e4f4bf7d95840",
+            "author_name": "Momchil Velikov",
+            "commit_date": "2026-12-07T14:23:33Z",
+            "subject": "[InlineCost] Expose library call constant folding to inline cost analysis"
+        },
+        {
+            "hash": "90b873b74bb052735cf4390e92dffa0f169c57bd",
+            "author_name": "Momchil Velikov",
+            "commit_date": "2026-12-07T14:23:36Z",
+            "subject": "[LoopUnroll] Add store to load forwarding optimization"
+        },
+        {
+            "hash": "8927de979978ef8892d4954130733b57eecd8fd9",
+            "author_name": "Momchil Velikov",
+            "commit_date": "2026-12-07T14:23:36Z",
+            "subject": "[PassBuilder] Add extra ModuleInliner\/SROA\/SimplifyCFG\/LICM to late FullLTO passes (#197678)"
+        },
+        {
+            "hash": "1e1136d92f066b87197a56841d449335447f734e",
+            "author_name": "Momchil Velikov",
+            "commit_date": "2026-12-07T14:23:36Z",
+            "subject": "Disable pre-link LTO vectorisation and loop unroll for at O2 and O3 optimisation levels (#195886)"
+        },
+        {
+            "hash": "aca23cf7188487ed3d38e365926c54d4d5482193",
+            "author_name": "David Truby",
+            "commit_date": "2026-12-10T15:45:00Z",
+            "subject": "Rebased and squashed array remapping pass"
         }
     ]
 }
