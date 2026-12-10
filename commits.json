@@ -331071,6 +331071,12 @@
             "author_name": "philipfranchi",
             "commit_date": "2026-12-10T13:23:38-05:00",
             "subject": "[llvm-rc] Match rc.exe behavior when processing escape sequences in file paths (#250809)"
+        },
+        {
+            "hash": "def5e179a087938bb76638468632b4728090febb",
+            "author_name": "Jon Roelofs",
+            "commit_date": "2026-12-10T10:41:16-08:00",
+            "subject": "[ConstraintElim] Split unsigned min\/max across their operands when checking a compare (#250863)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -362343,6 +362349,26 @@
             "author_name": "Ramkumar Ramachandra",
             "commit_date": "2026-12-10T17:28:45Z",
             "subject": "[SCEV] Strip simplifyInstruction calls"
+        }
+    ],
+    "momchil-velikov\/perf\/inline-cost-cost": [
+        {
+            "hash": "e77cde45d6131bc1d39709e5f3315b951144bb27",
+            "author_name": "Zeyi Xu",
+            "commit_date": "2026-12-10T18:42:52+08:00",
+            "subject": "[RISCV][P-ext] Remove redundant PM2_*H RVSDNodes. NFC. (#250903)"
+        },
+        {
+            "hash": "3b76887f4908541b13280e7df5946b373876d618",
+            "author_name": "Momchil Velikov",
+            "commit_date": "2026-12-10T12:09:32Z",
+            "subject": "[InlineCost] Expose library call constant folding to inline cost analysis"
+        },
+        {
+            "hash": "28d021fe7df533b4d7129d05a356c41e7b8681eb",
+            "author_name": "Momchil Velikov",
+            "commit_date": "2026-12-10T18:21:50Z",
+            "subject": "Fold the libcalls in inline cost model and discard the result"
         }
     ]
 }
