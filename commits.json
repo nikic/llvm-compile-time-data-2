@@ -331107,6 +331107,24 @@
             "author_name": "Amr Hesham",
             "commit_date": "2026-12-10T18:52:27Z",
             "subject": "[CIR][NFC] Remove redundant casts to ComplexType (#251106)"
+        },
+        {
+            "hash": "a17f7492d98de7bec83aed28fef2e9e77fa6e258",
+            "author_name": "Craig Topper",
+            "commit_date": "2026-12-10T19:01:21Z",
+            "subject": "[RISCV] Prevent crash passing INT32_MIN to SEW=64 vmsge(u)_vx intrinsic on RV32. (#251103)"
+        },
+        {
+            "hash": "61a2d14f4e8d03882977197728d9129705bec8bb",
+            "author_name": "Nico Weber",
+            "commit_date": "2026-12-10T14:03:28-05:00",
+            "subject": "[dsymutil] Make -j an alias of --num-threads again (#244212)"
+        },
+        {
+            "hash": "fd3b4ec5add7185f9e2494e475455b2ac7b34116",
+            "author_name": "Andy Lim",
+            "commit_date": "2026-12-10T14:04:23-05:00",
+            "subject": "[LLD][MachO] Improve ICF initial hash to reduce segregation iterations (#241526)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -362399,6 +362417,20 @@
             "author_name": "Momchil Velikov",
             "commit_date": "2026-12-10T18:21:50Z",
             "subject": "Fold the libcalls in inline cost model and discard the result"
+        }
+    ],
+    "llvmbot\/perf\/pr-251130": [
+        {
+            "hash": "0d7d09dc8bbfc120a8728ae268fdf5475aa26569",
+            "author_name": "Paul Berg",
+            "commit_date": "2026-12-10T12:43:18-06:00",
+            "subject": "[SimplifyCFG]\u00a0Preserve atomic ignore denormal mode in combineMetadata (#251049)"
+        },
+        {
+            "hash": "fdb0315b874832151facfeca5b26f1fd6677a143",
+            "author_name": "artagnon",
+            "commit_date": "2026-12-10T19:03:26Z",
+            "subject": "[InstSimplify] Strip getBestSQ helpers (NFC) (#\u200b251130)"
         }
     ]
 }
