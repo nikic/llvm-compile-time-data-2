@@ -361584,5 +361584,33 @@
             "commit_date": "2026-12-10T10:36:14Z",
             "subject": "[ConstraintElim] Also try the inverse predicate when splitting signed min\/max (#\u200b250871)"
         }
+    ],
+    "llvmbot\/perf\/pr-240139": [
+        {
+            "hash": "b3f3f605d0b5ade8ea1cc432bf793a0422818fb5",
+            "author_name": "Hyrum Wright",
+            "commit_date": "2026-12-10T20:15:17+08:00",
+            "subject": "[clang][fuzzer] Include <cstdint> and <cstddef> in the fuzzer entry points (#250870)"
+        },
+        {
+            "hash": "1c55758e0555357a16f5a39d2834a6e6edc5e0e2",
+            "author_name": "haddadgeorge",
+            "commit_date": "2026-12-10T13:23:04Z",
+            "subject": "[RegAllocGreedy] Improve recoloring of missed copy hints (#\u200b240139)"
+        }
+    ],
+    "llvmbot\/perf\/pr-250863": [
+        {
+            "hash": "f6983cf67afd53a24ee7febe743710f9d2a68bb4",
+            "author_name": "Jonas Devlieghere",
+            "commit_date": "2026-12-10T01:47:44Z",
+            "subject": "[lldb] Let python::GIL select an interpreter (#250339)"
+        },
+        {
+            "hash": "984757a93cd78c6b1b0738e4ceab1beb125695a6",
+            "author_name": "jroelofs",
+            "commit_date": "2026-12-10T13:25:03Z",
+            "subject": "[ConstraintElim] Split unsigned min\/max across their operands when checking a compare (#\u200b250863)"
+        }
     ]
 }
