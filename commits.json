@@ -330891,6 +330891,18 @@
             "author_name": "Louis Dionne",
             "commit_date": "2026-12-10T11:55:29-05:00",
             "subject": "[libc++] Use the FreeBSD CMake cache when testing FreeBSD (#219001)"
+        },
+        {
+            "hash": "8d0633c54afb672a3564eced50e538049fb65be2",
+            "author_name": "Ricardo Jesus",
+            "commit_date": "2026-12-10T17:03:02Z",
+            "subject": "[AArch64] Increase opportunities to fold masked shifts into users. (#233907)"
+        },
+        {
+            "hash": "feadaec9c007e10fcc3f7d989116acee6483983c",
+            "author_name": "Petar Jovanovic",
+            "commit_date": "2026-12-10T17:03:26Z",
+            "subject": "[Sparc] Enable SlotIndexes compaction by default (#250934)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -362107,6 +362119,48 @@
             "author_name": "Ramkumar Ramachandra",
             "commit_date": "2026-12-10T16:16:24Z",
             "subject": "[SCEV] Rework RangeRefPHIAllowedOperands"
+        }
+    ],
+    "llvmbot\/perf\/pr-250724": [
+        {
+            "hash": "1a83f67cce214fba28f1630ea658139680b27673",
+            "author_name": "Akash Manna",
+            "commit_date": "2026-12-10T13:15:10Z",
+            "subject": "[X86] Add regression test for #245480 (#250620)"
+        },
+        {
+            "hash": "031b4bae202d2943dc7b725f3fb10a8a7c43da64",
+            "author_name": "stephenduong1004",
+            "commit_date": "2026-12-10T17:00:44Z",
+            "subject": "[SelectionDAG] Make SDPatternMatch::collectLeaves bounded and iterative (#\u200b250724)"
+        }
+    ],
+    "llvmbot\/perf\/pr-250729": [
+        {
+            "hash": "1a83f67cce214fba28f1630ea658139680b27673",
+            "author_name": "Akash Manna",
+            "commit_date": "2026-12-10T13:15:10Z",
+            "subject": "[X86] Add regression test for #245480 (#250620)"
+        },
+        {
+            "hash": "6aee85f3a71ad7062e10bcd29bcfa181ed720fec",
+            "author_name": "stephenduong1004",
+            "commit_date": "2026-12-10T17:00:15Z",
+            "subject": "[CodeGen] Index RemoveRedundantDebugValues forward scan by MCRegUnit (#\u200b250729)"
+        }
+    ],
+    "llvmbot\/perf\/pr-250755": [
+        {
+            "hash": "1a83f67cce214fba28f1630ea658139680b27673",
+            "author_name": "Akash Manna",
+            "commit_date": "2026-12-10T13:15:10Z",
+            "subject": "[X86] Add regression test for #245480 (#250620)"
+        },
+        {
+            "hash": "debeaa6482297c6abc7c1805bf5a59a05883dd9c",
+            "author_name": "stephenduong1004",
+            "commit_date": "2026-12-10T16:59:45Z",
+            "subject": "[SROA] Cache per-fragment DbgVariableRecords in splitAlloca (#\u200b250755)"
         }
     ]
 }
