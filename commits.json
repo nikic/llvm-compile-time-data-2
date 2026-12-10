@@ -330627,6 +330627,48 @@
             "author_name": "Alexey Bataev",
             "commit_date": "2026-12-10T10:20:31-05:00",
             "subject": "[SLP]Scale trimming costs and prefer extract-saving ties"
+        },
+        {
+            "hash": "2cd850098d8691d716ac99d72c7048784c2e32e4",
+            "author_name": "Simon Pilgrim",
+            "commit_date": "2026-12-10T15:24:09Z",
+            "subject": "Silence MSVC \"result of 32-bit shift implicitly converted to 64 bits\" warning. NFC. (#250930)"
+        },
+        {
+            "hash": "6b514cae67cd0a34cd34a43bfe30c42e3ca7e05c",
+            "author_name": "Nikolas Klauser",
+            "commit_date": "2026-12-10T16:25:41+01:00",
+            "subject": "[PredicateInfo] Make use of range assumptions (#243021)"
+        },
+        {
+            "hash": "a4e734c2aee0d473e13861941a2b3a498e8b2ed0",
+            "author_name": "Chris Copeland",
+            "commit_date": "2026-12-10T10:26:21-05:00",
+            "subject": "[PowerPC] Let regalloc choose the CR field for cfence pseudos (#242257)"
+        },
+        {
+            "hash": "1b2bd5499d094da69d9cdb00058a0ba9e077da8b",
+            "author_name": "Jaeyong Lee",
+            "commit_date": "2026-12-10T15:39:17Z",
+            "subject": "[SelectionDAG] Handle {SADD,UADD,SSUB}SAT in computeKnownBits (#242728)"
+        },
+        {
+            "hash": "9efd6b4fea43e14c54aa515803e5bbb3ad9d6bd1",
+            "author_name": "Zeyi Xu",
+            "commit_date": "2026-12-10T23:40:30+08:00",
+            "subject": "[clang-tidy] Fix braces-around-statements crash on line splices (#250948)"
+        },
+        {
+            "hash": "60a2b22d5a6b36c43b5ec27a9c4830275c54494c",
+            "author_name": "David Green",
+            "commit_date": "2026-12-10T15:40:43Z",
+            "subject": "[ARM][MVE] Update min tests to call llvm.arm.mve.vminnm. NFC (#251027)"
+        },
+        {
+            "hash": "87a0b142ae914121bf5b9195c3a8f5556c6a2d52",
+            "author_name": "Michael G. Kazakov",
+            "commit_date": "2026-12-10T15:41:11Z",
+            "subject": "[libc++][pstl] Add a parallel implementation of std::partition_copy (#246648)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
