@@ -330669,6 +330669,54 @@
             "author_name": "Michael G. Kazakov",
             "commit_date": "2026-12-10T15:41:11Z",
             "subject": "[libc++][pstl] Add a parallel implementation of std::partition_copy (#246648)"
+        },
+        {
+            "hash": "204c53ad7d62cd2c0549fe21c2e4f93918360979",
+            "author_name": "Sumanth Gundapaneni",
+            "commit_date": "2026-12-10T09:42:54-06:00",
+            "subject": "[Hexagon] Only extract a shifted product that the source kept (#249924)"
+        },
+        {
+            "hash": "c848daf296573382f6ba5fc16491ac1932bd1972",
+            "author_name": "Sumanth Gundapaneni",
+            "commit_date": "2026-12-10T09:43:38-06:00",
+            "subject": "[Hexagon] Optimize Reg+Reg addressing mode for std::complex (#250322)"
+        },
+        {
+            "hash": "686f28c1e60f846bcc5c636f9d6b889b6d695e0d",
+            "author_name": "Atharva Ajmera",
+            "commit_date": "2026-12-10T15:43:54Z",
+            "subject": "[SelectionDAG] Branch on the borrow of a 2-word subtraction is split into two branches (#234864)"
+        },
+        {
+            "hash": "294ae222a68a177a77c577644e5f13509f07584f",
+            "author_name": "Sumanth Gundapaneni",
+            "commit_date": "2026-12-10T09:44:18-06:00",
+            "subject": "[Hexagon] Select vabsdiff{b,ub,h,w} for scalar-SIMD abs-diff (#250328)"
+        },
+        {
+            "hash": "32a5024bea7159d9185eb984bfb87c19296b2e3a",
+            "author_name": "Sumanth Gundapaneni",
+            "commit_date": "2026-12-10T09:46:07-06:00",
+            "subject": "[Hexagon] Select mpyu for v2i16\/v4i16 unsigned mulh (#250792)"
+        },
+        {
+            "hash": "976fbd587ed48a05f7eace05c22a8dea509e9588",
+            "author_name": "Liza Burakova",
+            "commit_date": "2026-12-10T15:46:36Z",
+            "subject": "[PGO] Mark zero-count hash-mismatched functions cold (#243619)"
+        },
+        {
+            "hash": "040477c45570d01d787f273876a5c7972968470f",
+            "author_name": "Liza Burakova",
+            "commit_date": "2026-12-10T15:46:36Z",
+            "subject": "[PGO] Add -pgo-treat-missing-func option for unprofiled functions in IRPGO (#243620)"
+        },
+        {
+            "hash": "0e9c2f560bfecdb4a969043124604d82b03383c0",
+            "author_name": "Kay Hicketts",
+            "commit_date": "2026-12-10T10:46:55-05:00",
+            "subject": "[Clang] [FlowSensitive] prefer using value_type to first template arg (#234916)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
