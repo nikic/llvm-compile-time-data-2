@@ -330195,6 +330195,30 @@
             "author_name": "Anastasia Stulova",
             "commit_date": "2026-12-10T11:27:16+01:00",
             "subject": "[OpenACC] Add the prefetch directive to ACC.td and stub it in clang (#250624)"
+        },
+        {
+            "hash": "242612e8563848bc8345b2e82e26b113e4bb09da",
+            "author_name": "Anshil Gandhi",
+            "commit_date": "2026-12-10T05:29:13-05:00",
+            "subject": "[AMDGPU] Precommit tests for splitting V_MOV_B64_DPP_PSEUDO of a subregister (NFC) (#250943)"
+        },
+        {
+            "hash": "53ac7c26f50e59a26a977a4e91d86edd9b23fc5e",
+            "author_name": "Brad Smith",
+            "commit_date": "2026-12-10T05:30:38-05:00",
+            "subject": "[Mips] Set the call frame size on blocks made by custom inserters (#250853)"
+        },
+        {
+            "hash": "d60813d36f65a933c24654b7d4cb75ac62e34d6a",
+            "author_name": "Ivan Kosarev",
+            "commit_date": "2026-12-10T10:39:55Z",
+            "subject": "[AMDGPU] Add gfx12 true16\/fake16 runs to vector_shuffle.packed.ll (#250591)"
+        },
+        {
+            "hash": "e77cde45d6131bc1d39709e5f3315b951144bb27",
+            "author_name": "Zeyi Xu",
+            "commit_date": "2026-12-10T18:42:52+08:00",
+            "subject": "[RISCV][P-ext] Remove redundant PM2_*H RVSDNodes. NFC. (#250903)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -361311,6 +361335,20 @@
             "author_name": "Nikita Popov",
             "commit_date": "2026-12-09T21:35:39Z",
             "subject": "[DemandedBits] Index per-instruction state by instruction number"
+        }
+    ],
+    "llvmbot\/perf\/pr-250871": [
+        {
+            "hash": "b1d50a9df6df42c3923cdcd711fb394a2b3f3389",
+            "author_name": "Jan Leyonberg",
+            "commit_date": "2026-12-09T21:32:22-05:00",
+            "subject": "[CIR][OpenMP] Add triple to tests to avoid ARM being used (#250592)"
+        },
+        {
+            "hash": "a2bc55914b59741857ec6096d4fec181cc997120",
+            "author_name": "jroelofs",
+            "commit_date": "2026-12-10T10:36:14Z",
+            "subject": "[ConstraintElim] Also try the inverse predicate when splitting signed min\/max (#\u200b250871)"
         }
     ]
 }
