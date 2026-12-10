@@ -330945,6 +330945,60 @@
             "author_name": "Rahman Lavaee",
             "commit_date": "2026-12-10T17:22:45Z",
             "subject": "[CodeGen] Defer basic block alignment to BasicBlockSections (-align-basic-blocks-in-bbsections) (#244362)"
+        },
+        {
+            "hash": "e2a2fdb2909d804a28a6ebfebf747db868ef37fc",
+            "author_name": "Karan Mohindroo",
+            "commit_date": "2026-12-10T17:26:32Z",
+            "subject": "[X86] Don't require 512-bit registers for narrow vXi64 div\/rem via FP (#250646)"
+        },
+        {
+            "hash": "ab4fdcc6bf41cf791dbea1c069f67ad33c1064fa",
+            "author_name": "Daniel Paoliello",
+            "commit_date": "2026-12-10T09:27:01-08:00",
+            "subject": "[aarch64][win] Prevent tail merging for blocks with different Windows EH unwind states (#250376)"
+        },
+        {
+            "hash": "691538330e4a4ccfafe139809761bc4372092044",
+            "author_name": "Aiden Grossman",
+            "commit_date": "2026-12-10T09:28:46-08:00",
+            "subject": "[llvm-exegesis] Add --warm-caches option (#247906)"
+        },
+        {
+            "hash": "f1bb09102bdc9169293f5841a6c9d994370aa5b7",
+            "author_name": "Wiktor Ludwichowski",
+            "commit_date": "2026-12-10T09:30:44-08:00",
+            "subject": " [X86][NewPM] Mark mandatory X86 passes as required (#250982)"
+        },
+        {
+            "hash": "3b10c596bc66618af47be9f8efb847dda818d033",
+            "author_name": "EugeneZelenko",
+            "commit_date": "2026-12-10T09:31:18-08:00",
+            "subject": "New issues labeler: fix non-ASCII spaces. (#251075)"
+        },
+        {
+            "hash": "26c306a7a379fcd64724437d93a29b28e58fdc44",
+            "author_name": "Kiroo (Chanung)",
+            "commit_date": "2026-12-10T09:32:11-08:00",
+            "subject": "[CodeGen][MachineOutliner] Remove MMI from the hooks (NFC) (#250958)"
+        },
+        {
+            "hash": "77f31f5da8f71ac86bc1278c96eb7e19a2e6fefc",
+            "author_name": "Alex Langford",
+            "commit_date": "2026-12-10T09:33:27-08:00",
+            "subject": "[lldb] Remove ConstString from ABI plugins (#250358)"
+        },
+        {
+            "hash": "2077769a110b656185d2faf297113ea88246d334",
+            "author_name": "Adrian Prantl",
+            "commit_date": "2026-12-10T09:33:40-08:00",
+            "subject": "[lldb] Let plugins provide the native PDB AST builder of a type system (#250826)"
+        },
+        {
+            "hash": "b3c449ec1b4e2fc8ee8fb2e5fd4a4c682bcc33a3",
+            "author_name": "Arthur Eubanks",
+            "commit_date": "2026-12-10T09:35:30-08:00",
+            "subject": "[ScheduleDAG] Clear analyzable frontier entries when promoting unanalyzable sequencing store (#249991)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -362203,6 +362257,20 @@
             "author_name": "stephenduong1004",
             "commit_date": "2026-12-10T16:59:45Z",
             "subject": "[SROA] Cache per-fragment DbgVariableRecords in splitAlloca (#\u200b250755)"
+        }
+    ],
+    "artagnon\/perf\/scev-simpli-lcssa": [
+        {
+            "hash": "422e88ab87327b98c7e52145bfd6598035324800",
+            "author_name": "Corentin Jabot",
+            "commit_date": "2026-12-10T12:12:55+01:00",
+            "subject": "[Clang][NFC] Use an enum rather than a bool for the escalation diagnostic reason (#250668)"
+        },
+        {
+            "hash": "186db7a3d9e01d2aa8882c3a89de0cc8fdce4e92",
+            "author_name": "Ramkumar Ramachandra",
+            "commit_date": "2026-12-10T17:28:45Z",
+            "subject": "[SCEV] Strip simplifyInstruction calls"
         }
     ]
 }
