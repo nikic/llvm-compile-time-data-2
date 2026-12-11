@@ -332385,6 +332385,36 @@
             "author_name": "Piotr Sobczak",
             "commit_date": "2026-12-11T14:12:29+01:00",
             "subject": "[AMDGPU] Match float sign in AMDGPUCodeGenPrepare (#250173)"
+        },
+        {
+            "hash": "cc2918703f2ca59faac78a566a0db596c1f22c6a",
+            "author_name": "yasmincs",
+            "commit_date": "2026-12-11T14:34:43+01:00",
+            "subject": "[InstCombine] Don't merge stores across a backedge that redefines the pointer (#251319)"
+        },
+        {
+            "hash": "e7e76ca8734225a1ad542969c46bb3aace0d0252",
+            "author_name": "Nikita Popov",
+            "commit_date": "2026-12-11T14:35:20+01:00",
+            "subject": "[OMPIRBuilder] Avoid getSourceElementType() (#251419)"
+        },
+        {
+            "hash": "19a3acd86ac52200486cc288ca4a86c0792de2c1",
+            "author_name": "David Green",
+            "commit_date": "2026-12-11T13:36:03Z",
+            "subject": "[ARM] Add basic vqmovn tests. NFC (#251437)"
+        },
+        {
+            "hash": "1b7818df8583714632105e14cb2d1689c582f9c3",
+            "author_name": "Nikita Popov",
+            "commit_date": "2026-12-11T14:36:39+01:00",
+            "subject": "[CGBuilder] Directly create constant GEPs in ptradd form (#251005)"
+        },
+        {
+            "hash": "a48c60a3c105434c66edd7c0f731c6dfe990a1f4",
+            "author_name": "Louis Dionne",
+            "commit_date": "2026-12-11T08:40:09-05:00",
+            "subject": "[libunwind] Only compile PAuth_LR authentication helper on AArch64 hosts (#250812)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -363819,6 +363849,26 @@
             "author_name": "Florian Hahn",
             "commit_date": "2026-12-11T12:42:09Z",
             "subject": "[VPlan] Use an inline size of 4 for the users of VPValue (NFC)."
+        }
+    ],
+    "aengelke\/perf\/dylib": [
+        {
+            "hash": "40c1c775e4521d782611d8bfdbd006b976eac82c",
+            "author_name": "alex-tee",
+            "commit_date": "2026-12-11T10:58:44Z",
+            "subject": "[analyzer] Do not report dead stores to placeholder variables `_` (#250241)"
+        },
+        {
+            "hash": "4cbb7ec95e72fe8a258dab2e58a4b26db025ffb9",
+            "author_name": "Alexis Engelke",
+            "commit_date": "2026-12-11T13:46:48Z",
+            "subject": "enable dylib for LLVM only"
+        },
+        {
+            "hash": "71a7030def5da4c339a8f2d00ead81cddc507ac2",
+            "author_name": "Alexis Engelke",
+            "commit_date": "2026-12-11T13:47:02Z",
+            "subject": "dylib vis hidden"
         }
     ]
 }
