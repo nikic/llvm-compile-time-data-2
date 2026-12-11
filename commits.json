@@ -332721,6 +332721,24 @@
             "author_name": "G\u00e1bor Spaits",
             "commit_date": "2026-12-11T17:45:50+01:00",
             "subject": "[AArch64][GlobalISel] Select 64-bit vector lane extracts into GPRs (#250631)"
+        },
+        {
+            "hash": "34dd5cd7ee08a761634ba86d9bcf2e2a15aeb5ec",
+            "author_name": "Ilia Kuklin",
+            "commit_date": "2026-12-11T21:49:51+05:00",
+            "subject": "[lldb] Resolve types by a partially qualified name in DIL (#248264)"
+        },
+        {
+            "hash": "85e2032697bfc1a8d267b1f02438c6a56a31d930",
+            "author_name": "Nikita Popov",
+            "commit_date": "2026-12-11T16:51:54Z",
+            "subject": "[AArch64][StackTagging] Enable IRBuilder GEP canonicalization (#251528)"
+        },
+        {
+            "hash": "9546bf68f2197b68eec0b3671888c3ad849a053d",
+            "author_name": "Duo Wang",
+            "commit_date": "2026-12-11T08:57:26-08:00",
+            "subject": "[CI] Build CMake from source on macOS if the Homebrew bottle can't run (#251120)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -364175,6 +364193,34 @@
             "author_name": "Alexis Engelke",
             "commit_date": "2026-12-11T13:47:02Z",
             "subject": "dylib vis hidden"
+        }
+    ],
+    "llvmbot\/perf\/pr-251547": [
+        {
+            "hash": "85e2032697bfc1a8d267b1f02438c6a56a31d930",
+            "author_name": "Nikita Popov",
+            "commit_date": "2026-12-11T16:51:54Z",
+            "subject": "[AArch64][StackTagging] Enable IRBuilder GEP canonicalization (#251528)"
+        },
+        {
+            "hash": "f428a8fb590d3b0ed050f8c53652b64e2495d960",
+            "author_name": "d0k",
+            "commit_date": "2026-12-11T16:56:33Z",
+            "subject": "[ExecutionDomainFix] Defer ReachingDefInfo until domain merges compete (#\u200b251547)"
+        }
+    ],
+    "llvmbot\/perf\/pr-251548": [
+        {
+            "hash": "85e2032697bfc1a8d267b1f02438c6a56a31d930",
+            "author_name": "Nikita Popov",
+            "commit_date": "2026-12-11T16:51:54Z",
+            "subject": "[AArch64][StackTagging] Enable IRBuilder GEP canonicalization (#251528)"
+        },
+        {
+            "hash": "c46771cc1767c814fc12c18f0ad24292920e7695",
+            "author_name": "d0k",
+            "commit_date": "2026-12-11T16:58:26Z",
+            "subject": "[LVI] Index cached blocks per value and pool out-of-line BlockCacheEntry (#\u200b251548)"
         }
     ]
 }
