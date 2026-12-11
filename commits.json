@@ -332325,6 +332325,36 @@
             "author_name": "Mehdi Amini",
             "commit_date": "2026-12-11T13:16:39+01:00",
             "subject": "[mlir][docs] Clarify dialect interface methods and model registration (#251039)"
+        },
+        {
+            "hash": "5149db25295b072317dbb14520fecfdcd397f7e8",
+            "author_name": "Bohdan Yehorov",
+            "commit_date": "2026-12-11T20:28:24+08:00",
+            "subject": "[Sema][NFC] Remove redundant link from comments in Sema::getDecltypeF\u2026 (#251126)"
+        },
+        {
+            "hash": "9651d1450ed715cd59cbff4a10534bf8ae4e1cb2",
+            "author_name": "Mariya Podchishchaeva",
+            "commit_date": "2026-12-11T13:30:14+01:00",
+            "subject": "[CIR] Relax verifier for vec.masked_load op (#250613)"
+        },
+        {
+            "hash": "da8724ab79486b1386a4d577ccc8719c9aaf9a98",
+            "author_name": "Bart Van Assche",
+            "commit_date": "2026-12-11T13:35:11+01:00",
+            "subject": "[clang][ThreadSafety] Fix a crash on late-parsed attributes in lambdas (#244331)"
+        },
+        {
+            "hash": "424a9766f6e35c9cebbbb9402d9703bb4fa6474d",
+            "author_name": "CHANDRA GHALE",
+            "commit_date": "2026-12-11T12:35:47Z",
+            "subject": "[MLIR][OpenMP] Fix openmp-reduction-scan-cross-phase.mlir after GEP canonicalization (#251439)"
+        },
+        {
+            "hash": "8fb32e867b9b83968e8309a7dbfb04224d7ec815",
+            "author_name": "Louis Dionne",
+            "commit_date": "2026-12-11T07:36:45-05:00",
+            "subject": "[libc++] Remove -Wpsabi workaround in locale (#211330)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -363701,6 +363731,44 @@
             "author_name": "chfast",
             "commit_date": "2026-12-11T11:06:18Z",
             "subject": "[X86] Skip a copy when reading constant pool vectors (NFC) (#\u200b251415)"
+        }
+    ],
+    "Melamoto\/perf\/diloc-automatic-update": [
+        {
+            "hash": "feadaec9c007e10fcc3f7d989116acee6483983c",
+            "author_name": "Petar Jovanovic",
+            "commit_date": "2026-12-10T17:03:26Z",
+            "subject": "[Sparc] Enable SlotIndexes compaction by default (#250934)"
+        },
+        {
+            "hash": "1865d0393b87c6e7352f320a2e52cad2ada74f3d",
+            "author_name": "Stephen Tozer",
+            "commit_date": "2026-12-11T12:30:00Z",
+            "subject": "[DebugInfo][FLMD][NFC] Duplicate DILocation interface in DebugLoc"
+        },
+        {
+            "hash": "f8a2320664a3b32213391292e09481af315ddc44",
+            "author_name": "Stephen Tozer",
+            "commit_date": "2026-12-11T12:30:00Z",
+            "subject": "[DebugInfo] Update template uses of DILocation to DebugLoc"
+        },
+        {
+            "hash": "55b53fed9d131f978584101200b9df62eaa71924",
+            "author_name": "Stephen Tozer",
+            "commit_date": "2026-12-11T12:30:00Z",
+            "subject": "[DebugInfo][NFC] Prepare LLVM for removal of DILocation references"
+        },
+        {
+            "hash": "b4161568c1c608024b352a8283d636e879ee558b",
+            "author_name": "Stephen Tozer",
+            "commit_date": "2026-12-11T12:30:01Z",
+            "subject": "[DebugInfo][NFC] Use getFromMDNode\/getAsMDNode for DebugLoc variables"
+        },
+        {
+            "hash": "d82202f54da24ffbc12f8dd922eedd0af35b5c1f",
+            "author_name": "Stephen Tozer",
+            "commit_date": "2026-12-11T12:30:02Z",
+            "subject": "Automatic updates"
         }
     ]
 }
