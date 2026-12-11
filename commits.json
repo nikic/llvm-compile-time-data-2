@@ -332991,6 +332991,24 @@
             "author_name": "Jackson Stogel",
             "commit_date": "2026-12-11T10:51:23-08:00",
             "subject": "[bazel] Port 2077769a110b656185d2faf297113ea88246d334 (#251592)"
+        },
+        {
+            "hash": "95efc0e7fd133c65479dedce7cb40f3bfec227b1",
+            "author_name": "Artem Kroviakov",
+            "commit_date": "2026-12-11T19:55:25+01:00",
+            "subject": "[MLIR][XeVM][XeGPU] Split the xevm dialect declaration and attributes (#249842)"
+        },
+        {
+            "hash": "5ea15ea43f9024d1c2dfe3daa98bac89757212ad",
+            "author_name": "Matthias Wippich",
+            "commit_date": "2026-12-11T19:56:09+01:00",
+            "subject": "[clang][sarif] NFC: avoid extra copies in fluent interfaces (#250868)"
+        },
+        {
+            "hash": "5f3cf596f7aaaef5707372c48ade1fc7adb17091",
+            "author_name": "Corentin Jabot",
+            "commit_date": "2026-12-11T20:00:54+01:00",
+            "subject": "[Clang] Treat the conversion functions of an immediate lambda as immediate (#251424)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -364473,6 +364491,26 @@
             "author_name": "d0k",
             "commit_date": "2026-12-11T16:58:26Z",
             "subject": "[LVI] Index cached blocks per value and pool out-of-line BlockCacheEntry (#\u200b251548)"
+        }
+    ],
+    "fhahn\/perf\/loop-unroll-forget-folded-ivs": [
+        {
+            "hash": "c2569cda86be4d44c87342086734e2997954cefc",
+            "author_name": "Julian Brown",
+            "commit_date": "2026-12-11T16:03:03Z",
+            "subject": "[Offload] State that a queue runs its work in order (#250599)"
+        },
+        {
+            "hash": "ca3929e619c8430c61de73537dbf0443f20f7a5c",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-12-11T18:53:56Z",
+            "subject": "[LoopUnroll] Add tests for stale SCEVs after folding unrolled IV increments (NFC)"
+        },
+        {
+            "hash": "ae0de20a6d59c8c9c93063f9e78d358b3815ff30",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-12-11T18:53:56Z",
+            "subject": "[LoopUnroll] Forget loop after folding unrolled IV increments."
         }
     ]
 }
