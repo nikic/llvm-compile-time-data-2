@@ -332355,6 +332355,18 @@
             "author_name": "Louis Dionne",
             "commit_date": "2026-12-11T07:36:45-05:00",
             "subject": "[libc++] Remove -Wpsabi workaround in locale (#211330)"
+        },
+        {
+            "hash": "2580036f5df07cfab3afef1902005dc58f4e0c17",
+            "author_name": "Shimin Cui",
+            "commit_date": "2026-12-11T07:48:24-05:00",
+            "subject": "[MC] [SystemZ] [HLASM] AsmParser symbol naming (#250736)"
+        },
+        {
+            "hash": "023170a580576b51c8412b2c89c314bd8b297a70",
+            "author_name": "Simon Pilgrim",
+            "commit_date": "2026-12-11T12:51:46Z",
+            "subject": "CIRGenBuiltinX86.cpp - add missing brackets to assertion condition to fix gcc -Wparentheses warning. NFC. (#251438)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -363769,6 +363781,26 @@
             "author_name": "Stephen Tozer",
             "commit_date": "2026-12-11T12:30:02Z",
             "subject": "Automatic updates"
+        }
+    ],
+    "fhahn\/perf\/vpct2": [
+        {
+            "hash": "4655c4ce73e7cd09126e47a0a97ce357da40fb1d",
+            "author_name": "Brad Smith",
+            "commit_date": "2026-12-11T05:05:15-05:00",
+            "subject": "[lldb][test] Don't join inherited threads in the forked child (#250905)"
+        },
+        {
+            "hash": "e25c320797a55d760cc9a28d9c9e1cac791fbccc",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-12-11T11:32:03Z",
+            "subject": "[VPlan] Drop recipe operands in ~VPlan instead of redirecting them (NFC)."
+        },
+        {
+            "hash": "8553168ee68a676d0cc6c1bcf6096ba3f0c425fa",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-12-11T12:42:09Z",
+            "subject": "[VPlan] Use an inline size of 4 for the users of VPValue (NFC)."
         }
     ]
 }
