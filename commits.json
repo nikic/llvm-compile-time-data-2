@@ -331587,6 +331587,42 @@
             "author_name": "Krzysztof Drewniak",
             "commit_date": "2026-12-10T17:18:25-08:00",
             "subject": "[AMDGPU] Mark more intrinsics that load implicit args AlwaysUniform (#251229)"
+        },
+        {
+            "hash": "30e3e060745e765c26ad7469c3bf2ee32f9cabd0",
+            "author_name": "Valentin Clement (\u30d0\u30ec\u30f3\u30bf\u30a4\u30f3 \u30af\u30ec\u30e1\u30f3)",
+            "commit_date": "2026-12-10T17:24:03-08:00",
+            "subject": "[cir][openacc] Support lowering cir.offload.printf in gpu.func (#251218)"
+        },
+        {
+            "hash": "3d22d1fa27fe5c01c311b1743ed3e632aebe6e45",
+            "author_name": "Valentin Clement (\u30d0\u30ec\u30f3\u30bf\u30a4\u30f3 \u30af\u30ec\u30e1\u30f3)",
+            "commit_date": "2026-12-10T17:24:49-08:00",
+            "subject": "[cir][openacc] Classify pointers derived from globals (#250308)"
+        },
+        {
+            "hash": "ef0acee2d3a536ebb186a0649d7b8095a613d6ea",
+            "author_name": "Slava Zakharin",
+            "commit_date": "2026-12-10T17:27:18-08:00",
+            "subject": "[flang][OpenACC] Add FortranObjectStoreOpInterface models to OpenACC ops (#250305)"
+        },
+        {
+            "hash": "5b34f455e4e1f17f7996a6bdb309e735b84f5480",
+            "author_name": "Arseniy Obolenskiy",
+            "commit_date": "2026-12-11T02:27:24+01:00",
+            "subject": "[CIR] Honor -disable-llvm-verifier when lowering to LLVM IR (#250915)"
+        },
+        {
+            "hash": "e832c3d69cc26cfbda0ebaf54e830dabb1838acf",
+            "author_name": "Julian Zhu",
+            "commit_date": "2026-12-11T09:28:38+08:00",
+            "subject": "[LoongArch] Select revb.2h for i32 halfword byte swaps (#243350)"
+        },
+        {
+            "hash": "75449044727d01375bdaaf0be189d370e49bcc2b",
+            "author_name": "Julian Zhu",
+            "commit_date": "2026-12-11T09:29:33+08:00",
+            "subject": "[LoongArch][NFC] Add codegen tests for llvm.ldexp (#248900)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
