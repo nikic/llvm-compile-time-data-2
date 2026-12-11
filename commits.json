@@ -333063,6 +333063,24 @@
             "author_name": "Andy Kaylor",
             "commit_date": "2026-12-11T20:21:41Z",
             "subject": "[CIR][AARCH64] Add a CIR type for SVE tuples (#251158)"
+        },
+        {
+            "hash": "998da83c889ca6693a496a1546ab37673caddf52",
+            "author_name": "Gheorghe-Teodor Bercea",
+            "commit_date": "2026-12-11T15:38:10-05:00",
+            "subject": "[SelectionDAG] Soft promote half results of MERGE_VALUES (#251274)"
+        },
+        {
+            "hash": "58b2b73932743969353bdfd4bd5bc4682e0d7deb",
+            "author_name": "Andy Kaylor",
+            "commit_date": "2026-12-11T20:39:24Z",
+            "subject": "[CIR][NFC] Simplify unit attribute handling (#251268)"
+        },
+        {
+            "hash": "dc794a42165b74abf237a0741e798f359dbe6712",
+            "author_name": "estewart08",
+            "commit_date": "2026-12-11T20:39:50Z",
+            "subject": "[rocm][cache] Additional updates to ROCm.cmake (#251537)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -364565,6 +364583,26 @@
             "author_name": "Florian Hahn",
             "commit_date": "2026-12-11T18:53:56Z",
             "subject": "[LoopUnroll] Forget loop after folding unrolled IV increments."
+        }
+    ],
+    "fhahn\/perf\/scev-forget-enclosing-exit-counts1": [
+        {
+            "hash": "c2569cda86be4d44c87342086734e2997954cefc",
+            "author_name": "Julian Brown",
+            "commit_date": "2026-12-11T16:03:03Z",
+            "subject": "[Offload] State that a queue runs its work in order (#250599)"
+        },
+        {
+            "hash": "13b16fdc936be9e42936b4199998ef9115284b03",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-12-11T20:10:14Z",
+            "subject": "[SCEV][LoopUnroll] Only forget unrolled loop and exit counts of enclosing loops."
+        },
+        {
+            "hash": "0a3e3e20b951491d1bf6d8c4a7fc4f25247ee0b6",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-12-11T20:10:15Z",
+            "subject": "[LV] Forget exit counts of parent loops exited from vectorized loop."
         }
     ]
 }
