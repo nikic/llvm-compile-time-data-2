@@ -364850,5 +364850,49 @@
             "commit_date": "2026-12-11T20:10:15Z",
             "subject": "[LV] Forget exit counts of parent loops exited from vectorized loop."
         }
+    ],
+    "vitalybuka\/perf\/asan_thunk": [
+        {
+            "hash": "058dc3571cffcca8bf8b60847ae74b09a2070f3d",
+            "author_name": "Alan Zhao",
+            "commit_date": "2026-12-12T00:00:51Z",
+            "subject": "[libc] Add an exhaustive test for `inet_ntoa` (#251734)"
+        },
+        {
+            "hash": "03ac56503c9adbc6d9ae9b13ca00c4539adcac14",
+            "author_name": "Vitaly Buka",
+            "commit_date": "2026-12-11T16:45:32-08:00",
+            "subject": "LLVM_ENABLE_PROJECTS"
+        },
+        {
+            "hash": "93f2e07453336edd98caee9cb4720c5e11069688",
+            "author_name": "Vitaly Buka",
+            "commit_date": "2026-12-11T16:45:32-08:00",
+            "subject": "UseAsan"
+        },
+        {
+            "hash": "489cca9503e53e54b20482e4f605ed8ebf3c76ab",
+            "author_name": "Vitaly Buka",
+            "commit_date": "2026-12-11T16:47:00-08:00",
+            "subject": "UseAsanOptimizeCallbacks"
+        },
+        {
+            "hash": "33cba5436ff4e8d43440a13a0a0aeaccdd515d38",
+            "author_name": "Vitaly Buka",
+            "commit_date": "2026-12-11T16:47:01-08:00",
+            "subject": "[asan] Align x86-64 check thunks to 32\/64 bytes"
+        },
+        {
+            "hash": "9188472e6f964cc6c312237bea080590fb6b1d8c",
+            "author_name": "Vitaly Buka",
+            "commit_date": "2026-12-11T16:47:01-08:00",
+            "subject": "[asan] Group x86-64 check thunks by access size and operation"
+        },
+        {
+            "hash": "a0a199d1b9942426e10da9c8c4e4348e0e6d211c",
+            "author_name": "Vitaly Buka",
+            "commit_date": "2026-12-11T16:47:01-08:00",
+            "subject": "[asan] Return from partial granule check in 1\/2\/4-byte x86-64 thunks"
+        }
     ]
 }
