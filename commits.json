@@ -365135,22 +365135,82 @@
     ],
     "fhahn\/perf\/vpct2": [
         {
-            "hash": "4655c4ce73e7cd09126e47a0a97ce357da40fb1d",
-            "author_name": "Brad Smith",
-            "commit_date": "2026-12-11T05:05:15-05:00",
-            "subject": "[lldb][test] Don't join inherited threads in the forked child (#250905)"
+            "hash": "23d86ed8e84c17f7aa5c26c236beae7aa877466d",
+            "author_name": "Kushagra Gupta",
+            "commit_date": "2026-12-12T20:52:36+08:00",
+            "subject": "[mlir][MPI] Load the communicator from mpi.comm_split with its own type"
         },
         {
-            "hash": "e25c320797a55d760cc9a28d9c9e1cac791fbccc",
+            "hash": "61ba810b7f04672280a311bf8f8105cdc012d01c",
             "author_name": "Florian Hahn",
-            "commit_date": "2026-12-11T11:32:03Z",
+            "commit_date": "2026-12-12T13:03:22Z",
             "subject": "[VPlan] Drop recipe operands in ~VPlan instead of redirecting them (NFC)."
         },
         {
-            "hash": "8553168ee68a676d0cc6c1bcf6096ba3f0c425fa",
+            "hash": "fc1901f950e1a7290c3431dbe762c26d091d1df4",
             "author_name": "Florian Hahn",
-            "commit_date": "2026-12-11T12:42:09Z",
+            "commit_date": "2026-12-12T13:03:22Z",
             "subject": "[VPlan] Use an inline size of 4 for the users of VPValue (NFC)."
+        },
+        {
+            "hash": "579fca28199a3aa28561979c027d3c5131f1fa32",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-12-12T13:03:22Z",
+            "subject": "[VPlan] Allocate live-ins with a BumpPtrAllocator owned by the plan (NFC)."
+        },
+        {
+            "hash": "36c18332855358544b0c4d15605ec773f1922006",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-12-12T13:03:23Z",
+            "subject": "[VPlan] Use an inline size of 2 for block predecessors and successors (NFC)."
+        },
+        {
+            "hash": "658d46c10294d6b1afef7062c9d0684badca538b",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-12-12T13:03:23Z",
+            "subject": "[VPlan] Clone blocks directly into the new plan in VPlan::duplicate (NFC)."
+        },
+        {
+            "hash": "bb8be27a9a3800a5aa2d0e2ecc6a707229d4a4d5",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-12-12T13:03:40Z",
+            "subject": "[VPlan] Add VPRecipeBase::operator new taking the owning VPlan (NFC)."
+        },
+        {
+            "hash": "c2349b22111ec22ae0d16dd7dd523015697070e1",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-12-12T13:03:41Z",
+            "subject": "[VPlan] Create recipes with new (Plan) in VPBuilder and VPlan construction (NFC)."
+        },
+        {
+            "hash": "feded4f92d673056bd4c622fa38b1bbc75c82220",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-12-12T13:03:41Z",
+            "subject": "[VPlan] Create recipes in VPlan transforms with new (Plan) (NFC)."
+        },
+        {
+            "hash": "7494cdf50f57b817a7c6cd8edae2ec58d7dd8f1a",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-12-12T13:03:42Z",
+            "subject": "[VPlan] Require recipes to be created with new (Plan) (NFC)."
+        },
+        {
+            "hash": "716608eba3a7a0fadbefe00bd2e61f51b2b3c133",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-12-12T13:03:42Z",
+            "subject": "[VPlan] Allocate recipes with the plan's BumpPtrAllocator (NFC)."
+        },
+        {
+            "hash": "aa1201ba48004697765cf6c8b2362618effbb413",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-12-12T13:03:42Z",
+            "subject": "[VPlan] Verify that blocks and recipes belong to their plan (NFC)."
+        },
+        {
+            "hash": "fedb50c81d072b4853b7fdb4863f6eb47527ad6d",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-12-12T13:03:43Z",
+            "subject": "[VPlan] Allocate blocks with the plan's BumpPtrAllocator (NFC)."
         }
     ],
     "aengelke\/perf\/dylib": [
