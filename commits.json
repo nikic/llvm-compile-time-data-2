@@ -335421,6 +335421,18 @@
             "author_name": "Katherine Whitlock",
             "commit_date": "2026-12-14T21:21:11Z",
             "subject": "[ARM] Narrow NEON fptosi\/fptoui.sat with VQMOVN (#252313)"
+        },
+        {
+            "hash": "a8bdee1d2675c49386f11dfdbec8642f9cddf417",
+            "author_name": "David Green",
+            "commit_date": "2026-12-14T21:22:13Z",
+            "subject": "[AArch64][GlobalISel] Lower large ZEXTLOAD and SEXTLOAD. (#252168)"
+        },
+        {
+            "hash": "772fdf9ab94fa25889dbca533e816a9d24f2214d",
+            "author_name": "Jonas Devlieghere",
+            "commit_date": "2026-12-14T13:23:51-08:00",
+            "subject": "[lldb] Remove ConstString from ValueObject type names (#251754)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -367321,15 +367333,15 @@
     ],
     "llvmbot\/perf\/pr-252450": [
         {
-            "hash": "8690b01ac126da34b2f5e39336296034177666fd",
-            "author_name": "S. B. Tam",
-            "commit_date": "2026-12-15T03:13:10+08:00",
-            "subject": "[libc++] Update expected `__cplusplus` value for C++26 to 202611L (#252264)"
+            "hash": "a5d02aa38ae732a377092933d0326d057ea2bc62",
+            "author_name": "Stanislav Mekhanoshin",
+            "commit_date": "2026-12-14T13:09:00-08:00",
+            "subject": "[AMDGPU] Flush LDS before async load\/store from LDS pre-ra (#250834)"
         },
         {
-            "hash": "b316e47e2323b6a1c2e4e3a0988454b078e0a017",
+            "hash": "a89a08aae17ca8d1cc349c2e524fb7470f17d413",
             "author_name": "anematode",
-            "commit_date": "2026-12-14T19:41:52Z",
+            "commit_date": "2026-12-14T21:26:42Z",
             "subject": "[llvm] Skip dyn_cast for matches that always succeed (#\u200b252450)"
         }
     ]
