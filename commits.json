@@ -334383,6 +334383,24 @@
             "author_name": "David Spickett",
             "commit_date": "2026-12-14T10:21:52Z",
             "subject": "[llvm][release] Fix building of tarball for Win64 (#248380)"
+        },
+        {
+            "hash": "f4d50288c917a0a362b63608a5241aaaa10585bc",
+            "author_name": "David Spickett",
+            "commit_date": "2026-12-14T10:24:07Z",
+            "subject": "[llvm][TargetParser] Add test for RISC-V Windows defaulting to ELF (#251477)"
+        },
+        {
+            "hash": "b136b27acd676b6f67a3cab7d4e0718462001ba0",
+            "author_name": "Rose Hudson",
+            "commit_date": "2026-12-14T10:26:46Z",
+            "subject": "[Clang][CodeGen] strip quals before deciding how to convert scalars (#250690)"
+        },
+        {
+            "hash": "3d3c9007ed58a0f5dd3b8605824833e97a46f34a",
+            "author_name": "Csan\u00e1d Hajd\u00fa",
+            "commit_date": "2026-12-14T11:31:09+01:00",
+            "subject": "[BOLT] Skip pseudo instructions in shrink wrapping dominance checks (#247198)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -366203,6 +366221,20 @@
             "author_name": "Enna1",
             "commit_date": "2026-12-14T10:59:36+08:00",
             "subject": "wip"
+        }
+    ],
+    "llvmbot\/perf\/pr-252171": [
+        {
+            "hash": "1990056377ab1a256bbca73e8d885e2e882cf964",
+            "author_name": "Petar Jovanovic",
+            "commit_date": "2026-12-13T22:10:32-08:00",
+            "subject": "[MSP430] Enable SlotIndexes compaction by default"
+        },
+        {
+            "hash": "da7a0ae257d5ee5c472ddc6fb9baf018c6befbec",
+            "author_name": "anematode",
+            "commit_date": "2026-12-14T10:32:37Z",
+            "subject": "[Lex] Vectorize scanning for groups of the same character class (#\u200b252171)"
         }
     ]
 }
