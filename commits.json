@@ -335157,6 +335157,18 @@
             "author_name": "Andy Kaylor",
             "commit_date": "2026-12-14T09:16:24-08:00",
             "subject": "[CIR][AARCH64] Implement NEON vclz and vrbit builtins (#251284)"
+        },
+        {
+            "hash": "058f0b0a1301c3e09655ca79a4488d14fd57e83a",
+            "author_name": "Jan Schultke",
+            "commit_date": "2026-12-14T18:29:06+01:00",
+            "subject": "[libc++] Use conventional __enable_if_t style in __promote_impl (#252228)"
+        },
+        {
+            "hash": "73f20468baccf9d6be4098275cee934b80fe9b70",
+            "author_name": "Kazu Hirata",
+            "commit_date": "2026-12-14T09:29:48-08:00",
+            "subject": "[CodeGen] Remove unused and write-only member variables (NFC) (#252351)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -366997,6 +367009,34 @@
             "author_name": "anematode",
             "commit_date": "2026-12-14T10:32:37Z",
             "subject": "[Lex] Vectorize scanning for groups of the same character class (#\u200b252171)"
+        }
+    ],
+    "llvmbot\/perf\/pr-252383": [
+        {
+            "hash": "db994bde7c31b8bbf576cda538bf595c835c1ee2",
+            "author_name": "Krzysztof Parzyszek",
+            "commit_date": "2026-12-14T10:36:34-06:00",
+            "subject": "[flang][OpenMP] Do not import symbol for \"default\" mapper (#251078)"
+        },
+        {
+            "hash": "144a9c3e06c9904416a9dbb0b7e676c5fc4587f8",
+            "author_name": "wsmoses",
+            "commit_date": "2026-12-14T17:31:31Z",
+            "subject": "[IR] Keep the instruction order valid when inserting an instruction (#\u200b252383)"
+        }
+    ],
+    "llvmbot\/perf\/pr-252413": [
+        {
+            "hash": "6ddcf25ceeb4a341317272ea1824238fb977834b",
+            "author_name": "Andy Kaylor",
+            "commit_date": "2026-12-14T09:16:24-08:00",
+            "subject": "[CIR][AARCH64] Implement NEON vclz and vrbit builtins (#251284)"
+        },
+        {
+            "hash": "4d0781ef42f267f189f48a2d02b2f53ba8232785",
+            "author_name": "d0k",
+            "commit_date": "2026-12-14T17:31:13Z",
+            "subject": "[ADT] Only skip empty buckets in SmallPtrSet::begin() (#\u200b252413)"
         }
     ]
 }
