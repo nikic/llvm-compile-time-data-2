@@ -334719,6 +334719,42 @@
             "author_name": "Simon Pilgrim",
             "commit_date": "2026-12-14T14:37:22Z",
             "subject": "[X86] Fold CTPOP(MOVMSK(SHUFFLE(X))) -> CTPOP(MOVMSK(X)) if permute is complete (#252286)"
+        },
+        {
+            "hash": "0414f154d07bf5452fc1db3ac2165af0a71b89b1",
+            "author_name": "Andrei Golubev",
+            "commit_date": "2026-12-14T15:41:16+01:00",
+            "subject": "[mlir][NFC] Clean ExecutionContext implementation (#252279)"
+        },
+        {
+            "hash": "4371ed10aba0de0e59ff0d92beb9af4ddbbd30c7",
+            "author_name": "Nikita Popov",
+            "commit_date": "2026-12-14T14:42:31Z",
+            "subject": "[CGP] Enable IRBuilder GEP canonicalization (#252283)"
+        },
+        {
+            "hash": "dca3942461fa0dfc1f6edb425948b1130df82ae5",
+            "author_name": "Arseniy Obolenskiy",
+            "commit_date": "2026-12-14T14:44:33Z",
+            "subject": "[SPIR-V] Emit conversion builtin decorations after the def (#250739)"
+        },
+        {
+            "hash": "4ff88dc94b958888885ce1b528c36ff6c33135be",
+            "author_name": "Anup Kumar",
+            "commit_date": "2026-12-14T15:45:36+01:00",
+            "subject": "[ValueTracking] Fix off-by-one in willNotFreeBetween scan limit (#251377)"
+        },
+        {
+            "hash": "5b0834b0d193d1348850863a786f923fdb4fc4d6",
+            "author_name": "Lewis Crawford",
+            "commit_date": "2026-12-14T14:46:15Z",
+            "subject": "[GlobalISel] Honour denormal modes when folding (#244899)"
+        },
+        {
+            "hash": "47f898207f83a11e77061a57069ce4d3843417a9",
+            "author_name": "Arseniy Obolenskiy",
+            "commit_date": "2026-12-14T14:48:48Z",
+            "subject": "[SPIR-V] Fold addrspacecast(null) in scalar global initializers (#250643)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
