@@ -334881,6 +334881,30 @@
             "author_name": "Justin Rosner",
             "commit_date": "2026-12-14T10:33:29-05:00",
             "subject": "[NFC][SLP] Precommit tests for constant-offset affine PHI IVs (#251561)"
+        },
+        {
+            "hash": "77a9193678687ea54bf6364a3810b3a87850d4e8",
+            "author_name": "Younan Zhang",
+            "commit_date": "2026-12-14T15:38:46Z",
+            "subject": "[Clang] Look through SubstNTTP expressions when building decltype(X) (#252248)"
+        },
+        {
+            "hash": "0b5d7b5dae4f2663fa716b5178f11a4e921a76c9",
+            "author_name": "Adeoluwa Daniel Ademoye",
+            "commit_date": "2026-12-14T23:40:07+08:00",
+            "subject": "[Clang][NFC] Add regression test for GH238773 (#251581)"
+        },
+        {
+            "hash": "dfeb8f52ca0c1de2377abc591343030590b6b8ef",
+            "author_name": "Raphael Isemann",
+            "commit_date": "2026-12-14T15:43:17Z",
+            "subject": "[lldb] Don't crash on non-record DW_TAG_inheritance base types (#251712)"
+        },
+        {
+            "hash": "eedb9be7a8b1844bdf98f01f32f525d2aaf471bc",
+            "author_name": "Scott Manley",
+            "commit_date": "2026-12-14T15:43:35Z",
+            "subject": "[OpenACC] Lower reducible-type reductions in ACCCGToGPU (#251635)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -354507,27 +354531,27 @@
     ],
     "artagnon\/perf\/scev-exact-flags": [
         {
-            "hash": "0e15df13480823f82628dc0d6c1a1f7203a24306",
-            "author_name": "Diego Novillo",
-            "commit_date": "2026-12-03T13:53:36Z",
-            "subject": "[SPIRV] Turn off vectorization for logical SPIR-V (#248143)"
+            "hash": "6a5d11f7b609bc6a91ee7b33c22c45e06dcddc08",
+            "author_name": "Timm Baeder",
+            "commit_date": "2026-12-14T12:12:29+01:00",
+            "subject": "[clang][bytecode] Reject non-lvalue ObjCEncodeExprs (#252193)"
         },
         {
-            "hash": "c2609e0a557a6c33b1c96b241e1e04792bc7b50a",
+            "hash": "8ee0c1c023f8bd4a77dbaa271d157d823a6aeff8",
             "author_name": "Ramkumar Ramachandra",
-            "commit_date": "2026-12-03T13:54:52Z",
+            "commit_date": "2026-12-14T15:24:44Z",
             "subject": "[LoopUnroll] Pre-commit udiv-exact tests"
         },
         {
-            "hash": "b3c58382278d3b8fd0cfd8c69fe64032d7aaf19c",
+            "hash": "4cfc8283d2581cd5a7798f854ed8860fb927a51e",
             "author_name": "Ramkumar Ramachandra",
-            "commit_date": "2026-12-03T13:54:52Z",
+            "commit_date": "2026-12-14T15:24:44Z",
             "subject": "[SCEV] Pre-commit udiv-exact-folds test"
         },
         {
-            "hash": "b3123cb8f4dd2c14ed4f630b62c3bd164e151a92",
+            "hash": "bdcdb7039c6879e81a61e568ffec943bf1bc2a24",
             "author_name": "Ramkumar Ramachandra",
-            "commit_date": "2026-12-03T13:56:54Z",
+            "commit_date": "2026-12-14T15:38:31Z",
             "subject": "[SCEV] Introduce exact flag for UDiv"
         }
     ],
