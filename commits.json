@@ -335475,6 +335475,12 @@
             "author_name": "Stanislav Mekhanoshin",
             "commit_date": "2026-12-14T14:01:27-08:00",
             "subject": "[AMDGPU] Improve handling of TRANS f16 hazard with typed vdst (#244017)"
+        },
+        {
+            "hash": "8355d44eeadb324b726b3f1f347392e93884ac36",
+            "author_name": "Albert Lloveras",
+            "commit_date": "2026-12-14T16:21:16-06:00",
+            "subject": "[bazel] Add a flag to build LLVM without threads (#251337)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -367385,6 +367391,20 @@
             "author_name": "anematode",
             "commit_date": "2026-12-14T21:26:42Z",
             "subject": "[llvm] Skip dyn_cast for matches that always succeed (#\u200b252450)"
+        }
+    ],
+    "llvmbot\/perf\/pr-252492": [
+        {
+            "hash": "5f1855991ef9a3581e96b60be7304c78c250bff7",
+            "author_name": "Stanislav Mekhanoshin",
+            "commit_date": "2026-12-14T14:01:27-08:00",
+            "subject": "[AMDGPU] Improve handling of TRANS f16 hazard with typed vdst (#244017)"
+        },
+        {
+            "hash": "c83d360957deb71fa2a3bb388c904bf89ea75fb7",
+            "author_name": "anematode",
+            "commit_date": "2026-12-14T22:17:40Z",
+            "subject": "[llvm] Try to skip null check for dyn_cast (#\u200b252492)"
         }
     ]
 }
