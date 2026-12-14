@@ -334341,6 +334341,24 @@
             "author_name": "KRM7",
             "commit_date": "2026-12-14T10:25:22+01:00",
             "subject": "[Clang][CodeGen] Use more precise type identifiers for vcall type tests (#247664)"
+        },
+        {
+            "hash": "2014ba2618d790f4e6535d7691b73c0cf01d529a",
+            "author_name": "Bruno Cardoso Lopes",
+            "commit_date": "2026-12-14T09:54:54Z",
+            "subject": "[CIR] Unbreak CI: Require the X86 target for -S and -c in analysis-warnings.c (#251829)"
+        },
+        {
+            "hash": "04cf7c73c06438cfd2a3008742c746404e3f62e0",
+            "author_name": "Simon Pilgrim",
+            "commit_date": "2026-12-14T09:56:27Z",
+            "subject": "[DAG] isGuaranteedNotToBeUndefOrPoison - always accept CONDCODE\/VALUETYPE\/FrameIndex\/CopyFromReg (#251471)"
+        },
+        {
+            "hash": "9ba2c77297af605e7495f3008ea859e5829d830d",
+            "author_name": "Simon Pilgrim",
+            "commit_date": "2026-12-14T10:02:35Z",
+            "subject": "[DAG] visitUADDOLike - (uaddo X, (uaddo_carry Y, 0, Carry)) - ensure the uaddo_carry value comes from the sum result (#252219)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -345213,6 +345231,12 @@
             "author_name": "Prajwal Nadig",
             "commit_date": "2026-12-14T10:33:30+01:00",
             "subject": "[Clang] Use class availability for ObjC category members"
+        },
+        {
+            "hash": "e41b3f38743ebda713adce6cd4c97691efeb920d",
+            "author_name": "Guy David",
+            "commit_date": "2026-12-14T10:54:53+01:00",
+            "subject": "[AArch64] Don't rename fixed implicit uses when forming load\/store pairs (#235446)"
         }
     ],
     "momchil-velikov\/perf\/extra-late-passes-squished": [
