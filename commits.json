@@ -334929,6 +334929,72 @@
             "author_name": "Nikita Popov",
             "commit_date": "2026-12-14T15:54:17Z",
             "subject": "[LICM] Enable IRBuilder GEP canonicalization (#252305)"
+        },
+        {
+            "hash": "fea4dc86fdf45c1e35ac3bc31740ca929bf6a476",
+            "author_name": "Arseniy Obolenskiy",
+            "commit_date": "2026-12-14T16:56:21+01:00",
+            "subject": "[NFC][SPIR-V] Replace hardcoded ids with FileCheck captures (#250486)"
+        },
+        {
+            "hash": "06f7fb29c44145e0a26c551f13dc4cfb69d20ed7",
+            "author_name": "Matt Turner",
+            "commit_date": "2026-12-14T10:57:49-05:00",
+            "subject": "[sanitizer_common] Remove a dead branch in kernel_stat_to_stat (NFC) (#251963)"
+        },
+        {
+            "hash": "6f3fba55cabc93b8471948a569b3276bb6c53ea7",
+            "author_name": "Matt Turner",
+            "commit_date": "2026-12-14T10:58:10-05:00",
+            "subject": "[sanitizer_common][test] Use a 32-bit address space for MIPS N32 (#251891)"
+        },
+        {
+            "hash": "faca265aae54b2149ef7933eb67e4dd5eebdf846",
+            "author_name": "Matt Turner",
+            "commit_date": "2026-12-14T10:58:46-05:00",
+            "subject": "[ASan] Revert to the 1T shadow offset on Alpha (#246210)"
+        },
+        {
+            "hash": "eb2ad9d861dac594df733fa2292c6f7cf4a0b6e3",
+            "author_name": "Matt Turner",
+            "commit_date": "2026-12-14T10:59:12-05:00",
+            "subject": "[sanitizer_common] Fix rt_sigaction on Linux\/Alpha (#246212)"
+        },
+        {
+            "hash": "589b88e527fbbff080fe5df2eb2f7cde0a47b690",
+            "author_name": "Matt Turner",
+            "commit_date": "2026-12-14T10:59:53-05:00",
+            "subject": "[sanitizer_common] Use offsetof(pthread, specific_used) as the Alpha TCB size (#246213)"
+        },
+        {
+            "hash": "41845dadac951a061a85c1b5db92c3e540d70035",
+            "author_name": "Matt Turner",
+            "commit_date": "2026-12-14T11:01:08-05:00",
+            "subject": "[sanitizer_common] Remove ThreadSelf (#251889)"
+        },
+        {
+            "hash": "3dda2312d7f5a3a6156de1c7c6098f20489963d4",
+            "author_name": "Brad Smith",
+            "commit_date": "2026-12-14T11:01:33-05:00",
+            "subject": "[lldb][OpenBSD] Add powerpc64 support to the native process plugin (#252332)"
+        },
+        {
+            "hash": "f230ce013256a1904545cca0d1226b7a4d4d40b6",
+            "author_name": "Marina Taylor",
+            "commit_date": "2026-12-14T16:01:40Z",
+            "subject": "[SCCP] Don't weaken a constant to != in predicated copies (#251491)"
+        },
+        {
+            "hash": "1cd9ff46bb00cdfd1c60ea4036d4bc98e8155b9d",
+            "author_name": "Matt Turner",
+            "commit_date": "2026-12-14T11:01:45-05:00",
+            "subject": "[sanitizer_common] Don't fall back to the fast unwinder where it cannot work (#251890)"
+        },
+        {
+            "hash": "5929a635b194d2e211d3ad5cc6f85f5259a230bb",
+            "author_name": "Nico Weber",
+            "commit_date": "2026-12-14T11:05:24-05:00",
+            "subject": "[gn] port c172967129ad (#252344)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
