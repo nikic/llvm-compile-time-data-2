@@ -334329,6 +334329,18 @@
             "author_name": "Timothy Herchen",
             "commit_date": "2026-12-14T09:35:06+01:00",
             "subject": "[llvm] Reorder Constant\/isVectorTy checks (#252120)"
+        },
+        {
+            "hash": "503a9431675dcafade3eda4ec348f6e3228b4ab0",
+            "author_name": "Lang Hames",
+            "commit_date": "2026-12-14T20:23:02+11:00",
+            "subject": "[orc-rt][llvm-jitlink] Add run-program alias to old orc rt. (#252181)"
+        },
+        {
+            "hash": "23728027d68a13664b3ad1f687585deefe62bd50",
+            "author_name": "KRM7",
+            "commit_date": "2026-12-14T10:25:22+01:00",
+            "subject": "[Clang][CodeGen] Use more precise type identifiers for vcall type tests (#247664)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -345123,6 +345135,66 @@
             "author_name": "Douglas Yung",
             "commit_date": "2026-12-01T18:51:35Z",
             "subject": "Bump version to 23.1.8"
+        },
+        {
+            "hash": "2e33c6f27bbfad6d3ceffbec6f5603a13e7233f2",
+            "author_name": "Marco Barbone",
+            "commit_date": "2026-12-14T10:23:20+01:00",
+            "subject": "[X86] Fix f64 mask encoding in demanded-elts VPERMV to VPERMILPV narrowing (#238829)"
+        },
+        {
+            "hash": "0e4e2bbfd1781a8454a69ba74d3f1e1bffba9c35",
+            "author_name": "Cyrus Ding",
+            "commit_date": "2026-12-14T10:23:23+01:00",
+            "subject": "[X86][FastISel] Don't look through bitcasts when forming an address (#242973)"
+        },
+        {
+            "hash": "58e2b4a82334d33b17a52fcd28353f075fb633ad",
+            "author_name": "hanbeom",
+            "commit_date": "2026-12-14T10:23:25+01:00",
+            "subject": "[WebAssembly] Fix chunk order when reconstructing illegal bitmasks (#226824)"
+        },
+        {
+            "hash": "b43ef1791e1df24e6f5a25f2c453f2ceded91202",
+            "author_name": "Justin Lebar",
+            "commit_date": "2026-12-14T10:23:28+01:00",
+            "subject": "[InstCombine] Fix 0.0 \/ x -> 0 folds when the divisor may be zero (#202482)"
+        },
+        {
+            "hash": "41f858a22b7a345a396467b3ccf2fa19094a7810",
+            "author_name": "Trung Nguyen",
+            "commit_date": "2026-12-14T10:23:31+01:00",
+            "subject": "[CodeGen] Avoid sinking EH pad blocks (#224812)"
+        },
+        {
+            "hash": "50331005d0490e7757cd3ecf97e33044bf881940",
+            "author_name": "Lucas Chollet",
+            "commit_date": "2026-12-14T10:23:33+01:00",
+            "subject": "[PEI] Call insertZeroCallUsedRegs after materializing registers (#214147)"
+        },
+        {
+            "hash": "47309b20f0b00749ba38ce38ff1ca9bb70c78de4",
+            "author_name": "quic-k",
+            "commit_date": "2026-12-14T10:23:36+01:00",
+            "subject": "[Hexagon] Use unsigned compare for unsigned hwloop distance guard (#236824)"
+        },
+        {
+            "hash": "01821616439d750e03cf6e779f5e6357d4956d5f",
+            "author_name": "Alexey Karyakin",
+            "commit_date": "2026-12-14T10:23:39+01:00",
+            "subject": "[Hexagon] 3-source HVX shift packet restrictions (#244653)"
+        },
+        {
+            "hash": "568a51bb9fa535ff12240ee3cc412476eedce889",
+            "author_name": "Duo Wang",
+            "commit_date": "2026-12-14T10:23:42+01:00",
+            "subject": "[green-dragon] Run clang stage 1 jobs on macos-arm64-xcode-27 nodes (#248193)"
+        },
+        {
+            "hash": "78e64d9adb99e6660d5c08c5c62852e90ba037af",
+            "author_name": "Michiel van Slobbe",
+            "commit_date": "2026-12-14T10:23:44+01:00",
+            "subject": "[libc++] Fix vector::insert_range with a sized input range when not reallocating (#229763)"
         }
     ],
     "momchil-velikov\/perf\/extra-late-passes-squished": [
