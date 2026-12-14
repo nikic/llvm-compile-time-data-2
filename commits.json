@@ -335199,6 +335199,36 @@
             "author_name": "Craig Topper",
             "commit_date": "2026-12-14T17:37:12Z",
             "subject": "[RISCV][GISel] Remove RV32 i64 splat_vector tests that aren't realistic. (#252140)"
+        },
+        {
+            "hash": "a1193b6449a10690d9c42043dc05dc2545d35d29",
+            "author_name": "Yao Qi",
+            "commit_date": "2026-12-14T17:57:33Z",
+            "subject": "[lldb][Minidump] Write SIGTRAP for non-signal stops on Linux (#252233)"
+        },
+        {
+            "hash": "1012c48a3a5a1e354b79f4e3a003295ba80a693b",
+            "author_name": "Ulrich Weigand",
+            "commit_date": "2026-12-14T18:59:14+01:00",
+            "subject": "[SystemZ] Fix issue #251770 (#252397)"
+        },
+        {
+            "hash": "92f22547a9a0d0a65dbc6cf8009f34115ddc3e33",
+            "author_name": "Valentin Clement (\u30d0\u30ec\u30f3\u30bf\u30a4\u30f3 \u30af\u30ec\u30e1\u30f3)",
+            "commit_date": "2026-12-14T17:59:34Z",
+            "subject": "[cir][openacc] Emit bounds for whole variable-length array data operands (#251789)"
+        },
+        {
+            "hash": "0809d3d338469513b732e41531b560201befa97a",
+            "author_name": "Arseniy Obolenskiy",
+            "commit_date": "2026-12-14T19:03:50+01:00",
+            "subject": "[SPIR-V] Restore pipe, matrix, opaque and untyped pointer types from MIR (#250629)"
+        },
+        {
+            "hash": "0a6a9b6aca7e815ba1f68a9bde4221d599a7bf25",
+            "author_name": "Arseniy Obolenskiy",
+            "commit_date": "2026-12-14T19:05:48+01:00",
+            "subject": "[NFC][SPIR-V] Use numeric FileCheck variables for result IDs in tests (#250899)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -367077,10 +367107,24 @@
             "subject": "[RISCV][GISel] Remove RV32 i64 splat_vector tests that aren't realistic. (#252140)"
         },
         {
-            "hash": "bb4ab877eab49db32f375af3b44bf5fdac0193b9",
+            "hash": "c2bd1597a9fd64781c0a105b3f27acd7d0a74d23",
             "author_name": "alexey-bataev",
-            "commit_date": "2026-12-14T17:50:41Z",
+            "commit_date": "2026-12-14T17:57:56Z",
             "subject": "[SLP]Replace optimizeGatherSequence with emission hoisting (#\u200b252422)"
+        }
+    ],
+    "llvmbot\/perf\/pr-251735": [
+        {
+            "hash": "3e55c43efa507762acdcea0d33c431616b0e05ed",
+            "author_name": "Alexis Engelke",
+            "commit_date": "2026-12-14T13:11:18Z",
+            "subject": "[CodeLayout][NFC] Avoid global vector for empty iterators (#252086)"
+        },
+        {
+            "hash": "3e6ad2bc47f68ff4cd79ad00ff039fb45e10e56d",
+            "author_name": "jfbastien",
+            "commit_date": "2026-12-14T17:54:13Z",
+            "subject": "[ConstraintElim] Fix miscompile: loop phi bound by a poison start (#\u200b251735)"
         }
     ]
 }
