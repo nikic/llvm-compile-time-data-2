@@ -336375,6 +336375,18 @@
             "author_name": "Iason Karaprodromidis",
             "commit_date": "2026-12-15T16:55:50+02:00",
             "subject": "[lldb] Change decorator from skipIfNoFortranCompiler to requiresFortranCompiler (#252779)"
+        },
+        {
+            "hash": "3e27cdc9c867a0e1bb694b89217db04ed20b4026",
+            "author_name": "Nick Sarnie",
+            "commit_date": "2026-12-15T15:09:16Z",
+            "subject": "[llvm-dwarfutil][NFC] Fix build with GCC 7.5 (#251689)"
+        },
+        {
+            "hash": "73183a88725310e9ecbdbaf62067db28dc551c18",
+            "author_name": "Srinivasa Ravi",
+            "commit_date": "2026-12-15T20:40:01+05:30",
+            "subject": "[MLIR][NVVM] Fix NVVMRequiresSM usage for locality domain ops (#252800)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -368395,6 +368407,20 @@
             "author_name": "npmania",
             "commit_date": "2026-12-15T13:10:45Z",
             "subject": "[MCP] Skip operand scans and build regmask cache lazily (NFC) (#\u200b252750)"
+        }
+    ],
+    "llvmbot\/perf\/pr-249180": [
+        {
+            "hash": "d0e22f41dd270f8140cd6d0f661a671e15037da0",
+            "author_name": "Hassnaa Hamdi",
+            "commit_date": "2026-12-15T13:16:34Z",
+            "subject": "[LV] enable epilogue tail-folding for loops with reduction (#241372)"
+        },
+        {
+            "hash": "0c51ff386318b5baef3a0c37fbf08f724fef83b0",
+            "author_name": "DeviceDidWhat",
+            "commit_date": "2026-12-15T15:08:21Z",
+            "subject": "[MCA] Use APInt for processor resource masks (#\u200b249180)"
         }
     ]
 }
