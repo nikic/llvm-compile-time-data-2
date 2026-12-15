@@ -336477,6 +336477,48 @@
             "author_name": "Andrzej Warzy\u0144ski",
             "commit_date": "2026-12-15T16:23:34Z",
             "subject": "[mlir][vector] Restrict `vector.contract` verifer (#252294)"
+        },
+        {
+            "hash": "1f00ed748477907467f04c56274803ab66ff1247",
+            "author_name": "Brad Smith",
+            "commit_date": "2026-12-15T11:29:59-05:00",
+            "subject": "[clang][Sparc] Return vectors of less than 4 bytes in the low bits of %f0 (#252119)"
+        },
+        {
+            "hash": "943e0cde6efa824bdd4637963e5b2d934c7dc468",
+            "author_name": "Charles Zablit",
+            "commit_date": "2026-12-15T16:31:55Z",
+            "subject": "[lldb][NativePDB] Put the ARM64 prologue end after MSVC's parameter stores (#250702)"
+        },
+        {
+            "hash": "72a04b85b280eff9f04d48b2213a7d6356ad2305",
+            "author_name": "Alexey Karyakin",
+            "commit_date": "2026-12-15T10:39:29-06:00",
+            "subject": "[Hexagon] Remaining HMX ISA, intrinsics, and builtins up to v85 (#251177)"
+        },
+        {
+            "hash": "c4d8a185382e65705b03d11a24e95c9878f3e5a7",
+            "author_name": "Andrzej Warzy\u0144ski",
+            "commit_date": "2026-12-15T16:39:51Z",
+            "subject": "[mlir][vector] `UnrollContractionPattern` - support for scalable vectors (#250575)"
+        },
+        {
+            "hash": "d5c98fde5739597c0b10a92fb9578735c53de933",
+            "author_name": "Stanislav Mekhanoshin",
+            "commit_date": "2026-12-15T11:42:20-05:00",
+            "subject": "[AMDGPU] Preallocate VGPR for LDS flush (#252664)"
+        },
+        {
+            "hash": "2f4658c8fd3849dcac435036689a3bbe0868eaa1",
+            "author_name": "Michael Kruse",
+            "commit_date": "2026-12-15T17:44:19+01:00",
+            "subject": "[Flang][Test] Fix RandomNumber.Real10 under WSL1 (#252726)"
+        },
+        {
+            "hash": "a47210ee0db65c697e48c5d9a93d70c8b8a4b120",
+            "author_name": "Sergei Barannikov",
+            "commit_date": "2026-12-15T16:45:35Z",
+            "subject": "[TableGen][AsmMatcher] Remove unused parameter (NFC) (#252827)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -368511,6 +368553,34 @@
             "author_name": "DeviceDidWhat",
             "commit_date": "2026-12-15T15:08:21Z",
             "subject": "[MCA] Use APInt for processor resource masks (#\u200b249180)"
+        }
+    ],
+    "llvmbot\/perf\/pr-252836": [
+        {
+            "hash": "f2121417e574aae372529a28fb53a192c9ca215e",
+            "author_name": "Deepak Shirke",
+            "commit_date": "2026-12-15T21:41:37+05:30",
+            "subject": "[RISCV][GISel] Don't promote the element of G_INSERT_VECTOR_ELT during legalization (#252650)"
+        },
+        {
+            "hash": "a81f0708e6e9c393b385bbadd8440a1918ba98f8",
+            "author_name": "wsmoses",
+            "commit_date": "2026-12-15T16:35:53Z",
+            "subject": "[DSE] Cache underlying object sizes in DSEState (#\u200b252836)"
+        }
+    ],
+    "llvmbot\/perf\/pr-252846": [
+        {
+            "hash": "943e0cde6efa824bdd4637963e5b2d934c7dc468",
+            "author_name": "Charles Zablit",
+            "commit_date": "2026-12-15T16:31:55Z",
+            "subject": "[lldb][NativePDB] Put the ARM64 prologue end after MSVC's parameter stores (#250702)"
+        },
+        {
+            "hash": "0851a5a789c551505c81ad961c2d70c20729da87",
+            "author_name": "cor3ntin",
+            "commit_date": "2026-12-15T16:38:35Z",
+            "subject": "optimize DiagnosticStorage (#\u200b252846)"
         }
     ]
 }
