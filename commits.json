@@ -335853,6 +335853,30 @@
             "author_name": "Zhaoxuan Jiang",
             "commit_date": "2026-12-15T15:09:57+08:00",
             "subject": "[CGData] Serialize the outlined hash tree as offset-linked node block\u2026 (#205085)"
+        },
+        {
+            "hash": "0d06c22299c4e0523a6025386e4f1585bcc163e4",
+            "author_name": "hev",
+            "commit_date": "2026-12-15T15:33:03+08:00",
+            "subject": "[LoongArch] Return an atomic snapshot from failing i128 cmpxchg (#247096)"
+        },
+        {
+            "hash": "6f92bf0bd08e0560fd0fda878ec301fd5bfeccd7",
+            "author_name": "hev",
+            "commit_date": "2026-12-15T15:33:04+08:00",
+            "subject": "[LoongArch] Support i128 atomic load, store and atomicrmw with SCQ (#247097)"
+        },
+        {
+            "hash": "4a701420def97108483db02a43c36a2e18a3bed9",
+            "author_name": "hev",
+            "commit_date": "2026-12-15T15:33:04+08:00",
+            "subject": "[LoongArch] Lower i128 atomicrmw to a single LL.D\/SC.Q loop (#247099)"
+        },
+        {
+            "hash": "a9d64fda9bc0bdbface00d3c337b8886d8a124f9",
+            "author_name": "hev",
+            "commit_date": "2026-12-15T15:33:05+08:00",
+            "subject": "[clang][LoongArch] Make 16-byte atomics lock-free with SCQ and LSX (#247100)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
