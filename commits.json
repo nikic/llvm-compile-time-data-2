@@ -336903,6 +336903,12 @@
             "author_name": "dkreitzer-nv",
             "commit_date": "2026-12-15T12:02:02-08:00",
             "subject": "[flang] Enable the \"a = x * matmul(b, c)\" optimization for assumed shape contiguous a (#251640)"
+        },
+        {
+            "hash": "654df9a4a3d9516a540fb9d30c630adbf713e756",
+            "author_name": "Panagiotis Karouzakis",
+            "commit_date": "2026-12-15T20:22:07Z",
+            "subject": "[SLP][NFC] Add nfc tests for copyable support on add.sat and sub.sat (#252920)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -369035,6 +369041,20 @@
             "author_name": "anematode",
             "commit_date": "2026-12-15T17:58:11Z",
             "subject": "[clang] Fast path for getIntWidth() of builtin type (#\u200b252879)"
+        }
+    ],
+    "llvmbot\/perf\/pr-252935": [
+        {
+            "hash": "37958dd2125875a9c341f25721474d2b7cbdeee7",
+            "author_name": "dkreitzer-nv",
+            "commit_date": "2026-12-15T12:02:02-08:00",
+            "subject": "[flang] Enable the \"a = x * matmul(b, c)\" optimization for assumed shape contiguous a (#251640)"
+        },
+        {
+            "hash": "54edd390e45bfff8aebfdfeb3dcf4b6e316a9e1e",
+            "author_name": "wsmoses",
+            "commit_date": "2026-12-15T20:25:28Z",
+            "subject": "[PromoteMemToReg] Use LargeBlockInfo in ComputeLiveInBlocks (#\u200b252935)"
         }
     ]
 }
