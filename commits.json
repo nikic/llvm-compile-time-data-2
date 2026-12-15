@@ -337179,6 +337179,30 @@
             "author_name": "Eric Ross",
             "commit_date": "2026-12-15T17:10:33-06:00",
             "subject": "[ValueTracking][KnownFPClass] Remove special handling of fdiv_self and frem_self in `computeKnownFPClass` (#250787)"
+        },
+        {
+            "hash": "df92e1505507e0f558584a7056beacc80cf21ab0",
+            "author_name": "Liza Burakova",
+            "commit_date": "2026-12-15T18:18:42-05:00",
+            "subject": "[lld][MachO] Expand archives into lazy objects and resolve liveness in command-line order (#240980)"
+        },
+        {
+            "hash": "943dcf1c84fb968ca18c40a9cdd25eab0da49f00",
+            "author_name": "Liza Burakova",
+            "commit_date": "2026-12-15T18:18:42-05:00",
+            "subject": "[lld][MachO][NFC] Accept CachedHashStringRef in SymbolTable::addDylib() (#247737)"
+        },
+        {
+            "hash": "2e94aba35021b17b2a9d5b6deee95637cb0a85ab",
+            "author_name": "Bill Wendling",
+            "commit_date": "2026-12-15T15:18:56-08:00",
+            "subject": "[CodeGen] Report an error for a direct inline asm output in memory (#250971)"
+        },
+        {
+            "hash": "40930c6a6389353bb93595b1581603b5345349f7",
+            "author_name": "Bill Wendling",
+            "commit_date": "2026-12-15T15:20:11-08:00",
+            "subject": "[TargetInstrInfo] Fix folding inline asm operands next to tied operands (#229627)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -369325,6 +369349,20 @@
             "author_name": "wsmoses",
             "commit_date": "2026-12-15T20:25:28Z",
             "subject": "[PromoteMemToReg] Use LargeBlockInfo in ComputeLiveInBlocks (#\u200b252935)"
+        }
+    ],
+    "llvmbot\/perf\/pr-253004": [
+        {
+            "hash": "dc44f44aef660fb8d27e763fbf939c9f66cc7a60",
+            "author_name": "Yao Qi",
+            "commit_date": "2026-12-15T23:08:58Z",
+            "subject": "[lldb][Mach-O][NFC] Share ReadMachOCommand between the Mach-O plugins (#252745)"
+        },
+        {
+            "hash": "24df7fa2460f6de63f679e5411adc6d3c299b7ba",
+            "author_name": "wsmoses",
+            "commit_date": "2026-12-15T23:16:22Z",
+            "subject": "[BasicAA] Defer same-object size checks until after recursive alias checks (#\u200b253004)"
         }
     ]
 }
