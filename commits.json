@@ -336663,6 +336663,18 @@
             "author_name": "Andy Kaylor",
             "commit_date": "2026-12-15T09:50:05-08:00",
             "subject": "[CIR] Add tuple insert and extract operations (#252521)"
+        },
+        {
+            "hash": "ccf7c5f21a10c4734dfcfb345a1589efc2f43849",
+            "author_name": "Shilei Tian",
+            "commit_date": "2026-12-15T12:50:52-05:00",
+            "subject": "[MachineLICM] Track peak register pressure when hoisting (#242431)"
+        },
+        {
+            "hash": "ae6f45ae3f3c7c07b9ac7598a3caddc35ef6d21f",
+            "author_name": "Charles Zablit",
+            "commit_date": "2026-12-15T17:59:27Z",
+            "subject": "[lldb] Add SBThread::GetStopReturnValueInfo (#250676)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -368781,6 +368793,20 @@
             "author_name": "wsmoses",
             "commit_date": "2026-12-15T16:58:46Z",
             "subject": "[BasicAA] Cache aligned object sizes in BatchAAResults (#\u200b252835)"
+        }
+    ],
+    "llvmbot\/perf\/pr-252879": [
+        {
+            "hash": "ccf7c5f21a10c4734dfcfb345a1589efc2f43849",
+            "author_name": "Shilei Tian",
+            "commit_date": "2026-12-15T12:50:52-05:00",
+            "subject": "[MachineLICM] Track peak register pressure when hoisting (#242431)"
+        },
+        {
+            "hash": "1bd3ce62491c86db07b121519507d26fe1b2ab04",
+            "author_name": "anematode",
+            "commit_date": "2026-12-15T17:58:11Z",
+            "subject": "[clang] Fast path for getIntWidth() of builtin type (#\u200b252879)"
         }
     ]
 }
