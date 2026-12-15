@@ -336531,6 +336531,30 @@
             "author_name": "Razvan Lupusoru",
             "commit_date": "2026-12-15T08:55:46-08:00",
             "subject": "[mlir][acc][flang] Introduce acc alloc\/free and runtime lowering (#252452)"
+        },
+        {
+            "hash": "68aba138b693b2160108e4dd5638aa254b940ec8",
+            "author_name": "Charles Zablit",
+            "commit_date": "2026-12-15T17:00:19Z",
+            "subject": "[lldb] Add a release note for the built-in XML parser (#252764)"
+        },
+        {
+            "hash": "e5132008af978e2ffa9ca7ab0416627b88dd1c67",
+            "author_name": "Roland McGrath",
+            "commit_date": "2026-12-15T09:01:09-08:00",
+            "subject": "[CodeGen][ELF] Put exception handling indirection stubs in RELRO (#252495)"
+        },
+        {
+            "hash": "e1113b58101ecd80d22768e9e58e7ff2e13cb881",
+            "author_name": "Timur Baidusenov",
+            "commit_date": "2026-12-15T17:03:12Z",
+            "subject": "[Polly] Distribute the innermost point loop of tile over its statements (#225844)"
+        },
+        {
+            "hash": "a4c0d7369934a2b4770868fb58a9eda14c81fc9a",
+            "author_name": "Adrian Prantl",
+            "commit_date": "2026-12-15T17:03:50Z",
+            "subject": "[lldb] Use std::atomic<> in mangling scheme lookup  (#252549)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -368593,6 +368617,62 @@
             "author_name": "cor3ntin",
             "commit_date": "2026-12-15T16:38:35Z",
             "subject": "optimize DiagnosticStorage (#\u200b252846)"
+        }
+    ],
+    "llvmbot\/perf\/pr-252379": [
+        {
+            "hash": "be10a219c499f0a1377fa0b1e5e5f895fd34d6fb",
+            "author_name": "Razvan Lupusoru",
+            "commit_date": "2026-12-15T08:55:46-08:00",
+            "subject": "[mlir][acc][flang] Introduce acc alloc\/free and runtime lowering (#252452)"
+        },
+        {
+            "hash": "c2d25353194e7a46a5b32535bbeb742109f697a7",
+            "author_name": "wsmoses",
+            "commit_date": "2026-12-15T16:59:39Z",
+            "subject": "[SelectionDAG] Avoid rescanning load groups in ClusterNeighboringLoads (#\u200b252379)"
+        }
+    ],
+    "llvmbot\/perf\/pr-252380": [
+        {
+            "hash": "80abcaa9d153bb9165caa1699ee82807c4515324",
+            "author_name": "Fangrui Song",
+            "commit_date": "2026-12-14T21:48:33-08:00",
+            "subject": "[ELF] readSecurityNotes: Skip formatting suppressed diagnostics (#252620)"
+        },
+        {
+            "hash": "25294c9268df840a31d8593420de4f23c5dcd446",
+            "author_name": "wsmoses",
+            "commit_date": "2026-12-15T16:59:30Z",
+            "subject": "[ScheduleDAG] Avoid searching long predecessor lists in SUnit::addPred (#\u200b252380)"
+        }
+    ],
+    "llvmbot\/perf\/pr-252833": [
+        {
+            "hash": "41c6adff0773025f67145e75e32cdb1e93ce8bae",
+            "author_name": "Timur Golubovich",
+            "commit_date": "2026-12-15T16:07:36Z",
+            "subject": "[CostModel][X86] Add i64\/vXi64 costs for smulh\/umulh intrinsics (#251065)"
+        },
+        {
+            "hash": "fc45d2f7aeed5d7236b31eb2cd2aa1b3f54dceeb",
+            "author_name": "wsmoses",
+            "commit_date": "2026-12-15T16:59:18Z",
+            "subject": "[SelectionDAG] Avoid linear scan for pruned operands in visitTokenFactor (#\u200b252833)"
+        }
+    ],
+    "llvmbot\/perf\/pr-252835": [
+        {
+            "hash": "f2121417e574aae372529a28fb53a192c9ca215e",
+            "author_name": "Deepak Shirke",
+            "commit_date": "2026-12-15T21:41:37+05:30",
+            "subject": "[RISCV][GISel] Don't promote the element of G_INSERT_VECTOR_ELT during legalization (#252650)"
+        },
+        {
+            "hash": "a6864e677bf1beb3e42d43db1aebeec01d8813d8",
+            "author_name": "wsmoses",
+            "commit_date": "2026-12-15T16:58:46Z",
+            "subject": "[BasicAA] Cache aligned object sizes in BatchAAResults (#\u200b252835)"
         }
     ]
 }
