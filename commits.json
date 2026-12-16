@@ -337785,6 +337785,18 @@
             "author_name": "Dhruva",
             "commit_date": "2026-12-16T10:08:14Z",
             "subject": "[VectorCombine] fold fptoui(fdiv(uitofp(x),uitofp(y))) into udiv(x,y) (#214844)"
+        },
+        {
+            "hash": "dcfeee546aa4dddf0b8712cc5a3721d14f7a174b",
+            "author_name": "Michael G. Kazakov",
+            "commit_date": "2026-12-16T10:12:13Z",
+            "subject": "[libc++][pstl] Sort pstl.nodiscard.verify.cpp, add missing checks for std::reduce and std::transform_reduce (#252821)"
+        },
+        {
+            "hash": "adfd152f3c9ddb37482c4aac0cbc6328b63fb08e",
+            "author_name": "Michael G. Kazakov",
+            "commit_date": "2026-12-16T10:14:02Z",
+            "subject": "[libc++][pstl][NFC] Sort the algorithms in serial.h, remove a few stray instances of _LIBCPP_HIDE_FROM_ABI (#252820)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -369837,15 +369849,15 @@
     ],
     "llvmbot\/perf\/pr-252846": [
         {
-            "hash": "943e0cde6efa824bdd4637963e5b2d934c7dc468",
-            "author_name": "Charles Zablit",
-            "commit_date": "2026-12-15T16:31:55Z",
-            "subject": "[lldb][NativePDB] Put the ARM64 prologue end after MSVC's parameter stores (#250702)"
+            "hash": "88f4da9c08d39d444166b385949ff1ef8a93087c",
+            "author_name": "Dhruva",
+            "commit_date": "2026-12-16T10:08:14Z",
+            "subject": "[VectorCombine] fold fptoui(fdiv(uitofp(x),uitofp(y))) into udiv(x,y) (#214844)"
         },
         {
-            "hash": "0851a5a789c551505c81ad961c2d70c20729da87",
+            "hash": "b13d9a20d6ed480cb7ce44b67f28e90289e72df6",
             "author_name": "cor3ntin",
-            "commit_date": "2026-12-15T16:38:35Z",
+            "commit_date": "2026-12-16T10:10:25Z",
             "subject": "optimize DiagnosticStorage (#\u200b252846)"
         }
     ],
