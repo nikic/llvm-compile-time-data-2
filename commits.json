@@ -338433,6 +338433,24 @@
             "author_name": "Andy Kaylor",
             "commit_date": "2026-12-16T09:20:08-08:00",
             "subject": "[CIR] Don't continue cleanup when operator delete EH terminates (#250798)"
+        },
+        {
+            "hash": "3b020d913745f2c3788ece5dbb93dcd2df56ca7d",
+            "author_name": "Reid Kleckner",
+            "commit_date": "2026-12-16T09:26:17-08:00",
+            "subject": "[MLIR][CMake] Forward the host CMAKE_AR to new generated-header test (#252938)"
+        },
+        {
+            "hash": "f207c8a36ee3c1d226998c6cf2bfe8d78876ab2a",
+            "author_name": "Sarah Spall",
+            "commit_date": "2026-12-16T09:26:34-08:00",
+            "subject": "[HLSL][202x] warn on decltype and __decltype before 202x (#248232)"
+        },
+        {
+            "hash": "b3b5df8285589924a4939e77d62700fde28be966",
+            "author_name": "Nikolas Klauser",
+            "commit_date": "2026-12-16T17:27:09Z",
+            "subject": "[LLVM] Remove most remaining uses of knowledge retention (#242272)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -370683,6 +370701,40 @@
             "author_name": "d0k",
             "commit_date": "2026-12-16T15:18:27Z",
             "subject": "[SelectionDAG] Avoid heap allocation in SDNodeKey(const SDNode &) (#\u200b253277)"
+        }
+    ],
+    "llvmbot\/perf\/pr-251370": [
+        {
+            "hash": "67067c2d997d62496c3b8bc86c0f22c8d98ff3ae",
+            "author_name": "Craig Topper",
+            "commit_date": "2026-12-10T22:44:05-08:00",
+            "subject": "[LegalizeTypes] Remove unnecessary restriction from the 2x or more bits case PromoteIntRes_Rotate (#251276)"
+        },
+        {
+            "hash": "ac531304ef4cf9fe6c8496f617aedf8b692e5ec6",
+            "author_name": "llvmbot",
+            "commit_date": "2026-12-11T17:02:59+09:00",
+            "subject": "Stacked PR base at 8e3a73cb8b425580b2a4f0e127da11932bd7c5dd"
+        },
+        {
+            "hash": "74cccbab588245d3fdcc9df267c28bc374b92a01",
+            "author_name": "ornata",
+            "commit_date": "2026-12-16T17:24:29Z",
+            "subject": "[ConstraintElim] Tag derived facts whose proof needs a per-read fact (#\u200b251370)"
+        }
+    ],
+    "llvmbot\/perf\/pr-253337": [
+        {
+            "hash": "4617b5be8a1ac276aa48cca777463aa7107d42a9",
+            "author_name": "Andy Kaylor",
+            "commit_date": "2026-12-16T09:20:08-08:00",
+            "subject": "[CIR] Don't continue cleanup when operator delete EH terminates (#250798)"
+        },
+        {
+            "hash": "24ae5265a890c34c361390e628b9ce2aa501373f",
+            "author_name": "nikic",
+            "commit_date": "2026-12-16T17:24:59Z",
+            "subject": "[DSE] Use getBaseObjectSize() (#\u200b253337)"
         }
     ]
 }
