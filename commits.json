@@ -338805,6 +338805,24 @@
             "author_name": "Zhengyang Liu",
             "commit_date": "2026-12-16T20:36:58Z",
             "subject": "[RISCV] Fix operand typo in clmul_v8i32 test. NFC (#253379)"
+        },
+        {
+            "hash": "5494236c0aa5b769e1a882ed932e6f0db6f08a6f",
+            "author_name": "jinmoza",
+            "commit_date": "2026-12-16T20:44:06Z",
+            "subject": "[AMDGPU][MC] Allow wider source tuples for F8\/F6\/F4 WMMA and MFMA (#237722)"
+        },
+        {
+            "hash": "5cbe82cf941516620ec61c018e05a669c608e04a",
+            "author_name": "Abhay Kanhere",
+            "commit_date": "2026-12-16T20:44:13Z",
+            "subject": "[SCEV] Simplify comparisons of min\/max expressions with one of its own operands (#247864)"
+        },
+        {
+            "hash": "3401fdccdf0691aa4c819e54f98d8e74c5e57142",
+            "author_name": "Raphael Isemann",
+            "commit_date": "2026-12-16T20:48:24Z",
+            "subject": "[lldb][Clike] Add Context class that owns types (#249928)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -371089,6 +371107,26 @@
             "author_name": "nikic",
             "commit_date": "2026-12-16T17:24:59Z",
             "subject": "[DSE] Use getBaseObjectSize() (#\u200b253337)"
+        }
+    ],
+    "llvmbot\/perf\/pr-251372": [
+        {
+            "hash": "67067c2d997d62496c3b8bc86c0f22c8d98ff3ae",
+            "author_name": "Craig Topper",
+            "commit_date": "2026-12-10T22:44:05-08:00",
+            "subject": "[LegalizeTypes] Remove unnecessary restriction from the 2x or more bits case PromoteIntRes_Rotate (#251276)"
+        },
+        {
+            "hash": "3c0a2c3e3742a1d14d4d0460ab314b3d2885863e",
+            "author_name": "llvmbot",
+            "commit_date": "2026-12-11T17:03:01+09:00",
+            "subject": "Stacked PR base at a4540ed0ad50d72f5bd32941993faf24c7bc4083"
+        },
+        {
+            "hash": "9c553ac1110f97245ea9e02e38a54f4bf573b67d",
+            "author_name": "ornata",
+            "commit_date": "2026-12-16T20:48:11Z",
+            "subject": "[ConstraintElim] Keep induction bounds that hold for every read (#\u200b251372)"
         }
     ]
 }
