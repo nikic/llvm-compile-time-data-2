@@ -338193,6 +338193,12 @@
             "author_name": "Brad Smith",
             "commit_date": "2026-12-16T10:11:07-05:00",
             "subject": "[Mips] Fix interrupt-attr-dsp.ll after the HI\/LO save count change (#253272)"
+        },
+        {
+            "hash": "011a83302bf2031a0de9b5a391e5b0fb69611709",
+            "author_name": "Ebuka Ezike",
+            "commit_date": "2026-12-16T15:13:13Z",
+            "subject": "[lldb-dap] Run the pre-init commands before the init files (#252876)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -370387,6 +370393,62 @@
             "author_name": "artagnon",
             "commit_date": "2026-12-16T15:11:31Z",
             "subject": "[SCEV] Allow fetching noWrap in howManyLT w\/o ControlsOnlyExit (#\u200b253269)"
+        }
+    ],
+    "llvmbot\/perf\/pr-253274": [
+        {
+            "hash": "011a83302bf2031a0de9b5a391e5b0fb69611709",
+            "author_name": "Ebuka Ezike",
+            "commit_date": "2026-12-16T15:13:13Z",
+            "subject": "[lldb-dap] Run the pre-init commands before the init files (#252876)"
+        },
+        {
+            "hash": "c37745e50e83099f8c39e50d2efd5cc1df2bf4d0",
+            "author_name": "wsmoses",
+            "commit_date": "2026-12-16T15:18:44Z",
+            "subject": "[MachineScheduler] Avoid quadratic use-list scan in collectVRegUses (NFC) (#\u200b253274)"
+        }
+    ],
+    "llvmbot\/perf\/pr-253275": [
+        {
+            "hash": "011a83302bf2031a0de9b5a391e5b0fb69611709",
+            "author_name": "Ebuka Ezike",
+            "commit_date": "2026-12-16T15:13:13Z",
+            "subject": "[lldb-dap] Run the pre-init commands before the init files (#252876)"
+        },
+        {
+            "hash": "2d98cb4f168b6c999e51b07429b7f2e191d2759b",
+            "author_name": "wsmoses",
+            "commit_date": "2026-12-16T15:18:49Z",
+            "subject": "[IR] Avoid copying the indices of i8 GEPs in accumulateConstantOffset (NFC) (#\u200b253275)"
+        }
+    ],
+    "llvmbot\/perf\/pr-253276": [
+        {
+            "hash": "011a83302bf2031a0de9b5a391e5b0fb69611709",
+            "author_name": "Ebuka Ezike",
+            "commit_date": "2026-12-16T15:13:13Z",
+            "subject": "[lldb-dap] Run the pre-init commands before the init files (#252876)"
+        },
+        {
+            "hash": "fe0ee56ce966e75e1ee233d48a44b6ecd0650ff9",
+            "author_name": "wsmoses",
+            "commit_date": "2026-12-16T15:18:51Z",
+            "subject": "[ScopedNoAliasAA] Fast-path single-scope and identical scope lists (NFC) (#\u200b253276)"
+        }
+    ],
+    "llvmbot\/perf\/pr-253277": [
+        {
+            "hash": "011a83302bf2031a0de9b5a391e5b0fb69611709",
+            "author_name": "Ebuka Ezike",
+            "commit_date": "2026-12-16T15:13:13Z",
+            "subject": "[lldb-dap] Run the pre-init commands before the init files (#252876)"
+        },
+        {
+            "hash": "8464acf97c65b442cecf06c3b61a27da55b0540e",
+            "author_name": "d0k",
+            "commit_date": "2026-12-16T15:18:27Z",
+            "subject": "[SelectionDAG] Avoid heap allocation in SDNodeKey(const SDNode &) (#\u200b253277)"
         }
     ]
 }
