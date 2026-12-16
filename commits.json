@@ -338997,6 +338997,30 @@
             "author_name": "Federico Bruzzone",
             "commit_date": "2026-12-16T23:12:10+01:00",
             "subject": "[mlir][ArmSME] Lower Xfers masked in `VectorToArmSME` (#251207)"
+        },
+        {
+            "hash": "24a82b67e92364e1473e20cf0a2966aa0c8d1763",
+            "author_name": "Sam Clegg",
+            "commit_date": "2026-12-16T14:27:24-08:00",
+            "subject": "[lld][WebAssembly] Set FinalDefinitionInLinkageUnit in LTO (#251747)"
+        },
+        {
+            "hash": "babf0a1a7ff905e3470131c0477e7b09d03a3400",
+            "author_name": "Jonas Devlieghere",
+            "commit_date": "2026-12-16T14:32:47-08:00",
+            "subject": "[lldb] Don't create breakpoint sites for disabled breakpoints (#253110)"
+        },
+        {
+            "hash": "fad43625073788305cac3765fe00ad61f15c62fd",
+            "author_name": "Raphael Isemann",
+            "commit_date": "2026-12-16T22:33:36Z",
+            "subject": "[lldb][Clike] Return the type name as a std::string [NFC] (#252884)"
+        },
+        {
+            "hash": "fd12297ecd44e26c0d94948273a191329c4cf925",
+            "author_name": "Nikolas Klauser",
+            "commit_date": "2026-12-16T17:34:29-05:00",
+            "subject": "[libc++] Move the ctype_base implementation to the locale base API (#224251)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -371301,6 +371325,44 @@
             "author_name": "ornata",
             "commit_date": "2026-12-16T20:48:11Z",
             "subject": "[ConstraintElim] Keep induction bounds that hold for every read (#\u200b251372)"
+        }
+    ],
+    "hokein\/perf\/clang-frontend-tier1": [
+        {
+            "hash": "7489f6cdd6489de57c017513493a2b32dc95880f",
+            "author_name": "Charles Zablit",
+            "commit_date": "2026-12-16T12:58:25Z",
+            "subject": "[lldb] Check for duplicate XML attributes with a linear scan (#252307)"
+        },
+        {
+            "hash": "1fa9c048c712055dbd9dab557eb37904b1f57283",
+            "author_name": "Haojian Wu",
+            "commit_date": "2026-12-16T22:05:18Z",
+            "subject": "[clang][AST] Use CachedASTContext directly in DeclContext::getParentASTContext (NFC)"
+        },
+        {
+            "hash": "a03028ce50c746e80e8cb7e360286c02a895844d",
+            "author_name": "Haojian Wu",
+            "commit_date": "2026-12-16T22:05:19Z",
+            "subject": "[clang][Sema] Skip empty-container work in PopExpressionEvaluationContext (NFC)"
+        },
+        {
+            "hash": "3ea3621f0a7c79b3bf8b5cbeaa744107f2bd890e",
+            "author_name": "Haojian Wu",
+            "commit_date": "2026-12-16T22:05:20Z",
+            "subject": "[clang][Basic] Skip isExtensionDiag when extension behavior is ignored (NFC)"
+        },
+        {
+            "hash": "1015bac5d603243e3ad576a90d287c49595f61f7",
+            "author_name": "Haojian Wu",
+            "commit_date": "2026-12-16T22:05:35Z",
+            "subject": "[clang][AST] Use llvm::alignToPowerOf2 in TypeLoc (NFC)"
+        },
+        {
+            "hash": "e94644c47960498381f6d3ebc7465ae3ecf94b7a",
+            "author_name": "Haojian Wu",
+            "commit_date": "2026-12-16T22:05:36Z",
+            "subject": "[clang][AST] Optimize TypeLoc alignment, size computation, and getBeginLoc (NFC)"
         }
     ]
 }
