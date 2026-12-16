@@ -338523,6 +338523,42 @@
             "author_name": "Simon Pilgrim",
             "commit_date": "2026-12-16T18:07:34Z",
             "subject": "[X86] Fold CTPOP(MOVMSK(TRUNCATE8(X))) -> SRL(CTPOP(MOVMSK(TRUNCATE16(X)),1) (#253328)"
+        },
+        {
+            "hash": "a8cdb4caa3bc670a1dfd906cb4106463bbfe99da",
+            "author_name": "rishabhmadan19",
+            "commit_date": "2026-12-16T18:09:13Z",
+            "subject": "[mlir][tosa] Don't crash lowering tosa.rescale with unranked tensors (#251977)"
+        },
+        {
+            "hash": "84775a0eeceed4090ba5ac8069342ff745c38062",
+            "author_name": "Fangrui Song",
+            "commit_date": "2026-12-16T10:09:52-08:00",
+            "subject": "[ELF] Add Rela type alias for ELF64LE::Rela. NFC (#253358)"
+        },
+        {
+            "hash": "71587068ed32f0a830136188de320bce811ca633",
+            "author_name": "Henry Jiang",
+            "commit_date": "2026-12-16T10:11:33-08:00",
+            "subject": "[AggressiveInstCombine] Generalize table-based cttz with widened index (#249347)"
+        },
+        {
+            "hash": "89e359e09980419daeace2b083d47d847283e523",
+            "author_name": "Scott Manley",
+            "commit_date": "2026-12-16T18:12:11Z",
+            "subject": "[MLIR][OpenACC] Support unsigned integer reductions (#253333)"
+        },
+        {
+            "hash": "c1335d084c00954637eb17140038f60a9a347f03",
+            "author_name": "Finn Plummer",
+            "commit_date": "2026-12-16T11:14:45-07:00",
+            "subject": "[HLSL] Require unsigned types for uint-only system values (#252477)"
+        },
+        {
+            "hash": "cae796d3c4824bccbecb2d6f0aa67a84a21e6476",
+            "author_name": "Fangrui Song",
+            "commit_date": "2026-12-16T10:16:43-08:00",
+            "subject": "[ELF] Remove ELFT from ICF (#252911)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
