@@ -339567,6 +339567,48 @@
             "author_name": "Yi Kong",
             "commit_date": "2026-12-17T19:11:19+09:00",
             "subject": "[llvm-profgen] Ignore DWARF line 0 and start line 0 locations (#249624)"
+        },
+        {
+            "hash": "ed025f3aa96239e2cc60cc21f0c478a4306837c1",
+            "author_name": "Benjamin Yan",
+            "commit_date": "2026-12-17T10:17:22Z",
+            "subject": "[clang] Preserve qualifiers of sugared template args in template diff (#253557)"
+        },
+        {
+            "hash": "19194a95cf811d33c82dfeb94ad9c7ea532445dd",
+            "author_name": "Andrzej Warzy\u0144ski",
+            "commit_date": "2026-12-17T10:19:13Z",
+            "subject": "[mlir][linalg] Update PadOpVectorizationWithTransferReadPattern to use masks (#253160)"
+        },
+        {
+            "hash": "f5369089b0df91affe418d1ea848583325e22268",
+            "author_name": "Hans Wennborg",
+            "commit_date": "2026-12-17T10:21:40Z",
+            "subject": "Revert \"AddressSanitizer: Declare runtime functions with RuntimeLibcallsInfo\" (#253604)"
+        },
+        {
+            "hash": "5a765058cc50c22d52ce3491bc711afccb34e179",
+            "author_name": "Matt Arsenault",
+            "commit_date": "2026-12-17T18:22:28+08:00",
+            "subject": "AMDGPU: Use bitop3 for xor3 on targets without v_xor3_b32 (#253253)"
+        },
+        {
+            "hash": "6068ef3db0d29440797ea0de4cefe43b65871eab",
+            "author_name": "Lang Hames",
+            "commit_date": "2026-12-17T21:23:48+11:00",
+            "subject": "[ORC] Reorganize reexports unit tests. NFC. (#253573)"
+        },
+        {
+            "hash": "347e83bbbcf0dbd63922289cf2acc2b789c8c486",
+            "author_name": "Simon Pilgrim",
+            "commit_date": "2026-12-17T10:26:49Z",
+            "subject": "[X86] X86SchedSapphireRapids.td - silence tablegen warnings about unnecessary overrides (#253606)"
+        },
+        {
+            "hash": "72001a08fc0f0e47518fbe9c7e21bbd00b6ed3be",
+            "author_name": "Mel Chen",
+            "commit_date": "2026-12-17T10:31:43Z",
+            "subject": "[LV] Avoid building canonical IV for first argmin\/argmax reductions.  (#243066)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -371619,16 +371661,16 @@
     ],
     "llvmbot\/perf\/pr-252846": [
         {
-            "hash": "7489f6cdd6489de57c017513493a2b32dc95880f",
-            "author_name": "Charles Zablit",
-            "commit_date": "2026-12-16T12:58:25Z",
-            "subject": "[lldb] Check for duplicate XML attributes with a linear scan (#252307)"
+            "hash": "19194a95cf811d33c82dfeb94ad9c7ea532445dd",
+            "author_name": "Andrzej Warzy\u0144ski",
+            "commit_date": "2026-12-17T10:19:13Z",
+            "subject": "[mlir][linalg] Update PadOpVectorizationWithTransferReadPattern to use masks (#253160)"
         },
         {
-            "hash": "bd2940b52b24d953d47692cccf8c1f6b97bfe3be",
+            "hash": "c635ecae0d90d55abb9784092a70ec3dcdd62a1d",
             "author_name": "cor3ntin",
-            "commit_date": "2026-12-16T13:12:57Z",
-            "subject": "optimize DiagnosticStorage (#\u200b252846)"
+            "commit_date": "2026-12-17T10:20:55Z",
+            "subject": "[Clang] Optimize DiagnosticStorage (#\u200b252846)"
         }
     ],
     "llvmbot\/perf\/pr-252379": [
