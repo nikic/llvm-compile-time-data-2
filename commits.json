@@ -339975,6 +339975,18 @@
             "author_name": "Twice",
             "commit_date": "2026-12-17T23:15:55+08:00",
             "subject": "[MLIR][Python] Support canonicalization hooks for Python-defined ops (#224806)"
+        },
+        {
+            "hash": "fd0a6441eb6033a83dbe63361da7c59bb9a0ad57",
+            "author_name": "David Spickett",
+            "commit_date": "2026-12-17T15:17:47Z",
+            "subject": "[clang] Skip ast-dump-reflection-value.cpp on 32-bit Arm (#253713)"
+        },
+        {
+            "hash": "552675fe281732e2aa09ef88e7894d70128ab3e8",
+            "author_name": "jiel-nv",
+            "commit_date": "2026-12-17T07:20:18-08:00",
+            "subject": "[IR] Upgrade `captures(ret: ...)` attribute in older bitcode (#252599)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -372457,6 +372469,20 @@
             "author_name": "JanekvO",
             "commit_date": "2026-12-17T14:42:59Z",
             "subject": "[InlineSpiller] Replace a repeated reload by a copy of an earlier reload (#\u200b252423)"
+        }
+    ],
+    "nikic\/perf\/dse-killing-loc": [
+        {
+            "hash": "9f6aa9028d08991eaacb2ae940d8e5efd3e46ce8",
+            "author_name": "lntue",
+            "commit_date": "2026-12-17T08:20:29-05:00",
+            "subject": "[libc][math] Optimize round_result_slightly_* and tanh saturation. (#253433)"
+        },
+        {
+            "hash": "3ea2568a7586ee85d5111f21bf9c5448923eded8",
+            "author_name": "Nikita Popov",
+            "commit_date": "2026-12-17T16:18:57+01:00",
+            "subject": "killing loc info"
         }
     ]
 }
