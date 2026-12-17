@@ -339681,6 +339681,24 @@
             "author_name": "EKCKABATOP54",
             "commit_date": "2026-12-17T11:41:54Z",
             "subject": "[MLIR][LLVM] Fold GEPs with all-zero indices (#253225)"
+        },
+        {
+            "hash": "a69585d08c9bcbbda7e6059babcd0b1137fb0fec",
+            "author_name": "Nikita Popov",
+            "commit_date": "2026-12-17T12:44:24+01:00",
+            "subject": "[MemoryBuiltins] Don't handle null pointers in getBaseObjectSize() (#253626)"
+        },
+        {
+            "hash": "499071dd0b4d0fe438d84a99160f506145b06daa",
+            "author_name": "Lewis Crawford",
+            "commit_date": "2026-12-17T11:44:55Z",
+            "subject": "[ValueTracking] Make min\/max propagate poison (#248991)"
+        },
+        {
+            "hash": "1bf412ea02a6aa35b3b6af31157864f61f844b34",
+            "author_name": "yelvens",
+            "commit_date": "2026-12-17T19:50:49+08:00",
+            "subject": "[LoongArch] Legalize setge\/setle\/setuge\/setule and fold inverted setlt constants (#243700)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -372079,6 +372097,20 @@
             "author_name": "Nikita Popov",
             "commit_date": "2026-12-17T10:49:29+01:00",
             "subject": "remove null pointer handling"
+        }
+    ],
+    "llvmbot\/perf\/pr-253616": [
+        {
+            "hash": "1632d5f2e0d68cc830b3f8e446f77f7746b9fa15",
+            "author_name": "Yi Kong",
+            "commit_date": "2026-12-17T19:11:19+09:00",
+            "subject": "[llvm-profgen] Ignore DWARF line 0 and start line 0 locations (#249624)"
+        },
+        {
+            "hash": "d850deadfcf2f8535cffce38246332ef5cec0431",
+            "author_name": "spaits",
+            "commit_date": "2026-12-17T11:49:59Z",
+            "subject": "[GlobalISel][AArch64]Type based regbankselect for compile time benchmark (#\u200b253616)"
         }
     ]
 }
