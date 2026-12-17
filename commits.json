@@ -340269,6 +340269,30 @@
             "author_name": "Alexis Engelke",
             "commit_date": "2026-12-17T19:28:25+01:00",
             "subject": "Revert \"[CodeLayout][NFC] Avoid global vector for empty iterators\" (#253268)"
+        },
+        {
+            "hash": "0ae08a6648ffd24c734bb47dca0d68bb05805b21",
+            "author_name": "Alexey Bataev",
+            "commit_date": "2026-12-17T13:33:44-05:00",
+            "subject": "[SLP][NFC]Add tests for struct extractvalues, NFC"
+        },
+        {
+            "hash": "4169c1242b064aed2b789d64aec386e6a86ca54d",
+            "author_name": "Fangrui Song",
+            "commit_date": "2026-12-17T10:35:14-08:00",
+            "subject": "[ELF] Reorder InputSection members. NFC (#253783)"
+        },
+        {
+            "hash": "c4070fb4f4aad8cfa534a5142a205bb011425460",
+            "author_name": "Alan Li",
+            "commit_date": "2026-12-17T18:40:20Z",
+            "subject": "[AMDGPU] Update tests after AV pressure set reland (#253758)"
+        },
+        {
+            "hash": "e5e67bdb4c6d2f3cb841c4b2db552b22b4e111de",
+            "author_name": "Delaram Talaashrafi",
+            "commit_date": "2026-12-17T13:41:02-05:00",
+            "subject": "[mlir][acc] Allow heavy loops to bypass preferredMaxBlocksX (#253445)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -372819,6 +372843,26 @@
             "author_name": "Yafet Beyene",
             "commit_date": "2026-12-17T08:08:08-08:00",
             "subject": "[LoopFusion] Allow read-free loops to fuse when enabling a reusing fusion"
+        }
+    ],
+    "fhahn\/perf\/ced": [
+        {
+            "hash": "a556bde6893ff5d5c9dbbb04b3953898f0075dce",
+            "author_name": "Pawe\u0142 Bylica",
+            "commit_date": "2026-12-16T11:51:47Z",
+            "subject": "[X86] Read ConstantDataVector bits of any element type (#251122)"
+        },
+        {
+            "hash": "50a0b716e4c62f6d7837e9e3f9136c3a1782a25e",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-12-17T15:09:23Z",
+            "subject": "[ConstraintElim] Don't relate facts to decompositions of poison values"
+        },
+        {
+            "hash": "e4fc3143811e327af928273c1640bf4b2b3ffaa7",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-12-17T15:09:23Z",
+            "subject": "[ConstraintElim] Only rewrite with facts that hold for any undef value"
         }
     ]
 }
