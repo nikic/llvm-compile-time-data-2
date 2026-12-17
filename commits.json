@@ -339897,6 +339897,24 @@
             "author_name": "hev",
             "commit_date": "2026-12-17T22:12:28+08:00",
             "subject": "[LoongArch] Combine open-coded vector flogb to [X]VFLOGB (#252838)"
+        },
+        {
+            "hash": "464967eec718f777d40053e56d99a8dddca79977",
+            "author_name": "Kevin Sala Penades",
+            "commit_date": "2026-12-17T06:22:35-08:00",
+            "subject": "[OpenMPIRBuilder] Handle multidimensional thread counts in createTarget (#251000)"
+        },
+        {
+            "hash": "75f8cc114af143d44ec0f0d7e020e5c4cf971844",
+            "author_name": "Joshua",
+            "commit_date": "2026-12-17T22:28:51+08:00",
+            "subject": "[RISCV] Add processor definitions for XuanTie C906\/C907 series (#253609)"
+        },
+        {
+            "hash": "a087e8b3ed28f4553b4df0dee86ed48f0a42781d",
+            "author_name": "Krzysztof Parzyszek",
+            "commit_date": "2026-12-17T08:29:51-06:00",
+            "subject": "[flang] Add constructor CharBlock(StringRef) (#253674)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -372351,6 +372369,20 @@
             "author_name": "Nikita Popov",
             "commit_date": "2026-12-17T14:32:35+01:00",
             "subject": "Use the isObjectSmallerThan logic only for non-equal objects"
+        }
+    ],
+    "llvmbot\/perf\/pr-226173": [
+        {
+            "hash": "058a4db84347a64a25c31daed75dc79bc0d6d604",
+            "author_name": "Arseniy Obolenskiy",
+            "commit_date": "2026-12-17T06:36:18Z",
+            "subject": "[AMDGPU][GlobalISel] Fix vacuous NaN check in clamp\/fmed3 combines (#220604)"
+        },
+        {
+            "hash": "992ece0414c2e3e4cfe1b003c48644c1be42e628",
+            "author_name": "thevar1able",
+            "commit_date": "2026-12-17T14:25:58Z",
+            "subject": "[ValueTracking] Don't limit the recursion depth for single-incoming phis (#\u200b226173)"
         }
     ]
 }
