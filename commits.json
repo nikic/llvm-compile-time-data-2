@@ -340455,6 +340455,18 @@
             "author_name": "Nikita Popov",
             "commit_date": "2026-12-17T20:29:21Z",
             "subject": "[DSE] Avoid recomputing information about killing locations (NFCI) (#253735)"
+        },
+        {
+            "hash": "adb43c859265bdcb3b8affce9554870263605247",
+            "author_name": "Michael G. Kazakov",
+            "commit_date": "2026-12-17T20:52:47Z",
+            "subject": "[libc++][pstl] Add a parallel implementation of std::remove_if (#248095)"
+        },
+        {
+            "hash": "e0bac4aa3fff97930e2c387a4c5e1187ed5858b8",
+            "author_name": "Haojian Wu",
+            "commit_date": "2026-12-17T21:55:02+01:00",
+            "subject": "[clang][Sema] Skip empty-container work in PopExpressionEvaluationContext (NFC) (#253596)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -372891,10 +372903,22 @@
             "subject": "[lldb] Check for duplicate XML attributes with a linear scan (#252307)"
         },
         {
-            "hash": "05fb4eb4dd5d75ea32ffa90cd3e20ce81a8e8f94",
+            "hash": "0b0227ba444853ddd2193f18f00d3a43ed0cfd18",
             "author_name": "Haojian Wu",
-            "commit_date": "2026-12-17T12:37:10Z",
-            "subject": "[clang][Basic] Reuse LastLookupStartOffset and LocalLocOffsetTable in SourceManager"
+            "commit_date": "2026-12-17T20:20:56Z",
+            "subject": "[clang][Basic] Fast-path SourceManager::getDecomposedLoc using LastLookupStartOffset"
+        },
+        {
+            "hash": "ccb3ffb5a3db1755aefebc9f7d8e1cda96f7ca2a",
+            "author_name": "Haojian Wu",
+            "commit_date": "2026-12-17T20:21:41Z",
+            "subject": "[clang][Basic] Use LocalLocOffsetTable in isOffsetInFileID and getFileIDSize"
+        },
+        {
+            "hash": "13eb95520f5677bbb9c96099c6d17f4fe125c23b",
+            "author_name": "Haojian Wu",
+            "commit_date": "2026-12-17T20:22:09Z",
+            "subject": "[clang][Basic] Fast-path SourceManager::isBeforeInTranslationUnit for same-FileID lookups"
         }
     ],
     "nikic\/perf\/basicaa-smaller-than-different-object-only": [
