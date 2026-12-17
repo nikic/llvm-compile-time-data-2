@@ -340059,6 +340059,24 @@
             "author_name": "Jan Svoboda",
             "commit_date": "2026-12-17T08:07:02-08:00",
             "subject": "[clang] Keep the module build stack in thread-safe module compile clones (#251550)"
+        },
+        {
+            "hash": "5c0c39b50ff9bcd970ac44eeb299efa930dc64e7",
+            "author_name": "Nick Sarnie",
+            "commit_date": "2026-12-17T16:12:11Z",
+            "subject": "[offload][lit] Enable mapping\/ompx_hold\/struct.c on intelgpu (#253726)"
+        },
+        {
+            "hash": "fbb18311ca6e8bb8d3d8337e9f0eab781d83d5bc",
+            "author_name": "Andrzej Warzy\u0144ski",
+            "commit_date": "2026-12-17T16:13:23Z",
+            "subject": "[mlir][linalg] Tweak insertion point  post #253160 (#253725)"
+        },
+        {
+            "hash": "04193acc0b64cec70812f2c4ddb12cf6603dc729",
+            "author_name": "Craig Topper",
+            "commit_date": "2026-12-17T08:15:40-08:00",
+            "subject": "[RISCV][GISel] Remove G_SPLAT_VECTOR_SPLIT_I64_VL. (#253552)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -372569,6 +372587,46 @@
             "author_name": "Younan Zhang",
             "commit_date": "2026-12-17T23:43:00+08:00",
             "subject": "[Clang][NFC] Remove EnsureTemplateArgumentListConstraints"
+        }
+    ],
+    "yafet-a\/perf\/loop-fusion-nested-rar": [
+        {
+            "hash": "63f0995e8d983aa6ee7ffeffbef21dcb5282d2f7",
+            "author_name": "ShengYi Hung",
+            "commit_date": "2026-11-23T09:49:39-06:00",
+            "subject": "[LICM] Relax validation check in InstructionPrecedenceTracking (#244831)"
+        },
+        {
+            "hash": "6d3e2c2a953f1b82007ccc90c7fd61abd2cfbfbd",
+            "author_name": "Yafet Beyene",
+            "commit_date": "2026-12-17T08:08:07-08:00",
+            "subject": "feat: enable LoopFusion by default at O3"
+        },
+        {
+            "hash": "de028f6cc28e88eb709bc446c75c0df4e31c8a14",
+            "author_name": "Yafet Beyene",
+            "commit_date": "2026-12-17T08:08:07-08:00",
+            "subject": "[LoopFusion] Count nested-loop read-read reuse in cost model"
+        }
+    ],
+    "yafet-a\/perf\/loop-fusion-no-load-lookahead": [
+        {
+            "hash": "63f0995e8d983aa6ee7ffeffbef21dcb5282d2f7",
+            "author_name": "ShengYi Hung",
+            "commit_date": "2026-11-23T09:49:39-06:00",
+            "subject": "[LICM] Relax validation check in InstructionPrecedenceTracking (#244831)"
+        },
+        {
+            "hash": "6d3e2c2a953f1b82007ccc90c7fd61abd2cfbfbd",
+            "author_name": "Yafet Beyene",
+            "commit_date": "2026-12-17T08:08:07-08:00",
+            "subject": "feat: enable LoopFusion by default at O3"
+        },
+        {
+            "hash": "da1b4a203c74e82b6d2c8093f5946a729f2ef16e",
+            "author_name": "Yafet Beyene",
+            "commit_date": "2026-12-17T08:08:08-08:00",
+            "subject": "[LoopFusion] Allow read-free loops to fuse when enabling a reusing fusion"
         }
     ]
 }
