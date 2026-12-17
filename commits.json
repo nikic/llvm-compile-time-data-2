@@ -373218,5 +373218,19 @@
             "commit_date": "2026-12-17T15:09:23Z",
             "subject": "[ConstraintElim] Only rewrite with facts that hold for any undef value"
         }
+    ],
+    "llvmbot\/perf\/pr-253854": [
+        {
+            "hash": "5dbb99d2fb726cde8b2e01fae29aa6ffd1792b22",
+            "author_name": "Mircea Trofin",
+            "commit_date": "2026-12-17T15:01:03-08:00",
+            "subject": "[ctx_profile] Index the callsite TLS by pointer size in lowering (#253429)"
+        },
+        {
+            "hash": "208665f409d7a081a7d475ec4273cda057274e43",
+            "author_name": "wsmoses",
+            "commit_date": "2026-12-17T23:18:43Z",
+            "subject": "[DSE] Cache base pointer and offset in KillingLocInfo (NFCI) (#\u200b253854)"
+        }
     ]
 }
