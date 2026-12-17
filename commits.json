@@ -339933,6 +339933,24 @@
             "author_name": "Alexey Bataev",
             "commit_date": "2026-12-17T09:38:41-05:00",
             "subject": "[SLP]Allow or-like select roots with shared conditions and real select lanes"
+        },
+        {
+            "hash": "08d9e572f1cf63844690893e5f24ebef60d2ab7e",
+            "author_name": "Pawe\u0142 Bylica",
+            "commit_date": "2026-12-17T14:40:05Z",
+            "subject": "[CodeGenPrepare] Don't hang on select cycles in unreachable code (#245536)"
+        },
+        {
+            "hash": "94cbe30357edaa5211d902895f1e59d194c4c176",
+            "author_name": "Vaibhav Agrawal",
+            "commit_date": "2026-12-17T14:44:04Z",
+            "subject": "[X86][GlobalISel] Add initial vXi16 G_SMULH\/G_UMULH handling (#248910)"
+        },
+        {
+            "hash": "9a4d88ee9855c5e6b19f268cc5687e7841bf754b",
+            "author_name": "Michael Kruse",
+            "commit_date": "2026-12-17T15:44:26+01:00",
+            "subject": "[Runtimes][Fortran] Improve message when Fortran is disabled (#248509)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -372401,6 +372419,20 @@
             "author_name": "thevar1able",
             "commit_date": "2026-12-17T14:25:58Z",
             "subject": "[ValueTracking] Don't limit the recursion depth for single-incoming phis (#\u200b226173)"
+        }
+    ],
+    "llvmbot\/perf\/pr-252423": [
+        {
+            "hash": "08d9e572f1cf63844690893e5f24ebef60d2ab7e",
+            "author_name": "Pawe\u0142 Bylica",
+            "commit_date": "2026-12-17T14:40:05Z",
+            "subject": "[CodeGenPrepare] Don't hang on select cycles in unreachable code (#245536)"
+        },
+        {
+            "hash": "8c3d666026ff7825c14096068274436d64b9e7d3",
+            "author_name": "JanekvO",
+            "commit_date": "2026-12-17T14:42:59Z",
+            "subject": "[InlineSpiller] Replace a repeated reload by a copy of an earlier reload (#\u200b252423)"
         }
     ]
 }
