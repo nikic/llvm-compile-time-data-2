@@ -339525,6 +339525,18 @@
             "author_name": "A. Jiang",
             "commit_date": "2026-12-17T17:47:59+08:00",
             "subject": "[libc++][ranges] Implement P2393R1: Cleaning up integer-class types (#253095)"
+        },
+        {
+            "hash": "b79cb0becba4dddc42d1c86153c1602ace994206",
+            "author_name": "Neeraj3008",
+            "commit_date": "2026-12-17T10:54:08+01:00",
+            "subject": "[MLIR][LLVMIR] Improve signed div\/rem speculatability (#251922)"
+        },
+        {
+            "hash": "1e7856aad5d45ef48ac3112e03b779868120d783",
+            "author_name": "Milin Bhade",
+            "commit_date": "2026-12-17T09:57:41Z",
+            "subject": "[Analysis] Handle loop-invariant pointers in isDereferenceableAndAlignedInLoop (#245917)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -371909,6 +371921,20 @@
             "author_name": "Haojian Wu",
             "commit_date": "2026-12-17T08:48:26Z",
             "subject": "[clang][Sema] Skip empty-container work in PopExpressionEvaluationContext (NFC)"
+        }
+    ],
+    "nikic\/perf\/base-object-size-null": [
+        {
+            "hash": "8628f1685d2322ee5e82e5434a9b4ed58adee451",
+            "author_name": "Corentin Jabot",
+            "commit_date": "2026-12-17T09:38:38+01:00",
+            "subject": "[Clang] Do not create ReflectExpr that do not appear in source (#251543)"
+        },
+        {
+            "hash": "e8452a06bf158dad2a87dca8cd6ef586cd2afd47",
+            "author_name": "Nikita Popov",
+            "commit_date": "2026-12-17T10:49:29+01:00",
+            "subject": "remove null pointer handling"
         }
     ]
 }
