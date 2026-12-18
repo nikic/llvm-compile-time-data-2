@@ -341595,6 +341595,12 @@
             "author_name": "etiennep-chromium",
             "commit_date": "2026-12-18T14:32:47Z",
             "subject": "[Clang][LifetimeSafety] Check escaping promise origins on co_return (#249229)"
+        },
+        {
+            "hash": "dcfcc4baf5203e387a37598a37cc32242806e2bc",
+            "author_name": "Akira Hatanaka",
+            "commit_date": "2026-12-18T06:43:31-08:00",
+            "subject": "[CodeGen] Fix misaligned block captures after over-aligned captures (#253348)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -374273,6 +374279,20 @@
             "author_name": "Nikita Popov",
             "commit_date": "2026-12-18T14:21:54+01:00",
             "subject": "Use templated implementation"
+        }
+    ],
+    "llvmbot\/perf\/pr-254139": [
+        {
+            "hash": "dcfcc4baf5203e387a37598a37cc32242806e2bc",
+            "author_name": "Akira Hatanaka",
+            "commit_date": "2026-12-18T06:43:31-08:00",
+            "subject": "[CodeGen] Fix misaligned block captures after over-aligned captures (#253348)"
+        },
+        {
+            "hash": "ee9de2b7bef9c85d563783abaac97a4c8055ad0c",
+            "author_name": "ChenMiaoi",
+            "commit_date": "2026-12-18T14:45:38Z",
+            "subject": "[clang][Lex] Diagnose invalid escape sequences during preprocessing (P2621R2) (#\u200b254139)"
         }
     ]
 }
