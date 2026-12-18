@@ -340755,6 +340755,18 @@
             "author_name": "Jason Molenda",
             "commit_date": "2026-12-17T17:31:58-08:00",
             "subject": "[lldb][debugserver] Don't lose an interrupt that arrives after a stop (#253562)"
+        },
+        {
+            "hash": "8145767579be4d618a9c2bb90573decf32a4e2c7",
+            "author_name": "woruyu",
+            "commit_date": "2026-12-18T09:36:07+08:00",
+            "subject": "[GlobalISel] Fix assertion in isBuildVectorConstantSplat for wide integers (#252236)"
+        },
+        {
+            "hash": "14a52dd4436ed0ae01372df6566d6ffadda78d9d",
+            "author_name": "Matt Arsenault",
+            "commit_date": "2026-12-18T09:39:31+08:00",
+            "subject": "clang: Fix typo in math-builtins.c check prefix (#253875)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -373351,6 +373363,20 @@
             "author_name": "wsmoses",
             "commit_date": "2026-12-17T23:18:43Z",
             "subject": "[DSE] Cache base pointer and offset in KillingLocInfo (NFCI) (#\u200b253854)"
+        }
+    ],
+    "llvmbot\/perf\/pr-253806": [
+        {
+            "hash": "08f5821e49656977e0b00858deddd674fff7fb1f",
+            "author_name": "Aiden Grossman",
+            "commit_date": "2026-12-17T11:41:55-08:00",
+            "subject": "[BBAddrMap] Support reading maps with REL relocations (#251208)"
+        },
+        {
+            "hash": "e7cfc45dd2bb55dceec09dcdc0f16ac1af45c231",
+            "author_name": "chandlerc",
+            "commit_date": "2026-12-18T01:42:13Z",
+            "subject": "[Clang][Sema] Defer formatting failed `enable_if` conditions in SFINAE (#\u200b253806)"
         }
     ]
 }
