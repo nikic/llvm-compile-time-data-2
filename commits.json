@@ -341241,6 +341241,54 @@
             "author_name": "Bal\u00e1zs Benics",
             "commit_date": "2026-12-18T11:35:22+01:00",
             "subject": "[Sema] Allow ownership_takes\/ownership_holds on the implicit C++ 'this' (#251709)"
+        },
+        {
+            "hash": "a22440de02383f7c86c7758cf305c160f70c41b6",
+            "author_name": "Rong \"Mantle\" Bao",
+            "commit_date": "2026-12-18T18:37:42+08:00",
+            "subject": "[LoongArch] Implement LoongArchFoldMemOffsetPass to fold small offsets (#249337)"
+        },
+        {
+            "hash": "60c952d8646706ca854d06629c479e54cd9e1f1c",
+            "author_name": "Rong \"Mantle\" Bao",
+            "commit_date": "2026-12-18T18:37:43+08:00",
+            "subject": "[LoongArch] Introduce LoongArchPostRAFoldLoadOffsetPass to fold remaining suitable offsets post-RA (#249339)"
+        },
+        {
+            "hash": "be1f8a7039bf196091c2630bd0579f1308160cd9",
+            "author_name": "Rong \"Mantle\" Bao",
+            "commit_date": "2026-12-18T18:37:43+08:00",
+            "subject": "[LoongArch] Implement hooks and enable the MachineCopyPropagation pass (#251488)"
+        },
+        {
+            "hash": "8860e81c9e50d955f422b64e170efbb0f9eb9480",
+            "author_name": "Rong \"Mantle\" Bao",
+            "commit_date": "2026-12-18T18:37:43+08:00",
+            "subject": "[LoongArch] Re-run LoongArchLateBranchOpt after MachineCopyPropagation (#251489)"
+        },
+        {
+            "hash": "3167c3efc51f5ec815772ffee2ebdef222659f43",
+            "author_name": "Rong \"Mantle\" Bao",
+            "commit_date": "2026-12-18T18:37:44+08:00",
+            "subject": "[LoongArch] Implement optimizeCondBranch hook for PeepholeOptimizer (#251490)"
+        },
+        {
+            "hash": "f0ae563ed19bd98cd8b786a4456f8e426caf0259",
+            "author_name": "Federico Bruzzone",
+            "commit_date": "2026-12-18T11:38:51+01:00",
+            "subject": "[mlir][vector] Lower masked Xfers to `vector.masked{load, store}` (#247951)"
+        },
+        {
+            "hash": "eaeeac5418ea42b038ec089ff4338955ab5d1d1b",
+            "author_name": "Andrew Gaul",
+            "commit_date": "2026-12-18T10:40:30Z",
+            "subject": "[X86] Don't avoid callee-saved registers when optimizing for size (#249892)"
+        },
+        {
+            "hash": "2a14dc1231148b3f0a754e23427289121c07d5c0",
+            "author_name": "tom_sun",
+            "commit_date": "2026-12-18T10:44:24Z",
+            "subject": "[TableGen] Fix byte count of coverage instrumentation entries (#254020)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
