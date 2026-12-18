@@ -341121,6 +341121,12 @@
             "author_name": "ejose02",
             "commit_date": "2026-12-18T13:13:10+05:30",
             "subject": "[mlir][OpenMP] Fix insertion point after taskloop privatizer init (#252218)"
+        },
+        {
+            "hash": "02a5e27a8056913ec4c5efe5d6c6a89baafb0814",
+            "author_name": "Chandler Carruth",
+            "commit_date": "2026-12-18T00:04:45-08:00",
+            "subject": "[Clang][Sema] Defer formatting failed `enable_if` conditions in SFINAE (#253806)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -373745,6 +373751,20 @@
             "author_name": "zyn0217",
             "commit_date": "2026-12-18T02:22:08Z",
             "subject": "[Clang][NFC] Remove EnsureTemplateArgumentListConstraints (#\u200b253733)"
+        }
+    ],
+    "hokein\/perf\/get-decomposed-loc": [
+        {
+            "hash": "7489f6cdd6489de57c017513493a2b32dc95880f",
+            "author_name": "Charles Zablit",
+            "commit_date": "2026-12-16T12:58:25Z",
+            "subject": "[lldb] Check for duplicate XML attributes with a linear scan (#252307)"
+        },
+        {
+            "hash": "0b0227ba444853ddd2193f18f00d3a43ed0cfd18",
+            "author_name": "Haojian Wu",
+            "commit_date": "2026-12-17T20:20:56Z",
+            "subject": "[clang][Basic] Fast-path SourceManager::getDecomposedLoc using LastLookupStartOffset"
         }
     ]
 }
