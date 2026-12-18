@@ -341133,6 +341133,12 @@
             "author_name": "Jay Foad",
             "commit_date": "2026-12-18T08:14:22Z",
             "subject": "[TableGen] Add a TrackReferenceLocs parameter to TableGenParseFile (#236124)"
+        },
+        {
+            "hash": "c636548264b7dbc8a0e7affb0822024cb886af40",
+            "author_name": "Younan Zhang",
+            "commit_date": "2026-12-18T16:20:28+08:00",
+            "subject": "[Clang][NFC] Remove EnsureTemplateArgumentListConstraints (#253733)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -373771,6 +373777,32 @@
             "author_name": "Haojian Wu",
             "commit_date": "2026-12-17T20:20:56Z",
             "subject": "[clang][Basic] Fast-path SourceManager::getDecomposedLoc using LastLookupStartOffset"
+        }
+    ],
+    "hokein\/perf\/sourcemanager-dedup-lookups": [
+        {
+            "hash": "7489f6cdd6489de57c017513493a2b32dc95880f",
+            "author_name": "Charles Zablit",
+            "commit_date": "2026-12-16T12:58:25Z",
+            "subject": "[lldb] Check for duplicate XML attributes with a linear scan (#252307)"
+        },
+        {
+            "hash": "deb073f90c0f76e62f401bd7510416b48621b1cb",
+            "author_name": "Haojian Wu",
+            "commit_date": "2026-12-18T08:08:45Z",
+            "subject": "[clang][Basic] Avoid redundant SLocEntry lookups in getPresumedLoc and getColumnNumber"
+        },
+        {
+            "hash": "d01a91e04b051709c134a70fd1a072a01eb6e6cc",
+            "author_name": "Haojian Wu",
+            "commit_date": "2026-12-18T08:09:37Z",
+            "subject": "[clang][Basic] Avoid redundant SLocEntry lookups in getFileCharacteristic, isInMainFile, and getCharacterData"
+        },
+        {
+            "hash": "3f7426d6d306b94f9b450a708750cab3e4378201",
+            "author_name": "Haojian Wu",
+            "commit_date": "2026-12-18T08:11:46Z",
+            "subject": "[clang][Basic] Avoid redundant lookups in macro caller\/spelling queries and getUniqueLoadedASTFileID"
         }
     ]
 }
