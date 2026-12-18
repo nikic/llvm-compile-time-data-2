@@ -341757,6 +341757,18 @@
             "author_name": "Andrzej Warzy\u0144ski",
             "commit_date": "2026-12-18T16:31:07Z",
             "subject": "[mlir][linalg] Use masks in LinalgCopyVTRForwardingPattern (#253838)"
+        },
+        {
+            "hash": "ea8351a5dc7602c75a66fe12c42cd64f190a48f4",
+            "author_name": "Henrich Lauko",
+            "commit_date": "2026-12-18T17:35:02+01:00",
+            "subject": "[CIR] Add #cir.label for label names (#253627)"
+        },
+        {
+            "hash": "834f1f315ce1aa5b6614c2fbb46eebbad461ad1c",
+            "author_name": "Alexey Bataev",
+            "commit_date": "2026-12-18T11:40:00-05:00",
+            "subject": "[SLP]Accumulate extract shuffle cost per part"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -374449,6 +374461,20 @@
             "author_name": "ChenMiaoi",
             "commit_date": "2026-12-18T14:45:38Z",
             "subject": "[clang][Lex] Diagnose invalid escape sequences during preprocessing (P2621R2) (#\u200b254139)"
+        }
+    ],
+    "llvmbot\/perf\/pr-253807": [
+        {
+            "hash": "dc45015e0a71f364fe1c29e8c5c4b91420601772",
+            "author_name": "A. Jiang",
+            "commit_date": "2026-12-18T17:37:12+08:00",
+            "subject": "[Clang] Remove `__cpp_trivial_relocatability` (#254014)"
+        },
+        {
+            "hash": "3733705aa127856203be1e629190293731291bc8",
+            "author_name": "anematode",
+            "commit_date": "2026-12-18T16:37:55Z",
+            "subject": "[llvm] Make dyn_cast null assertion always unreachable() (#\u200b253807)"
         }
     ]
 }
