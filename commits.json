@@ -341505,6 +341505,12 @@
             "author_name": "Valeriy Savchenko",
             "commit_date": "2026-12-18T13:20:44Z",
             "subject": "[VectorUtils] Refine live-ins handling in computeMinimumValueSizes (#246725)"
+        },
+        {
+            "hash": "0a21d2cf17f5bce028f4e805ec7921811ce1f6ab",
+            "author_name": "Simon Pilgrim",
+            "commit_date": "2026-12-18T13:24:34Z",
+            "subject": "[X86] Add tests showing failure to handle X86ISD::VRNDSCALES in SimplifyDemandedElts (#254086)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -374169,6 +374175,20 @@
             "author_name": "Haojian Wu",
             "commit_date": "2026-12-18T08:11:46Z",
             "subject": "[clang][Basic] Avoid redundant lookups in macro caller\/spelling queries and getUniqueLoadedASTFileID"
+        }
+    ],
+    "nikic\/perf\/accumulate-offset-generic": [
+        {
+            "hash": "784ce18868d252f03fb90645cf13ae7b1ad679a4",
+            "author_name": "Jay Foad",
+            "commit_date": "2026-12-18T09:00:14Z",
+            "subject": "[DAGCombiner] Fix off-by-one in shift right of add folds (#253223)"
+        },
+        {
+            "hash": "84f4a1c5877a6e7f4c3c4be2227f0635f76e774f",
+            "author_name": "Nikita Popov",
+            "commit_date": "2026-12-18T14:21:54+01:00",
+            "subject": "Use templated implementation"
         }
     ]
 }
