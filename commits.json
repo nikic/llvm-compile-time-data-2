@@ -342693,6 +342693,18 @@
             "author_name": "Matt\u00e9o Rizza Murgier",
             "commit_date": "2026-12-19T17:26:52+01:00",
             "subject": "[mlir][ArithToSPIRV] Remove redundant cmpf folding logic (#254145)"
+        },
+        {
+            "hash": "4dd411960b6c9b5a19d7922e194a79b2d475276c",
+            "author_name": "Simon Pilgrim",
+            "commit_date": "2026-12-19T16:31:15Z",
+            "subject": "[X86] Add test showing failure to push FREEZE through VPPERM nodes (#254470)"
+        },
+        {
+            "hash": "11202cf2c45561650dc2955933524124ba3ec564",
+            "author_name": "Aditya Roy Chowdhury",
+            "commit_date": "2026-12-19T16:34:56Z",
+            "subject": "[X86] Add SchedWriteShuffle256 for VALIGND\/Q, remove redundant overrides, fix znver4 (#254259)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -375523,6 +375535,26 @@
             "author_name": "Haojian Wu",
             "commit_date": "2026-12-19T16:03:40Z",
             "subject": "[clang][AST] Cache DeclContext::isDependentContext() in DeclContextBitfields (NFC)"
+        }
+    ],
+    "llvmbot\/perf\/pr-254480": [
+        {
+            "hash": "1e21607872dddd5c6e23165a9c227b48d39ea814",
+            "author_name": "Matt\u00e9o Rizza Murgier",
+            "commit_date": "2026-12-19T17:26:52+01:00",
+            "subject": "[mlir][ArithToSPIRV] Remove redundant cmpf folding logic (#254145)"
+        },
+        {
+            "hash": "58c9cc03592563b31f55a7e22152134ad924d307",
+            "author_name": "llvmbot",
+            "commit_date": "2026-12-20T00:29:44+08:00",
+            "subject": "Stacked PR base at cbede22a2be5bd51b6148c46eeba3fda91fa819a"
+        },
+        {
+            "hash": "22879e072f88662173597959767a97e3eee69f9e",
+            "author_name": "ChenMiaoi",
+            "commit_date": "2026-12-19T16:35:10Z",
+            "subject": "[clang][Lex] Implement CWG2639 on newlines after translation phase 1 (#\u200b254480)"
         }
     ]
 }
