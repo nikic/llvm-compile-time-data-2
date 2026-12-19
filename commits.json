@@ -342471,6 +342471,18 @@
             "author_name": "Mircea Trofin",
             "commit_date": "2026-12-19T06:03:01Z",
             "subject": "[ctx_profile] Don't instrument presplit coroutines (#253432)"
+        },
+        {
+            "hash": "d2930d998068498d9808f85916312eb7e24d3cac",
+            "author_name": "Zeyi Xu",
+            "commit_date": "2026-12-19T14:25:13+08:00",
+            "subject": "[RISC-V][P-ext] Add PADD.WS\/HS\/BS to hasAllNBitUsers (#254008)"
+        },
+        {
+            "hash": "c257251cb02d5c5e5aecaf6bff93c397f54eaff2",
+            "author_name": "Jianhui Li",
+            "commit_date": "2026-12-18T22:25:45-08:00",
+            "subject": "[mlir][xegpu] Lower transfer_read from column-major memrefs (#253109)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -375183,6 +375195,34 @@
             "author_name": "anematode",
             "commit_date": "2026-12-18T16:37:55Z",
             "subject": "[llvm] Make dyn_cast null assertion always unreachable() (#\u200b253807)"
+        }
+    ],
+    "hokein\/perf\/file-characteristic-dedup": [
+        {
+            "hash": "7489f6cdd6489de57c017513493a2b32dc95880f",
+            "author_name": "Charles Zablit",
+            "commit_date": "2026-12-16T12:58:25Z",
+            "subject": "[lldb] Check for duplicate XML attributes with a linear scan (#252307)"
+        },
+        {
+            "hash": "80e5ac38eae48fb70948843cf8fbf13f92476420",
+            "author_name": "Haojian Wu",
+            "commit_date": "2026-12-19T06:24:35Z",
+            "subject": "[clang][Basic] Avoid redundant SLocEntry lookups in getFileCharacteristic, isInMainFile, and getCharacterData"
+        }
+    ],
+    "hokein\/perf\/presumed-loc-dedup": [
+        {
+            "hash": "7489f6cdd6489de57c017513493a2b32dc95880f",
+            "author_name": "Charles Zablit",
+            "commit_date": "2026-12-16T12:58:25Z",
+            "subject": "[lldb] Check for duplicate XML attributes with a linear scan (#252307)"
+        },
+        {
+            "hash": "deb073f90c0f76e62f401bd7510416b48621b1cb",
+            "author_name": "Haojian Wu",
+            "commit_date": "2026-12-18T08:08:45Z",
+            "subject": "[clang][Basic] Avoid redundant SLocEntry lookups in getPresumedLoc and getColumnNumber"
         }
     ]
 }
