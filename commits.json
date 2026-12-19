@@ -342675,6 +342675,18 @@
             "author_name": "Simon Pilgrim",
             "commit_date": "2026-12-19T15:33:40Z",
             "subject": "[X86] More aggressively peek through CTPOP(MOVMSK(SHUFFLE(X))) (#254453)"
+        },
+        {
+            "hash": "20732e2568329be2279dabd837a1c9127d69fba4",
+            "author_name": "David Green",
+            "commit_date": "2026-12-19T15:57:02Z",
+            "subject": "[ARM][MVE] Protect against i64 active.lane.masks (#254472)"
+        },
+        {
+            "hash": "7af54078819262d464a67393fb76e1d55bfc91cc",
+            "author_name": "Shilei Tian",
+            "commit_date": "2026-12-19T11:04:07-05:00",
+            "subject": "[NFC][InstCombine] Match null pointers explicitly (#253545)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -375491,6 +375503,20 @@
             "author_name": "Haojian Wu",
             "commit_date": "2026-12-19T15:43:44Z",
             "subject": "[clang][AST] Inline Decl::castFromDeclContext\/castToDeclContext via constexpr offset table (NFC)"
+        }
+    ],
+    "hokein\/perf\/declcontext-cache-is-dependent": [
+        {
+            "hash": "7489f6cdd6489de57c017513493a2b32dc95880f",
+            "author_name": "Charles Zablit",
+            "commit_date": "2026-12-16T12:58:25Z",
+            "subject": "[lldb] Check for duplicate XML attributes with a linear scan (#252307)"
+        },
+        {
+            "hash": "e9403aafa2eb54c45d91c66768975428b8a55872",
+            "author_name": "Haojian Wu",
+            "commit_date": "2026-12-19T16:03:40Z",
+            "subject": "[clang][AST] Cache DeclContext::isDependentContext() in DeclContextBitfields (NFC)"
         }
     ]
 }
