@@ -342813,6 +342813,12 @@
             "author_name": "Fangrui Song",
             "commit_date": "2026-12-19T19:14:52-08:00",
             "subject": "[ELF] Merge RelocationBaseSection into RelocationSection. NFC (#254535)"
+        },
+        {
+            "hash": "3425b5ceb203a45600f9a0a0f0a790afb4b7a87b",
+            "author_name": "Fangrui Song",
+            "commit_date": "2026-12-19T19:24:56-08:00",
+            "subject": "[ELF] Merge RelrBaseSection into RelrSection. NFC (#254537)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -375711,6 +375717,20 @@
             "author_name": "chandlerc",
             "commit_date": "2026-12-20T01:32:44Z",
             "subject": "[libc++][lldb] Use an 8-ary union tree for wide `std::variant` (#\u200b254523)"
+        }
+    ],
+    "llvmbot\/perf\/pr-254538": [
+        {
+            "hash": "3425b5ceb203a45600f9a0a0f0a790afb4b7a87b",
+            "author_name": "Fangrui Song",
+            "commit_date": "2026-12-19T19:24:56-08:00",
+            "subject": "[ELF] Merge RelrBaseSection into RelrSection. NFC (#254537)"
+        },
+        {
+            "hash": "405fd9e61405daa1b80a49b9d13c6a2b2e590433",
+            "author_name": "chandlerc",
+            "commit_date": "2026-12-20T03:28:18Z",
+            "subject": "[Clang][Sema] Prune dominated built-in arithmetic operator candidates (#\u200b254538)"
         }
     ]
 }
