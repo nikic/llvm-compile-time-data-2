@@ -375880,5 +375880,19 @@
             "commit_date": "2026-12-20T09:19:28Z",
             "subject": "[clang][AST] Store DeclarationNameLoc as an optional trailing object in DeclRefExpr (NFC)"
         }
+    ],
+    "hokein\/perf\/declcontext-cached-ast-context": [
+        {
+            "hash": "1cee6e26fc8f9bb57516bde3f69b4158776f3be0",
+            "author_name": "Luke Lau",
+            "commit_date": "2026-12-20T09:09:15Z",
+            "subject": "[IR][llubi] Use default align of 1 on vp.load\/store\/gather\/scatter (#254177)"
+        },
+        {
+            "hash": "97a0fde8c7ccc91ba0c9f36aae6afb3b90129f70",
+            "author_name": "Haojian Wu",
+            "commit_date": "2026-12-20T09:21:59Z",
+            "subject": "[clang][AST] Use CachedASTContext directly in DeclContext::getParentASTContext (NFC)"
+        }
     ]
 }
