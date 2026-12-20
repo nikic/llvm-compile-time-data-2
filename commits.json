@@ -375680,5 +375680,19 @@
             "commit_date": "2026-12-19T23:19:39Z",
             "subject": "[clang][AST] Shrink CallExpr and subclasses to 24 bytes and cache CXXMemberCallExpr BeginLoc (NFC)"
         }
+    ],
+    "llvmbot\/perf\/pr-254523": [
+        {
+            "hash": "941f09e4a45df78cc7eee1878995a53398b35ee8",
+            "author_name": "Brad Smith",
+            "commit_date": "2026-12-19T20:24:24-05:00",
+            "subject": "[Mips] Disassemble microMIPS ldc1, sdc1 and c.cond.d with 64-bit FPRs (#252258)"
+        },
+        {
+            "hash": "634a1c8d7bfcfc5729844106d5e6dc270542d49f",
+            "author_name": "chandlerc",
+            "commit_date": "2026-12-20T01:32:44Z",
+            "subject": "[libc++][lldb] Use an 8-ary union tree for wide `std::variant` (#\u200b254523)"
+        }
     ]
 }
