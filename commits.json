@@ -343695,6 +343695,24 @@
             "author_name": "Ramkumar Ramachandra",
             "commit_date": "2026-12-21T12:19:43Z",
             "subject": "[VPlan] Rework canConstantBeExtended (NFC) (#254194)"
+        },
+        {
+            "hash": "abd853c2595f06a657c40045184166053c4da621",
+            "author_name": "Dmitry Makogon",
+            "commit_date": "2026-12-21T17:26:20+05:00",
+            "subject": "[LoopPredication] Ignore exits to deopt in profitability check (#233540)"
+        },
+        {
+            "hash": "15a3b25bb5e278d83f0d38e207db801ac9d33946",
+            "author_name": "Brad Smith",
+            "commit_date": "2026-12-21T12:27:41Z",
+            "subject": "[clang][Mips] Report the same EH data registers as GCC (#254883)"
+        },
+        {
+            "hash": "0bd556eb520c255bb95d84d697214d9ab5825804",
+            "author_name": "Jack Slingsby",
+            "commit_date": "2026-12-21T12:30:21Z",
+            "subject": "[mlir][SPIR-V] Update spvasm target tests to use REQUIRES (nfc) (#254247)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -376761,6 +376779,20 @@
             "author_name": "hokein",
             "commit_date": "2026-12-21T10:41:31Z",
             "subject": "[clang][AST] Store DeclarationNameLoc as an optional trailing object in DeclRefExpr (#\u200b254852)"
+        }
+    ],
+    "llvmbot\/perf\/pr-252655": [
+        {
+            "hash": "7b622d0298d0ddc25c4a5e13eecc61cd71cba91a",
+            "author_name": "Julian Zhu",
+            "commit_date": "2026-12-21T18:35:24+08:00",
+            "subject": "[Mips] Select RECIP.fmt and RSQRT.fmt on R6 (#252790)"
+        },
+        {
+            "hash": "e7b8b7a7df299ab8a3daa505551987bba878122c",
+            "author_name": "cfbolz",
+            "commit_date": "2026-12-21T12:29:08Z",
+            "subject": "[KnownBits] Compute exact known bits for ctlz (#\u200b252655)"
         }
     ]
 }
