@@ -343797,6 +343797,18 @@
             "author_name": "Chen Miao",
             "commit_date": "2026-12-21T13:34:27Z",
             "subject": "[clang][Preprocessor] Add regression test for -Wunused-macros on .S files (#254907)"
+        },
+        {
+            "hash": "7fd6fbbd5beabf1cb2d0ccbfb3235d53a79dc878",
+            "author_name": "Simon Pilgrim",
+            "commit_date": "2026-12-21T13:40:44Z",
+            "subject": "[X86] Limit concat(extract_subvector(x,lo), extract_subvector(x,hi)) --> extract_subvector(x,lo) to legal source types (#254625)"
+        },
+        {
+            "hash": "9f38bfd3f1ada07e1c90d4c0243af1bde7eddacd",
+            "author_name": "Barbara Mitic",
+            "commit_date": "2026-12-21T14:48:58+01:00",
+            "subject": "[AMDGPU][InstCombine] Wrap out-of-range wave.shuffle lane indices (#251407)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -376877,6 +376889,20 @@
             "author_name": "cfbolz",
             "commit_date": "2026-12-21T12:29:08Z",
             "subject": "[KnownBits] Compute exact known bits for ctlz (#\u200b252655)"
+        }
+    ],
+    "llvmbot\/perf\/pr-254913": [
+        {
+            "hash": "d030853adbbd3c3087650f6d4e7645dbe6804e25",
+            "author_name": "Ebuka Ezike",
+            "commit_date": "2026-12-21T13:00:57Z",
+            "subject": "[lldb-dap][test] Fix flaky evaluate and variable tests. (#254712)"
+        },
+        {
+            "hash": "066e2ec3b523d3d95ac2f5ccef108689c2716d11",
+            "author_name": "ckrbl",
+            "commit_date": "2026-12-21T13:42:21Z",
+            "subject": "[SCCP][GVN] Reserve vectors with known sizes (NFC) (#\u200b254913)"
         }
     ]
 }
