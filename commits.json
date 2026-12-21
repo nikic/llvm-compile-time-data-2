@@ -343917,6 +343917,24 @@
             "author_name": "\u00d6mer Sinan A\u011facan",
             "commit_date": "2026-12-21T16:56:18+01:00",
             "subject": "[Loads] Check for underflows in `ConstGlobalLoad::fromLoadInst` (#254034)"
+        },
+        {
+            "hash": "61c56f5cee557cc01addeb40cf3448d3847ad0c9",
+            "author_name": "\u0141ukasz Plewa",
+            "commit_date": "2026-12-21T17:00:14+01:00",
+            "subject": "[Offload] Document symbol API contract (#254158)"
+        },
+        {
+            "hash": "1f5c2f78ce53062bde12b919d869fc5d96596b05",
+            "author_name": "tfzee",
+            "commit_date": "2026-12-21T16:04:44Z",
+            "subject": "[SLP] Fix nondeterminism when summing saturated InstructionCosts (#253208)"
+        },
+        {
+            "hash": "7042aa1210ad913ec30702e3410cff78e48dd163",
+            "author_name": "Alexey Bataev",
+            "commit_date": "2026-12-21T11:09:43-05:00",
+            "subject": "[SLP][NFC]Add test for extract subvector cost, NFC"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -377045,6 +377063,20 @@
             "author_name": "Antonio Frighetto",
             "commit_date": "2026-12-21T15:52:48+01:00",
             "subject": "[SCEV] adjust threshold"
+        }
+    ],
+    "llvmbot\/perf\/pr-251947": [
+        {
+            "hash": "50695d318880ead144fa42f72e28437e546bd401",
+            "author_name": "\u00d6mer Sinan A\u011facan",
+            "commit_date": "2026-12-21T16:56:18+01:00",
+            "subject": "[Loads] Check for underflows in `ConstGlobalLoad::fromLoadInst` (#254034)"
+        },
+        {
+            "hash": "1fd4af7c31cc6f229c1cebfa4082944bc15f718d",
+            "author_name": "RKSimon",
+            "commit_date": "2026-12-21T16:02:05Z",
+            "subject": "[DAG] visitFREEZE - add multiple operand handling to logic ops (#\u200b251947)"
         }
     ]
 }
