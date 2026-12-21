@@ -343557,6 +343557,54 @@
             "author_name": "Julian Zhu",
             "commit_date": "2026-12-21T18:35:24+08:00",
             "subject": "[Mips] Select RECIP.fmt and RSQRT.fmt on R6 (#252790)"
+        },
+        {
+            "hash": "30dea74129b999f9d4da7d2f8cda63973930bf94",
+            "author_name": "Macro Terra",
+            "commit_date": "2026-12-21T18:39:36+08:00",
+            "subject": "[Clang][NFC] Re-enable MS ABI block template initializer tests (#241906)"
+        },
+        {
+            "hash": "de9950be000666a9f26d548424b085f36a908719",
+            "author_name": "Nikita Popov",
+            "commit_date": "2026-12-21T11:47:23+01:00",
+            "subject": "[BasicAA] Use the isObjectSmallerThan logic only for non-equal objects (#254833)"
+        },
+        {
+            "hash": "a06b4e7a52ccbddb1dad5c8243f77dc22061dbf0",
+            "author_name": "Sendao Yan",
+            "commit_date": "2026-12-21T10:51:37Z",
+            "subject": "[clang][test] Disable leak detection in the macro source-location overflow test (#254836)"
+        },
+        {
+            "hash": "7324c6afc77affb6698a62a7550c3553c2a1c152",
+            "author_name": "Oliver Hunt",
+            "commit_date": "2026-12-21T02:53:40-08:00",
+            "subject": "[clang][codegen] Fix mangling for dependent decltype of non-overloadable unary ops (#254508)"
+        },
+        {
+            "hash": "4bde1ab12db77827034f9b5a5f261b93d0fe219f",
+            "author_name": "Haojian Wu",
+            "commit_date": "2026-12-21T11:58:05+01:00",
+            "subject": "[clang] Avoid redundant SLocEntry lookups in getFileCharacteristic, isInMainFile, and getCharacterData (#254437)"
+        },
+        {
+            "hash": "6bab1921b8a87fe2e78fec39825ef3b2243d4fe7",
+            "author_name": "Luke Lau",
+            "commit_date": "2026-12-21T11:01:40Z",
+            "subject": "[ValueTracking] Handle vscale in canCreateUndefOrPoison (#254606)"
+        },
+        {
+            "hash": "2243a1a4dea17fc99d3f7adc644147924ac2da28",
+            "author_name": "Yongqiang Tian",
+            "commit_date": "2026-12-21T22:07:33+11:00",
+            "subject": "[lldb][Linux] Wait for the attach SIGSTOP when attaching during exec (#253938)"
+        },
+        {
+            "hash": "442394a6a3c30f823b4fb7618936c0562ed5d3eb",
+            "author_name": "Igor Gorban",
+            "commit_date": "2026-12-21T12:08:03+01:00",
+            "subject": "[InferAddressSpaces] Don't narrow ordered icmps across non-noop casts (#252720)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -376417,10 +376465,10 @@
             "subject": "[IR][llubi] Use default align of 1 on vp.load\/store\/gather\/scatter (#254177)"
         },
         {
-            "hash": "9639dec6d3ab91b0c574a0677ebba1bdb40ff9d9",
+            "hash": "1f6d91df008421285e864c07e186b7a102b385ba",
             "author_name": "Haojian Wu",
-            "commit_date": "2026-12-21T10:29:57Z",
-            "subject": "[clang][Basic] Factor out SourceManager::resolvePresumedFile helper (NFC)"
+            "commit_date": "2026-12-21T10:51:21Z",
+            "subject": "[clang][Basic] Factor out resolvePresumedFile helper in SourceManager.cpp (NFC)"
         }
     ],
     "hokein\/perf\/callexpr-size": [
@@ -376575,6 +376623,54 @@
             "author_name": "Haojian Wu",
             "commit_date": "2026-12-21T10:06:34Z",
             "subject": "[clang][AST] Move FunctionDecl::DefaultKWLoc to ASTContext side-table (NFC)"
+        }
+    ],
+    "antoniofrighetto\/perf\/scev-trip-count-executor-rework": [
+        {
+            "hash": "6bab1921b8a87fe2e78fec39825ef3b2243d4fe7",
+            "author_name": "Luke Lau",
+            "commit_date": "2026-12-21T11:01:40Z",
+            "subject": "[ValueTracking] Handle vscale in canCreateUndefOrPoison (#254606)"
+        },
+        {
+            "hash": "8a6735839b6c971f4f230f4d7796c0eac21756a3",
+            "author_name": "Antonio Frighetto",
+            "commit_date": "2026-12-21T12:07:09+01:00",
+            "subject": "[SCEV] tmp"
+        }
+    ],
+    "hokein\/perf\/get-presumed-filename": [
+        {
+            "hash": "1cee6e26fc8f9bb57516bde3f69b4158776f3be0",
+            "author_name": "Luke Lau",
+            "commit_date": "2026-12-20T09:09:15Z",
+            "subject": "[IR][llubi] Use default align of 1 on vp.load\/store\/gather\/scatter (#254177)"
+        },
+        {
+            "hash": "1f6d91df008421285e864c07e186b7a102b385ba",
+            "author_name": "Haojian Wu",
+            "commit_date": "2026-12-21T10:51:21Z",
+            "subject": "[clang][Basic] Factor out resolvePresumedFile helper in SourceManager.cpp (NFC)"
+        },
+        {
+            "hash": "2b5ecd00f53be83f715ac5d3450a1cdc07be6909",
+            "author_name": "Haojian Wu",
+            "commit_date": "2026-12-21T10:52:02Z",
+            "subject": "[clang][Basic] Avoid getPresumedLoc in isWrittenIn* and isInSystemMacro"
+        }
+    ],
+    "llvmbot\/perf\/pr-254852": [
+        {
+            "hash": "159d2afbffc4dc0714a71f677d2c271b569f366c",
+            "author_name": "Lang Hames",
+            "commit_date": "2026-12-21T21:11:52+11:00",
+            "subject": "[orc-rt] Add IntervalMap::contains and IntervalSet::contains. (#254848)"
+        },
+        {
+            "hash": "b8ab3adab3d37d21a37ee6b66e4f9d73573f0c06",
+            "author_name": "hokein",
+            "commit_date": "2026-12-21T10:41:31Z",
+            "subject": "[clang][AST] Store DeclarationNameLoc as an optional trailing object in DeclRefExpr (#\u200b254852)"
         }
     ]
 }
