@@ -343419,6 +343419,12 @@
             "author_name": "Antonio Frighetto",
             "commit_date": "2026-12-21T08:56:38+01:00",
             "subject": "[GVN] Add support for select dependencies in MSSA-based load elimination (#244142)"
+        },
+        {
+            "hash": "0b632afa2840192a0bab4273e5c1c133ad3b5d65",
+            "author_name": "Paul Murphy",
+            "commit_date": "2026-12-21T09:12:49+01:00",
+            "subject": "[PowerPC] Avoid narrowing loads for pc-rel got addresses (#252493)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -376407,6 +376413,34 @@
             "author_name": "chandlerc",
             "commit_date": "2026-12-21T07:37:44Z",
             "subject": "[Clang][AST] Cache the built `LinkageComputer` on the `ASTContext` (#\u200b254811)"
+        }
+    ],
+    "hokein\/perf\/memberexpr-trailing-dnloc": [
+        {
+            "hash": "1cee6e26fc8f9bb57516bde3f69b4158776f3be0",
+            "author_name": "Luke Lau",
+            "commit_date": "2026-12-20T09:09:15Z",
+            "subject": "[IR][llubi] Use default align of 1 on vp.load\/store\/gather\/scatter (#254177)"
+        },
+        {
+            "hash": "943bf04ba91e85ad3761fca1b2bb7917dd2e4e47",
+            "author_name": "Haojian Wu",
+            "commit_date": "2026-12-21T08:15:54Z",
+            "subject": "[clang][AST] Store DeclarationNameLoc as an optional trailing object in MemberExpr (NFC)"
+        }
+    ],
+    "llvmbot\/perf\/pr-254822": [
+        {
+            "hash": "0b632afa2840192a0bab4273e5c1c133ad3b5d65",
+            "author_name": "Paul Murphy",
+            "commit_date": "2026-12-21T09:12:49+01:00",
+            "subject": "[PowerPC] Avoid narrowing loads for pc-rel got addresses (#252493)"
+        },
+        {
+            "hash": "192d81ef055eb5c050f469d74f2aa16c8464af90",
+            "author_name": "chandlerc",
+            "commit_date": "2026-12-21T08:24:02Z",
+            "subject": "[Transforms] Pass `DEBUG_TYPE` to a ctor to make `InstructionWorklist.h` modular (#\u200b254822)"
         }
     ]
 }
