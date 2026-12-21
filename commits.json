@@ -343605,6 +343605,18 @@
             "author_name": "Igor Gorban",
             "commit_date": "2026-12-21T12:08:03+01:00",
             "subject": "[InferAddressSpaces] Don't narrow ordered icmps across non-noop casts (#252720)"
+        },
+        {
+            "hash": "7f00690243a6100ea9719e87b1f570114bd6def9",
+            "author_name": "Shreya Agrawal",
+            "commit_date": "2026-12-21T11:13:39Z",
+            "subject": "[IR][Verifier] Forbid zero-sized types as memset.pattern values (#254831)"
+        },
+        {
+            "hash": "e08ee87de706562dc193e45d61ffa864d1b601bb",
+            "author_name": "Michael Platings",
+            "commit_date": "2026-12-21T11:18:41Z",
+            "subject": "[mlir][MathToSPIRV] Add support for i64 math.ctlz (#253457)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -376459,15 +376471,15 @@
     ],
     "hokein\/perf\/presumed-filename": [
         {
-            "hash": "1cee6e26fc8f9bb57516bde3f69b4158776f3be0",
+            "hash": "6bab1921b8a87fe2e78fec39825ef3b2243d4fe7",
             "author_name": "Luke Lau",
-            "commit_date": "2026-12-20T09:09:15Z",
-            "subject": "[IR][llubi] Use default align of 1 on vp.load\/store\/gather\/scatter (#254177)"
+            "commit_date": "2026-12-21T11:01:40Z",
+            "subject": "[ValueTracking] Handle vscale in canCreateUndefOrPoison (#254606)"
         },
         {
-            "hash": "1f6d91df008421285e864c07e186b7a102b385ba",
+            "hash": "2bbad5d8f2666a1a28bb303618515b339cc8597d",
             "author_name": "Haojian Wu",
-            "commit_date": "2026-12-21T10:51:21Z",
+            "commit_date": "2026-12-21T11:03:21Z",
             "subject": "[clang][Basic] Factor out resolvePresumedFile helper in SourceManager.cpp (NFC)"
         }
     ],
@@ -376641,21 +376653,21 @@
     ],
     "hokein\/perf\/get-presumed-filename": [
         {
-            "hash": "1cee6e26fc8f9bb57516bde3f69b4158776f3be0",
+            "hash": "6bab1921b8a87fe2e78fec39825ef3b2243d4fe7",
             "author_name": "Luke Lau",
-            "commit_date": "2026-12-20T09:09:15Z",
-            "subject": "[IR][llubi] Use default align of 1 on vp.load\/store\/gather\/scatter (#254177)"
+            "commit_date": "2026-12-21T11:01:40Z",
+            "subject": "[ValueTracking] Handle vscale in canCreateUndefOrPoison (#254606)"
         },
         {
-            "hash": "1f6d91df008421285e864c07e186b7a102b385ba",
+            "hash": "2bbad5d8f2666a1a28bb303618515b339cc8597d",
             "author_name": "Haojian Wu",
-            "commit_date": "2026-12-21T10:51:21Z",
+            "commit_date": "2026-12-21T11:03:21Z",
             "subject": "[clang][Basic] Factor out resolvePresumedFile helper in SourceManager.cpp (NFC)"
         },
         {
-            "hash": "2b5ecd00f53be83f715ac5d3450a1cdc07be6909",
+            "hash": "9157fdc89754f26c72ceee88ce6d890f3b8421f8",
             "author_name": "Haojian Wu",
-            "commit_date": "2026-12-21T10:52:02Z",
+            "commit_date": "2026-12-21T11:03:26Z",
             "subject": "[clang][Basic] Avoid getPresumedLoc in isWrittenIn* and isInSystemMacro"
         }
     ],
