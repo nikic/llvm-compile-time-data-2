@@ -345459,6 +345459,18 @@
             "author_name": "Arseniy Obolenskiy",
             "commit_date": "2026-12-22T20:31:33Z",
             "subject": "[SPIR-V] Reject operands whose capabilities are unavailable (#254311)"
+        },
+        {
+            "hash": "3aacc2ee91cace20d514c2fcba7373c48ba20f4e",
+            "author_name": "Pawe\u0142 Bylica",
+            "commit_date": "2026-12-22T20:32:53Z",
+            "subject": "[X86] Fold shuffles that only use known-zero elements (#248449)"
+        },
+        {
+            "hash": "938ca5cb5a32008165600373e48803b50fb04e4c",
+            "author_name": "Nico Weber",
+            "commit_date": "2026-12-22T15:36:21-05:00",
+            "subject": "[lld][MachO] Simplify loading of lazy files found in a level (#253023)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -378859,6 +378871,32 @@
             "author_name": "Florian Hahn",
             "commit_date": "2026-12-22T19:45:54Z",
             "subject": "[AArch64] Only check the base register in ld\/st update scans (NFC)."
+        }
+    ],
+    "davidbolvansky\/perf\/regalloc-split-cost": [
+        {
+            "hash": "695352fb856f234547a8421c9be9624f900dcc44",
+            "author_name": "Anshil Gandhi",
+            "commit_date": "2026-12-22T18:00:44Z",
+            "subject": "[GlobalISel] Handle narrowing element bitcast in G_INSERT_VECTOR_ELT (#254647)"
+        },
+        {
+            "hash": "1cb92b2124546e9bd8029a1e4924198705de4625",
+            "author_name": "D\u00e1vid Bolvansk\u00fd",
+            "commit_date": "2026-12-22T21:10:53+01:00",
+            "subject": "[RegAllocGreedy] Remove an unused split-cost interference lookup"
+        },
+        {
+            "hash": "89aa7dce424e5a38bffcc03036f949f966035ae8",
+            "author_name": "D\u00e1vid Bolvansk\u00fd",
+            "commit_date": "2026-12-22T21:11:32+01:00",
+            "subject": "[RegAllocGreedy] Bound global split-cost accumulation"
+        },
+        {
+            "hash": "8d9c892b0e61367685af565e34f8b7eb8aa27c44",
+            "author_name": "D\u00e1vid Bolvansk\u00fd",
+            "commit_date": "2026-12-22T21:35:16+01:00",
+            "subject": "[RegAllocGreedy] Reuse equivalent region split problems"
         }
     ]
 }
