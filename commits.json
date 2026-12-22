@@ -344685,6 +344685,18 @@
             "author_name": "Kane Wang",
             "commit_date": "2026-12-22T16:03:37+08:00",
             "subject": "[GlobalISel] Use LLT::integer for pointer casts in call lowering (#255166)"
+        },
+        {
+            "hash": "63423c9a0918eae96cb70521493bd86b2c524972",
+            "author_name": "woruyu",
+            "commit_date": "2026-12-22T08:13:48Z",
+            "subject": "[DAGCombiner] Require nnan to fold X\/sqrt(X) to sqrt(X) (#240668)"
+        },
+        {
+            "hash": "e09e2d1bd4d7a4cc925bf7232aa6b7c001a2b012",
+            "author_name": "Rajat Bajpai",
+            "commit_date": "2026-12-22T13:49:33+05:30",
+            "subject": "[MLIR][NVVM] Add phase type support in mbarrier test\/try wait operations (#254447)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -377883,6 +377895,20 @@
             "author_name": "bababuck",
             "commit_date": "2026-12-22T07:19:24Z",
             "subject": "[Analysis] Handle add unbalanced reduction trees in computeSignBits() (#\u200b255040)"
+        }
+    ],
+    "hokein\/perf\/sourcemanager-4entry-cache": [
+        {
+            "hash": "bf22962b2d0378808dcfc840c2cf779832c5eb54",
+            "author_name": "Kuba (Brecka) Mracek",
+            "commit_date": "2026-12-22T08:00:29Z",
+            "subject": "[VectorUtils] Recognize compare of splats as a splat (#251189)"
+        },
+        {
+            "hash": "1101bef4e68e03b0e1fe4b35839919523ca12a4b",
+            "author_name": "Haojian Wu",
+            "commit_date": "2026-12-22T08:16:55Z",
+            "subject": "[clang][Basic] Replace SourceManager FileID cache with a shared 4-entry MRU cache (NFC)"
         }
     ]
 }
