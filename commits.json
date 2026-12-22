@@ -344949,6 +344949,12 @@
             "author_name": "tmunavver-code",
             "commit_date": "2026-12-22T13:07:17Z",
             "subject": "[DAG] expandUnalignedLoad - create OR with disjoint flag (#255038)"
+        },
+        {
+            "hash": "166de958b7622073e9198172e9786faae7aa43a3",
+            "author_name": "Nikita Popov",
+            "commit_date": "2026-12-22T14:08:38+01:00",
+            "subject": "[AsmParser] Check for invalid vector GEPs in parser (#254971)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -377991,21 +377997,15 @@
     ],
     "hokein\/perf\/get-presumed-filename": [
         {
-            "hash": "6bab1921b8a87fe2e78fec39825ef3b2243d4fe7",
-            "author_name": "Luke Lau",
-            "commit_date": "2026-12-21T11:01:40Z",
-            "subject": "[ValueTracking] Handle vscale in canCreateUndefOrPoison (#254606)"
+            "hash": "17fffdbb9bcc09195b85f7ce5fbc378c4ae681b1",
+            "author_name": "Cervol Liu",
+            "commit_date": "2026-12-22T08:02:05-05:00",
+            "subject": "[ADT] Enable MSVC empty-base optimization for ilist_iterator (#253933)"
         },
         {
-            "hash": "2bbad5d8f2666a1a28bb303618515b339cc8597d",
+            "hash": "fa65935985dad1d3d64131bf31cb986ce71fcafb",
             "author_name": "Haojian Wu",
-            "commit_date": "2026-12-21T11:03:21Z",
-            "subject": "[clang][Basic] Factor out resolvePresumedFile helper in SourceManager.cpp (NFC)"
-        },
-        {
-            "hash": "01cb6bd8dee64a110a2168fb628564ff66662d08",
-            "author_name": "Haojian Wu",
-            "commit_date": "2026-12-22T07:51:26Z",
+            "commit_date": "2026-12-22T13:04:22Z",
             "subject": "[clang][Basic] Avoid getPresumedLoc in isWrittenIn* helpers"
         }
     ],
