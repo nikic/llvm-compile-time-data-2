@@ -345309,6 +345309,66 @@
             "author_name": "Aiden Grossman",
             "commit_date": "2026-12-22T10:25:47-08:00",
             "subject": "[PISA] Port PreLegalizerCombinerPass to NewPM"
+        },
+        {
+            "hash": "23b2398d9bf19d12507b5a9e06940441d09a3fb9",
+            "author_name": "Simon Pilgrim",
+            "commit_date": "2026-12-22T18:27:06Z",
+            "subject": "[X86] Remove unnecessary WriteFAdd64Ld\\WriteFCmp64ZLd overrides (#255372)"
+        },
+        {
+            "hash": "44dc3567aa70e0a85bed10f27127f4d3415b8684",
+            "author_name": "Aiden Grossman",
+            "commit_date": "2026-12-22T10:27:20-08:00",
+            "subject": "[PISA] Port PostLegalizerCombinerPass to NewPM"
+        },
+        {
+            "hash": "ab31fa890bd761c12f36e7b4f081c448feca6927",
+            "author_name": "Aiden Grossman",
+            "commit_date": "2026-12-22T10:28:31-08:00",
+            "subject": "[PISA] Port ScopeSelectorPass to NewPM"
+        },
+        {
+            "hash": "979fbdf9eff49cfdcfbcbb64d21efb8ac830d4ce",
+            "author_name": "Aiden Grossman",
+            "commit_date": "2026-12-22T10:29:25-08:00",
+            "subject": "[PISA] Port CacheHintSelectorPass to NewPM"
+        },
+        {
+            "hash": "fbad4ae8118bd921aa2dbb3481c023e91a50b44a",
+            "author_name": "Aiden Grossman",
+            "commit_date": "2026-12-22T10:30:30-08:00",
+            "subject": "[PISA] Port LegalizeSubregAccess Pass to NewPM"
+        },
+        {
+            "hash": "a71ad242381024b422620c5c14473050b785d049",
+            "author_name": "Aiden Grossman",
+            "commit_date": "2026-12-22T10:31:44-08:00",
+            "subject": "[PISA] Port OptimizeSubregAccessPass to NewPM"
+        },
+        {
+            "hash": "0976bda85e53df8a7cd8b68ef5a74bcc87cafc25",
+            "author_name": "Aiden Grossman",
+            "commit_date": "2026-12-22T10:32:41-08:00",
+            "subject": "[PISA] Port OptimizeRedundantCopiesPass to NewPM"
+        },
+        {
+            "hash": "b01be565c006e178410971b6cce3e6eb2bad7b24",
+            "author_name": "Aiden Grossman",
+            "commit_date": "2026-12-22T10:33:34-08:00",
+            "subject": "[PISA] Port MarkConvergentNoMergePass to NewPM"
+        },
+        {
+            "hash": "f7236bb8db95f50c8c6ce721b49b41f60a3654a7",
+            "author_name": "Aiden Grossman",
+            "commit_date": "2026-12-22T10:34:27-08:00",
+            "subject": "[PISA] Port InsertLifetimeStartPass to NewPM"
+        },
+        {
+            "hash": "c7fd4c7bdb444bb5747c89401d97065e304aa6e9",
+            "author_name": "Aiden Grossman",
+            "commit_date": "2026-12-22T10:35:12-08:00",
+            "subject": "[PISA] Port PisaAsmPrinter to NewPM"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -378597,6 +378657,50 @@
             "author_name": "Younan Zhang",
             "commit_date": "2026-12-23T00:41:32+08:00",
             "subject": "[Clang][NFC] Reduce sizeof CodeSynthesisContext"
+        }
+    ],
+    "hokein\/perf\/sourcemanager-opts": [
+        {
+            "hash": "5321158b535a904e3628b5e2648489242ea1f631",
+            "author_name": "Deepak Shirke",
+            "commit_date": "2026-12-22T23:37:28+05:30",
+            "subject": "[RISCV][GISel] Legalize the remaining scalable vector fcmp predicates (#254620)"
+        },
+        {
+            "hash": "29d7e46df2711bd909298deb60ee7287f73c3f5c",
+            "author_name": "Haojian Wu",
+            "commit_date": "2026-12-22T18:19:16Z",
+            "subject": "[clang][Basic] Fast-path same-line and adjacent lookups in SourceManager::getLineNumber (NFC)"
+        },
+        {
+            "hash": "f8bfbb2710cb188a4946274dff32b15165ab65a0",
+            "author_name": "Haojian Wu",
+            "commit_date": "2026-12-22T18:19:35Z",
+            "subject": "[clang][Basic] Fast-path forward FileID stepping in SourceManager::getFileIDLocal (NFC)"
+        },
+        {
+            "hash": "6b9aa36baa19eddb2ae1dde852d663a3c9870d69",
+            "author_name": "Haojian Wu",
+            "commit_date": "2026-12-22T18:20:10Z",
+            "subject": "[clang][Basic] Avoid getPresumedLoc in getPresumedLineNumber and getPresumedColumnNumber (NFC)"
+        },
+        {
+            "hash": "a647d9a40cd11c99a084f04209d1bcc05a5e67c1",
+            "author_name": "Haojian Wu",
+            "commit_date": "2026-12-22T18:20:56Z",
+            "subject": "[clang][CodeGen] Avoid redundant getPresumedLoc calls in CGDebugInfo (NFC)"
+        },
+        {
+            "hash": "d38bb838c07e2525b26653a562b90440935bf10d",
+            "author_name": "Haojian Wu",
+            "commit_date": "2026-12-22T18:21:22Z",
+            "subject": "[clang][Basic] Cache last FileID and entry lookup in LineTableInfo (NFC)"
+        },
+        {
+            "hash": "f367f74cd391c7bbcf0b0e0f423475621000d99a",
+            "author_name": "Haojian Wu",
+            "commit_date": "2026-12-22T18:21:39Z",
+            "subject": "[clang][Basic] Increase IBTUCache capacity in SourceManager (NFC)"
         }
     ]
 }
