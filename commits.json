@@ -345549,6 +345549,48 @@
             "author_name": "Alexey Bataev",
             "commit_date": "2026-12-22T17:03:21-05:00",
             "subject": "[SLP][NFC]Add extra tests for incorrect undef\/poison analysis in constexprs, NFC"
+        },
+        {
+            "hash": "2025e780b0aac902411f9386dd3236215dc3c567",
+            "author_name": "Brad Smith",
+            "commit_date": "2026-12-22T17:08:19-05:00",
+            "subject": "[lldb][NetBSD] Add NetBSD to is_thread_crashed() (#255422)"
+        },
+        {
+            "hash": "9898e25e4d6767b7b94ee05e4dcca81c9685b76a",
+            "author_name": "Alexey Bataev",
+            "commit_date": "2026-12-22T17:09:04-05:00",
+            "subject": "[SLP]Fix ConstantExpr and OOB reset in isUndefVector"
+        },
+        {
+            "hash": "a78dd67e0a916e4dc54f937c1cc404f2ae2cdf99",
+            "author_name": "Brad Smith",
+            "commit_date": "2026-12-22T17:09:51-05:00",
+            "subject": "[lldb][OpenBSD] Do not interrupt a process that is already stopped (#255189)"
+        },
+        {
+            "hash": "181cc4a5548b5af569120a86de737ac6033deffc",
+            "author_name": "Joel Walker",
+            "commit_date": "2026-12-22T17:10:21-05:00",
+            "subject": "[InstSimplify] Don't return a not with a poison element from a logical and (#255369)"
+        },
+        {
+            "hash": "4106ee491d7589bf6701706cc6f3786368ca0f7f",
+            "author_name": "Joel Walker",
+            "commit_date": "2026-12-22T17:10:31-05:00",
+            "subject": "[InstCombine] Don't fold nested selects with a poison element in the not (#255371)"
+        },
+        {
+            "hash": "5d1675970796bf4808bb1a10bddbb891542e8876",
+            "author_name": "Brad Smith",
+            "commit_date": "2026-12-22T17:10:37-05:00",
+            "subject": "[lldb][OpenBSD] Remove AllocateMemory() and DeallocateMemory() (#255399)"
+        },
+        {
+            "hash": "0e1c622cc690e7a0ebf25f911aceb98ef215af31",
+            "author_name": "Joel Walker",
+            "commit_date": "2026-12-22T17:10:41-05:00",
+            "subject": "[InstSimplify] Don't turn undef into poison when folding vector.insert (#255417)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
