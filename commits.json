@@ -345441,6 +345441,12 @@
             "author_name": "Chen Miao",
             "commit_date": "2026-12-22T19:48:14Z",
             "subject": "[clang][Preprocessor] Add regression test for suppressing C++20 varargs warning (#255356)"
+        },
+        {
+            "hash": "b2fee94371700b9bb68a18a90d885711ef4f0112",
+            "author_name": "alexioslyrakis-amd",
+            "commit_date": "2026-12-22T14:58:53-05:00",
+            "subject": "[GlobalISel] Add a demanded-bits target hook and use it for AMDGPU packed FP8\/BF8 (#240355)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -378773,6 +378779,74 @@
             "author_name": "Haojian Wu",
             "commit_date": "2026-12-22T18:21:39Z",
             "subject": "[clang][Basic] Increase IBTUCache capacity in SourceManager (NFC)"
+        }
+    ],
+    "fhahn\/perf\/ct3-4": [
+        {
+            "hash": "d328a61393c80f7f3f60cab8e232c7e4463ccd48",
+            "author_name": "Aiden Grossman",
+            "commit_date": "2026-12-22T11:15:32-08:00",
+            "subject": "[llvm-exegesis] Update getPrefLoopAlignment call (#255402)"
+        },
+        {
+            "hash": "099423e823c44b7d45d8decf49c147c4cb5213be",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-12-22T19:45:52Z",
+            "subject": "[LoopLoadElim] Skip LoopAccessInfo for loops without candidates."
+        },
+        {
+            "hash": "5a0232e35eec4023949029af5f0a3cbc05a8bedb",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-12-22T19:45:52Z",
+            "subject": "[AArch64] Avoid duplicated scan in tryToMergeLdStUpdate (NFC)."
+        },
+        {
+            "hash": "259aef750b8d70ded2fc910ef4be54868f3ea63e",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-12-22T19:45:53Z",
+            "subject": "[MachineLICM] Do not collect all exiting blocks (NFC)."
+        },
+        {
+            "hash": "a0c2bd53a029441b2530c7f655246c899aa72bce",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-12-22T19:45:53Z",
+            "subject": "[SelectOptimize] Skip inner loops without select groups."
+        },
+        {
+            "hash": "2bf2ac46cab9517d69af1f811fe0cca3b54b034e",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-12-22T19:45:53Z",
+            "subject": "[SelectOptimize] Use lazy block frequencies."
+        },
+        {
+            "hash": "50bc5040edf456c18f8fe16cdc3f69b7670961d6",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-12-22T19:45:53Z",
+            "subject": "[InterleavedLoadCombine] Only build MemorySSA with shufflevectors."
+        },
+        {
+            "hash": "7299596df98105f5ff4a345ce12f9f8e138fa019",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-12-22T19:45:53Z",
+            "subject": "[AArch64] Skip load\/store pairing with fewer than 2 candidates (NFC)."
+        },
+        {
+            "hash": "ad1df86ff210b0093ddf51b66d97b0ae93de897c",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-12-22T19:45:53Z",
+            "subject": "[RegAllocGreedy] Skip split candidates with the same interference (NFC)."
+        },
+        {
+            "hash": "9877030c5559ae55834c5aa7d68ecfe6aceef661",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-12-22T19:45:54Z",
+            "subject": "[MemDep] Avoid alias queries for loads of different objects."
+        },
+        {
+            "hash": "2369445035bbe56ccc6ac10543e7722ff7cb0604",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-12-22T19:45:54Z",
+            "subject": "[AArch64] Only check the base register in ld\/st update scans (NFC)."
         }
     ]
 }
