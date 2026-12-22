@@ -345063,6 +345063,24 @@
             "author_name": "Matt Arsenault",
             "commit_date": "2026-12-22T23:17:03+08:00",
             "subject": "AMDGPU: Test VOPD dot2acc rejection for gfx1250 and derived targets (#255288)"
+        },
+        {
+            "hash": "862d89a762c94b37c38e677631140a097881ff0c",
+            "author_name": "Nerixyz",
+            "commit_date": "2026-12-22T15:20:22Z",
+            "subject": "[lldb] Move Python path setup definitions to `Config.h` (#251682)"
+        },
+        {
+            "hash": "0a1e11e9dec637d1bf1317e9155fb5f66d0195cf",
+            "author_name": "Matt Arsenault",
+            "commit_date": "2026-12-22T23:20:38+08:00",
+            "subject": "AMDGPU: Add 512B GL2 prefetch hint support for gfx1260 (#255246)"
+        },
+        {
+            "hash": "0bfbe831243a1e5996022f9dff49ae165f4983df",
+            "author_name": "Joel Walker",
+            "commit_date": "2026-12-22T10:30:59-05:00",
+            "subject": "[ValueTracking] Check that the phi is the shifted value in isNonZeroRecurrence (#255079)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -378265,15 +378283,15 @@
     ],
     "hokein\/perf\/sourcemanager-4entry-cache": [
         {
-            "hash": "bf22962b2d0378808dcfc840c2cf779832c5eb54",
-            "author_name": "Kuba (Brecka) Mracek",
-            "commit_date": "2026-12-22T08:00:29Z",
-            "subject": "[VectorUtils] Recognize compare of splats as a splat (#251189)"
+            "hash": "0a1e11e9dec637d1bf1317e9155fb5f66d0195cf",
+            "author_name": "Matt Arsenault",
+            "commit_date": "2026-12-22T23:20:38+08:00",
+            "subject": "AMDGPU: Add 512B GL2 prefetch hint support for gfx1260 (#255246)"
         },
         {
-            "hash": "1101bef4e68e03b0e1fe4b35839919523ca12a4b",
+            "hash": "eb43a824b3adf40e7a7520d7bdc4eb691fb6fbae",
             "author_name": "Haojian Wu",
-            "commit_date": "2026-12-22T08:16:55Z",
+            "commit_date": "2026-12-22T15:33:50Z",
             "subject": "[clang][Basic] Replace SourceManager FileID cache with a shared 4-entry MRU cache (NFC)"
         }
     ],
@@ -378333,9 +378351,9 @@
             "subject": "[SPIR-V] Give function pointers in constant composites the member type (#254276)"
         },
         {
-            "hash": "5bf50810c55bf564a4e440c7c6bce9d4bb50496f",
+            "hash": "db3042c8e558156a1b177143e476a0c01780b450",
             "author_name": "Haojian Wu",
-            "commit_date": "2026-12-22T15:18:30Z",
+            "commit_date": "2026-12-22T15:27:08Z",
             "subject": "[clang][Basic] Simplify and optimize SourceManager::isInSystemMacro (NFC)"
         }
     ]
