@@ -345141,6 +345141,30 @@
             "author_name": "Nico Weber",
             "commit_date": "2026-12-22T11:37:57-05:00",
             "subject": "[gn] port f590d11e7af8 (#255354)"
+        },
+        {
+            "hash": "a76f91b245e3e70ec46f733009f72badef7fd4b3",
+            "author_name": "Matt Arsenault",
+            "commit_date": "2026-12-22T16:43:34Z",
+            "subject": "AMDGPU: Allow th=7 in prefetch intrinsics for gfx1260 (#255247)"
+        },
+        {
+            "hash": "fae0a1832a127535ffd936b89c7e51670f3b30e0",
+            "author_name": "Vaisman",
+            "commit_date": "2026-12-22T17:45:35+01:00",
+            "subject": "[mlir][memref] Keep the alignment assumption when expanding strided metadata (#245537)"
+        },
+        {
+            "hash": "d5aca327840a549fc74dd91ea3c813bf43376f5a",
+            "author_name": "Mingming Liu",
+            "commit_date": "2026-12-22T08:46:00-08:00",
+            "subject": "[NFC][MemProf] Replace StrToIndexMap MapVector with DenseMap + SmallVector (#255095)"
+        },
+        {
+            "hash": "5bb5db3add99e03ca6fc5e616ff6123b12011113",
+            "author_name": "Ellis Hoag",
+            "commit_date": "2026-12-22T08:46:30-08:00",
+            "subject": "[lld][MachO] Change direct branch targets to ICF bodies (#239472)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -378415,6 +378439,20 @@
             "author_name": "Haojian Wu",
             "commit_date": "2026-12-22T15:27:08Z",
             "subject": "[clang][Basic] Simplify and optimize SourceManager::isInSystemMacro (NFC)"
+        }
+    ],
+    "zyn0217\/perf\/csc-reduce": [
+        {
+            "hash": "784ce18868d252f03fb90645cf13ae7b1ad679a4",
+            "author_name": "Jay Foad",
+            "commit_date": "2026-12-18T09:00:14Z",
+            "subject": "[DAGCombiner] Fix off-by-one in shift right of add folds (#253223)"
+        },
+        {
+            "hash": "179591098a1ddefc93e24cf989a60ca0dd458d06",
+            "author_name": "Younan Zhang",
+            "commit_date": "2026-12-23T00:41:32+08:00",
+            "subject": "[Clang][NFC] Reduce sizeof CodeSynthesisContext"
         }
     ]
 }
