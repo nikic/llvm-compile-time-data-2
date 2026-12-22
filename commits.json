@@ -344757,6 +344757,18 @@
             "author_name": "quic_pmpatgar",
             "commit_date": "2026-12-22T14:58:34+05:30",
             "subject": "[Hexagon] Fix v4i1\/v2i1 predicate lowering on Hexagon (#247609)"
+        },
+        {
+            "hash": "ac996f40b0008f551252b71e60bd6858c72295c7",
+            "author_name": "Julian Zhu",
+            "commit_date": "2026-12-22T17:32:25+08:00",
+            "subject": "[LoongArch] Lower ldexp to fscaleb (#251306)"
+        },
+        {
+            "hash": "3ba4dbd3adfc9f1c073e04dfa948eacd456bc29b",
+            "author_name": "Tomasz Do\u0142bniak",
+            "commit_date": "2026-12-22T17:32:49+08:00",
+            "subject": "[X86] Add Packed ML-DSA Butterfly instructions support (#253440)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -377969,6 +377981,20 @@
             "author_name": "Haojian Wu",
             "commit_date": "2026-12-22T08:16:55Z",
             "subject": "[clang][Basic] Replace SourceManager FileID cache with a shared 4-entry MRU cache (NFC)"
+        }
+    ],
+    "llvmbot\/perf\/pr-254055": [
+        {
+            "hash": "9bd925139ee961c8e594228ffe823f21f02adabd",
+            "author_name": "Jiaye Fang",
+            "commit_date": "2026-12-22T09:32:17+01:00",
+            "subject": "[BasicAA] Check the pointer's address space for dereferenceable_or_null (#255060)"
+        },
+        {
+            "hash": "80d8167c7e83e142b60317e70b71436d67ae4d75",
+            "author_name": "osa1",
+            "commit_date": "2026-12-22T09:38:42Z",
+            "subject": "[Loads] Allow strides smaller than the load size in `ConstGlobalLoad` (#\u200b254055)"
         }
     ]
 }
