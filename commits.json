@@ -345783,6 +345783,42 @@
             "author_name": "Thirumalai Shaktivel",
             "commit_date": "2026-12-23T09:40:34+05:30",
             "subject": "[flang][Driver] Support -f(no-)unsafe-math-optimizations (#253131)"
+        },
+        {
+            "hash": "f0602bbf0c7ed08115ad5a6fe56f8a9e9356758d",
+            "author_name": "lntue",
+            "commit_date": "2026-12-22T23:44:25-05:00",
+            "subject": "[libc][FPUtil][NFC] Rename Hypot.h to hypot.h (#255433)"
+        },
+        {
+            "hash": "9dcdaf57e159d5f7ef9b295de9eb13bfb77f03a3",
+            "author_name": "lntue",
+            "commit_date": "2026-12-22T23:44:25-05:00",
+            "subject": "[libc][FPUtil] Make fputil::hypot pure-integer constexpr (#255435)"
+        },
+        {
+            "hash": "5080106b167cc0133a96d3e49f137a86d7056ddc",
+            "author_name": "lntue",
+            "commit_date": "2026-12-22T23:44:26-05:00",
+            "subject": "[libc][math][NFC] Split double-precision hypot into double_eval and integer_eval. (#255438)"
+        },
+        {
+            "hash": "57d8dfb6f8a8da5a488f6b194b58897d8815e4ca",
+            "author_name": "lntue",
+            "commit_date": "2026-12-22T23:44:26-05:00",
+            "subject": "[libc][math] Fix rounding, ordering, and exception bugs in hypot_double_eval (#255439)"
+        },
+        {
+            "hash": "61395785b7e8904099f50ae7cffbd764478e2947",
+            "author_name": "lntue",
+            "commit_date": "2026-12-22T23:44:27-05:00",
+            "subject": "[libc][math] Add hardware-initialized accurate path to hypot_double_eval (#255440)"
+        },
+        {
+            "hash": "5380df1b35271375e97e49f8f77efef43bea68b7",
+            "author_name": "lntue",
+            "commit_date": "2026-12-22T23:44:27-05:00",
+            "subject": "[libc][math] Split single-precision hypotf into double_eval and integer_eval (#255441)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
