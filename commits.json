@@ -346023,6 +346023,48 @@
             "author_name": "Michael Kruse",
             "commit_date": "2026-12-23T12:12:18+01:00",
             "subject": "[Polly] Update isl to isl-0.28-125-ge93fcda6 (#255505)"
+        },
+        {
+            "hash": "2e2fef6d2a7986287acb0db6b8bf9e4140f74f9d",
+            "author_name": "Corentin Jabot",
+            "commit_date": "2026-12-23T11:21:35Z",
+            "subject": "[Clang] Fix escalation of incomplete specializations (#255227)"
+        },
+        {
+            "hash": "234321e03c6ad30ffe5e644a59a59ef938593bfb",
+            "author_name": "Matt Arsenault",
+            "commit_date": "2026-12-23T19:21:59+08:00",
+            "subject": "AMDGPU: Add tests for sign bit logic on the low half of an integer (#255552)"
+        },
+        {
+            "hash": "8cadf6928f70888c0981dca318886f5192c3b431",
+            "author_name": "Matt Arsenault",
+            "commit_date": "2026-12-23T19:21:59+08:00",
+            "subject": "AMDGPU: Do not report fneg as free for f16 vectors without legal f16 (#255553)"
+        },
+        {
+            "hash": "c58f676a308bed54b15d8ab7c8b83e9e1dbf1b5f",
+            "author_name": "Matt Arsenault",
+            "commit_date": "2026-12-23T19:22:00+08:00",
+            "subject": "DAG: Look through truncate when folding bitcasted FP sign logic (#255554)"
+        },
+        {
+            "hash": "931455b93e5bf2eeab5d5d2aec920e81c697540d",
+            "author_name": "Matt Arsenault",
+            "commit_date": "2026-12-23T19:22:01+08:00",
+            "subject": "AMDGPU: Add tests for multi-use sign bit logic under a truncate (#255555)"
+        },
+        {
+            "hash": "9dc047e86aa2afb3bea6580c5623cd8fc4d05bcc",
+            "author_name": "Matt Arsenault",
+            "commit_date": "2026-12-23T19:22:01+08:00",
+            "subject": "DAG: Require one use of sign logic folded under a truncate (#255556)"
+        },
+        {
+            "hash": "cb6c153f92d4b07440d7c7e504d3bf7ba50d855c",
+            "author_name": "Alexander Richardson",
+            "commit_date": "2026-12-23T11:26:47Z",
+            "subject": "[RISC-V][MC] Return bool from RISCVAsmParser pseudo-emission helpers. NFC (#255570)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
