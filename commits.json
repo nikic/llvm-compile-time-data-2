@@ -347163,6 +347163,12 @@
             "author_name": "Dmitry Makogon",
             "commit_date": "2026-12-24T15:12:20+05:00",
             "subject": "[RS4GC] Visit operand 1 of a shufflevector splat of operand 1  (#254277)"
+        },
+        {
+            "hash": "492d86be55f02c1464225841cd3f9ebbe6e81492",
+            "author_name": "Thom",
+            "commit_date": "2026-12-24T10:22:05Z",
+            "subject": "[mlir][memref] Do not fold strides equal to kDynamic in reinterpret_cast (#254680)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -380631,6 +380637,34 @@
             "author_name": "Xazax-hun",
             "commit_date": "2026-12-24T10:13:50Z",
             "subject": "[clang][NFC] Make the DeclarationNameLoc of DeclRefExpr optional (#\u200b246325)"
+        }
+    ],
+    "llvmbot\/perf\/pr-255921": [
+        {
+            "hash": "19bb47d0553ce2a64f66d7f881f2dd0525b12811",
+            "author_name": "Shengxin Pei",
+            "commit_date": "2026-12-24T10:17:24+08:00",
+            "subject": "Revert \"Disable the warning about replacing `assert` with `static_assert` in .clang-tidy\" (#255919)"
+        },
+        {
+            "hash": "56e410e40119f1098db4cee1d2a04da930341960",
+            "author_name": "tvolk131",
+            "commit_date": "2026-12-24T10:33:01Z",
+            "subject": "[ValueTracking] Match subtraction before cmpExcludesZero (NFC) (#\u200b255921)"
+        }
+    ],
+    "llvmbot\/perf\/pr-255950": [
+        {
+            "hash": "8b3ba5c2f7d224ad3a7bf451605e4faf2be9cbfa",
+            "author_name": "Matt Turner",
+            "commit_date": "2026-12-24T04:32:01Z",
+            "subject": "[PowerPC] Word-align a soft-float long double on the stack on 32-bit SVR4 (#246991)"
+        },
+        {
+            "hash": "021a512dd54ac9e963144d06d48b7e8572f55bc0",
+            "author_name": "tvolk131",
+            "commit_date": "2026-12-24T10:33:15Z",
+            "subject": "[BasicAA] Skip operand queries for calls without bundles (NFC) (#\u200b255950)"
         }
     ]
 }
