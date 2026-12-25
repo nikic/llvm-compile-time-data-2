@@ -347691,6 +347691,48 @@
             "author_name": "Igor Gorban",
             "commit_date": "2026-12-25T13:14:30+01:00",
             "subject": "[ValueTracking] Test unterminated block workaround with AtomicExpand (NFC) (#256149)"
+        },
+        {
+            "hash": "a3a5018e1c73c9d0eb46b009b9c9a2ae921ecac6",
+            "author_name": "Craig Topper",
+            "commit_date": "2026-12-25T08:01:19-08:00",
+            "subject": "[RISCV][GISel] Don't assert on invalid or zero shift amounts in selectSHXADDOp and selectSHXADD_UWOp. (#256125)"
+        },
+        {
+            "hash": "42d238a81339da52e03b89c70b55a5909ceb6cec",
+            "author_name": "lntue",
+            "commit_date": "2026-12-25T11:03:03-05:00",
+            "subject": "[libc][math][NFC] Move double-precision pow to pow_double_eval.h (#253281)"
+        },
+        {
+            "hash": "4947f80d53f635fffef5e05e2ec2caa4a46c9a75",
+            "author_name": "lntue",
+            "commit_date": "2026-12-25T11:03:04-05:00",
+            "subject": "[libc][math] Optimize correctly rounded double-precision pow in pow_double_eval. (#253285)"
+        },
+        {
+            "hash": "fc492c39ee7f5079bcedb446d69712d7fbe3d3d0",
+            "author_name": "lntue",
+            "commit_date": "2026-12-25T11:03:04-05:00",
+            "subject": "[libc][math] Add double_eval_fast implementation for pow(x, y) (#253287)"
+        },
+        {
+            "hash": "1bdeef9b7baf3656c69d24d8c5889ac2c102ec0b",
+            "author_name": "lntue",
+            "commit_date": "2026-12-25T11:03:04-05:00",
+            "subject": "[libc][math] Add double_eval_small implementation for pow(x, y) (#253288)"
+        },
+        {
+            "hash": "fca8b6ff162cb2518dd8f13ec5d285ea7c1d652f",
+            "author_name": "lntue",
+            "commit_date": "2026-12-25T11:03:05-05:00",
+            "subject": "[libc][math] Add exact fast paths for pow(10, n) and pow(2^k, n) (#255758)"
+        },
+        {
+            "hash": "222947bd011ec062bb3f2881949ffeab7f9a511b",
+            "author_name": "lntue",
+            "commit_date": "2026-12-25T11:03:05-05:00",
+            "subject": "[libc][math] Load pow fast-pass constants from a table on AArch64 (#255759)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
