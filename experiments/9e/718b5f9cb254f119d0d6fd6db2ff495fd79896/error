@@ -1,0 +1,223 @@
+MESSAGE: Execution of "sudo -u lctt-runner ./build_llvm_project_stage1.sh" failed
+
+STDOUT:
+/var/llvm-compile-time-tracker/llvm-project/clang/include/clang/CIR/IR/Diagnostics.h:48:66:   required from here
+   48 |   Diagnostic &operator<<(const Twine &s) { return *this << s.str(); }
+      |                                                                  ^
+/usr/include/c++/15/type_traits:3702:44: error: invalid use of incomplete type ‘class cir::Value’
+ 3702 |   inline constexpr bool is_convertible_v = __is_convertible(_From, _To);
+      |                                            ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /var/llvm-compile-time-tracker/llvm-project/clang/include/clang/CIR/IR/Operation.h:22:
+/var/llvm-compile-time-tracker/llvm-project/clang/include/clang/CIR/IR/Diagnostics.h:23:7: note: forward declaration of ‘class cir::Value’
+   23 | class Value;
+      |       ^~~~~
+[2374/3672] Building CXX object tools/clang/lib/CIR/IR/CMakeFiles/obj.clangCIRIR.dir/SideEffects.cpp.o
+FAILED: [code=1] tools/clang/lib/CIR/IR/CMakeFiles/obj.clangCIRIR.dir/SideEffects.cpp.o 
+CCACHE_CPP2=yes CCACHE_HASHDIR=yes CCACHE_SLOPPINESS=pch_defines,time_macros /usr/bin/ccache /usr/bin/c++ -D_GLIBCXX_USE_CXX11_ABI=1 -D_GNU_SOURCE -D__STDC_CONSTANT_MACROS -D__STDC_FORMAT_MACROS -D__STDC_LIMIT_MACROS -I/tmp/llvm-project-build-stage1/tools/clang/lib/CIR/IR -I/var/llvm-compile-time-tracker/llvm-project/clang/lib/CIR/IR -I/var/llvm-compile-time-tracker/llvm-project/clang/include -I/tmp/llvm-project-build-stage1/tools/clang/include -I/tmp/llvm-project-build-stage1/include -I/var/llvm-compile-time-tracker/llvm-project/llvm/include -fPIC -fno-semantic-interposition -fvisibility-inlines-hidden -Werror=date-time -Wall -Wextra -Wno-unused-parameter -Wwrite-strings -Wcast-qual -Wno-missing-field-initializers -pedantic -Wno-long-long -Wimplicit-fallthrough -Wno-maybe-uninitialized -Wno-nonnull -Wno-class-memaccess -Wno-dangling-reference -Wno-redundant-move -Wno-pessimizing-move -Wno-array-bounds -Wno-stringop-overread -Wno-dangling-pointer -Wno-noexcept-type -Wdelete-non-virtual-dtor -Wsuggest-override -Wno-comment -Wno-misleading-indentation -Wctad-maybe-unsupported -fdiagnostics-color -ffunction-sections -fdata-sections -fno-common -O3 -DNDEBUG -std=c++17 -fno-exceptions -funwind-tables -fno-rtti -MD -MT tools/clang/lib/CIR/IR/CMakeFiles/obj.clangCIRIR.dir/SideEffects.cpp.o -MF tools/clang/lib/CIR/IR/CMakeFiles/obj.clangCIRIR.dir/SideEffects.cpp.o.d -o tools/clang/lib/CIR/IR/CMakeFiles/obj.clangCIRIR.dir/SideEffects.cpp.o -c /var/llvm-compile-time-tracker/llvm-project/clang/lib/CIR/IR/SideEffects.cpp
+In file included from /usr/include/c++/15/bits/move.h:37,
+                 from /usr/include/c++/15/bits/stl_function.h:60,
+                 from /usr/include/c++/15/functional:51,
+                 from /var/llvm-compile-time-tracker/llvm-project/llvm/include/llvm/ADT/STLForwardCompat.h:21,
+                 from /var/llvm-compile-time-tracker/llvm-project/llvm/include/llvm/Support/MathExtras.h:16,
+                 from /var/llvm-compile-time-tracker/llvm-project/llvm/include/llvm/ADT/APInt.h:19,
+                 from /var/llvm-compile-time-tracker/llvm-project/llvm/include/llvm/ADT/APFloat.h:18,
+                 from /var/llvm-compile-time-tracker/llvm-project/clang/include/clang/CIR/IR/Support.h:16,
+                 from /var/llvm-compile-time-tracker/llvm-project/clang/include/clang/CIR/IR/Arena.h:16,
+                 from /var/llvm-compile-time-tracker/llvm-project/clang/include/clang/CIR/IR/Node.h:17,
+                 from /var/llvm-compile-time-tracker/llvm-project/clang/include/clang/CIR/IR/Context.h:12,
+                 from /var/llvm-compile-time-tracker/llvm-project/clang/include/clang/CIR/IR/Operation.h:21,
+                 from /var/llvm-compile-time-tracker/llvm-project/clang/include/clang/CIR/IR/SideEffects.h:17,
+                 from /var/llvm-compile-time-tracker/llvm-project/clang/lib/CIR/IR/SideEffects.cpp:9:
+/usr/include/c++/15/type_traits: In instantiation of ‘constexpr const bool std::is_convertible_v<std::__cxx11::basic_string<char>, cir::Value>’:
+/var/llvm-compile-time-tracker/llvm-project/clang/include/clang/CIR/IR/Diagnostics.h:65:52:   required by substitution of ‘template<class T> std::enable_if_t<((bool)((((((! is_integral_v<T>) && (! is_convertible_v<T, llvm::StringRef>)) && (! is_convertible_v<T, llvm::Twine>)) && (! is_convertible_v<T, cir::Attribute>)) && (! is_convertible_v<T, cir::Type>)) && (! is_convertible_v<T, cir::Value>))), cir::Diagnostic&> cir::Diagnostic::operator<<(const T&) [with T = std::__cxx11::basic_string<char>]’
+   65 |           !std::is_convertible_v<T, Type> && !std::is_convertible_v<T, Value>,
+      |                                               ~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~
+/var/llvm-compile-time-tracker/llvm-project/clang/include/clang/CIR/IR/Diagnostics.h:48:66:   required from here
+   48 |   Diagnostic &operator<<(const Twine &s) { return *this << s.str(); }
+      |                                                                  ^
+/usr/include/c++/15/type_traits:3702:44: error: invalid use of incomplete type ‘class cir::Value’
+ 3702 |   inline constexpr bool is_convertible_v = __is_convertible(_From, _To);
+      |                                            ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /var/llvm-compile-time-tracker/llvm-project/clang/include/clang/CIR/IR/Operation.h:22:
+/var/llvm-compile-time-tracker/llvm-project/clang/include/clang/CIR/IR/Diagnostics.h:23:7: note: forward declaration of ‘class cir::Value’
+   23 | class Value;
+      |       ^~~~~
+[2375/3672] Building CXX object tools/clang/lib/CIR/IR/CMakeFiles/obj.clangCIRIR.dir/AsmPrinter.cpp.o
+FAILED: [code=1] tools/clang/lib/CIR/IR/CMakeFiles/obj.clangCIRIR.dir/AsmPrinter.cpp.o 
+CCACHE_CPP2=yes CCACHE_HASHDIR=yes CCACHE_SLOPPINESS=pch_defines,time_macros /usr/bin/ccache /usr/bin/c++ -D_GLIBCXX_USE_CXX11_ABI=1 -D_GNU_SOURCE -D__STDC_CONSTANT_MACROS -D__STDC_FORMAT_MACROS -D__STDC_LIMIT_MACROS -I/tmp/llvm-project-build-stage1/tools/clang/lib/CIR/IR -I/var/llvm-compile-time-tracker/llvm-project/clang/lib/CIR/IR -I/var/llvm-compile-time-tracker/llvm-project/clang/include -I/tmp/llvm-project-build-stage1/tools/clang/include -I/tmp/llvm-project-build-stage1/include -I/var/llvm-compile-time-tracker/llvm-project/llvm/include -fPIC -fno-semantic-interposition -fvisibility-inlines-hidden -Werror=date-time -Wall -Wextra -Wno-unused-parameter -Wwrite-strings -Wcast-qual -Wno-missing-field-initializers -pedantic -Wno-long-long -Wimplicit-fallthrough -Wno-maybe-uninitialized -Wno-nonnull -Wno-class-memaccess -Wno-dangling-reference -Wno-redundant-move -Wno-pessimizing-move -Wno-array-bounds -Wno-stringop-overread -Wno-dangling-pointer -Wno-noexcept-type -Wdelete-non-virtual-dtor -Wsuggest-override -Wno-comment -Wno-misleading-indentation -Wctad-maybe-unsupported -fdiagnostics-color -ffunction-sections -fdata-sections -fno-common -O3 -DNDEBUG -std=c++17 -fno-exceptions -funwind-tables -fno-rtti -MD -MT tools/clang/lib/CIR/IR/CMakeFiles/obj.clangCIRIR.dir/AsmPrinter.cpp.o -MF tools/clang/lib/CIR/IR/CMakeFiles/obj.clangCIRIR.dir/AsmPrinter.cpp.o.d -o tools/clang/lib/CIR/IR/CMakeFiles/obj.clangCIRIR.dir/AsmPrinter.cpp.o -c /var/llvm-compile-time-tracker/llvm-project/clang/lib/CIR/IR/AsmPrinter.cpp
+In file included from /usr/include/c++/15/bits/move.h:37,
+                 from /usr/include/c++/15/bits/stl_function.h:60,
+                 from /usr/include/c++/15/functional:51,
+                 from /var/llvm-compile-time-tracker/llvm-project/llvm/include/llvm/ADT/STLForwardCompat.h:21,
+                 from /var/llvm-compile-time-tracker/llvm-project/llvm/include/llvm/Support/MathExtras.h:16,
+                 from /var/llvm-compile-time-tracker/llvm-project/llvm/include/llvm/ADT/APInt.h:19,
+                 from /var/llvm-compile-time-tracker/llvm-project/llvm/include/llvm/ADT/APFloat.h:18,
+                 from /var/llvm-compile-time-tracker/llvm-project/clang/include/clang/CIR/IR/Support.h:16,
+                 from /var/llvm-compile-time-tracker/llvm-project/clang/include/clang/CIR/IR/Arena.h:16,
+                 from /var/llvm-compile-time-tracker/llvm-project/clang/include/clang/CIR/IR/Node.h:17,
+                 from /var/llvm-compile-time-tracker/llvm-project/clang/include/clang/CIR/IR/Context.h:12,
+                 from /var/llvm-compile-time-tracker/llvm-project/clang/include/clang/CIR/IR/Operation.h:21,
+                 from /var/llvm-compile-time-tracker/llvm-project/clang/include/clang/CIR/IR/Asm.h:17,
+                 from /var/llvm-compile-time-tracker/llvm-project/clang/lib/CIR/IR/AsmPrinter.cpp:13:
+/usr/include/c++/15/type_traits: In instantiation of ‘constexpr const bool std::is_convertible_v<std::__cxx11::basic_string<char>, cir::Value>’:
+/var/llvm-compile-time-tracker/llvm-project/clang/include/clang/CIR/IR/Diagnostics.h:65:52:   required by substitution of ‘template<class T> std::enable_if_t<((bool)((((((! is_integral_v<T>) && (! is_convertible_v<T, llvm::StringRef>)) && (! is_convertible_v<T, llvm::Twine>)) && (! is_convertible_v<T, cir::Attribute>)) && (! is_convertible_v<T, cir::Type>)) && (! is_convertible_v<T, cir::Value>))), cir::Diagnostic&> cir::Diagnostic::operator<<(const T&) [with T = std::__cxx11::basic_string<char>]’
+   65 |           !std::is_convertible_v<T, Type> && !std::is_convertible_v<T, Value>,
+      |                                               ~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~
+/var/llvm-compile-time-tracker/llvm-project/clang/include/clang/CIR/IR/Diagnostics.h:48:66:   required from here
+   48 |   Diagnostic &operator<<(const Twine &s) { return *this << s.str(); }
+      |                                                                  ^
+/usr/include/c++/15/type_traits:3702:44: error: invalid use of incomplete type ‘class cir::Value’
+ 3702 |   inline constexpr bool is_convertible_v = __is_convertible(_From, _To);
+      |                                            ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /var/llvm-compile-time-tracker/llvm-project/clang/include/clang/CIR/IR/Operation.h:22:
+/var/llvm-compile-time-tracker/llvm-project/clang/include/clang/CIR/IR/Diagnostics.h:23:7: note: forward declaration of ‘class cir::Value’
+   23 | class Value;
+      |       ^~~~~
+[2376/3672] Building CXX object tools/clang/lib/CIR/IR/CMakeFiles/obj.clangCIRIR.dir/Format.cpp.o
+FAILED: [code=1] tools/clang/lib/CIR/IR/CMakeFiles/obj.clangCIRIR.dir/Format.cpp.o 
+CCACHE_CPP2=yes CCACHE_HASHDIR=yes CCACHE_SLOPPINESS=pch_defines,time_macros /usr/bin/ccache /usr/bin/c++ -D_GLIBCXX_USE_CXX11_ABI=1 -D_GNU_SOURCE -D__STDC_CONSTANT_MACROS -D__STDC_FORMAT_MACROS -D__STDC_LIMIT_MACROS -I/tmp/llvm-project-build-stage1/tools/clang/lib/CIR/IR -I/var/llvm-compile-time-tracker/llvm-project/clang/lib/CIR/IR -I/var/llvm-compile-time-tracker/llvm-project/clang/include -I/tmp/llvm-project-build-stage1/tools/clang/include -I/tmp/llvm-project-build-stage1/include -I/var/llvm-compile-time-tracker/llvm-project/llvm/include -fPIC -fno-semantic-interposition -fvisibility-inlines-hidden -Werror=date-time -Wall -Wextra -Wno-unused-parameter -Wwrite-strings -Wcast-qual -Wno-missing-field-initializers -pedantic -Wno-long-long -Wimplicit-fallthrough -Wno-maybe-uninitialized -Wno-nonnull -Wno-class-memaccess -Wno-dangling-reference -Wno-redundant-move -Wno-pessimizing-move -Wno-array-bounds -Wno-stringop-overread -Wno-dangling-pointer -Wno-noexcept-type -Wdelete-non-virtual-dtor -Wsuggest-override -Wno-comment -Wno-misleading-indentation -Wctad-maybe-unsupported -fdiagnostics-color -ffunction-sections -fdata-sections -fno-common -O3 -DNDEBUG -std=c++17 -fno-exceptions -funwind-tables -fno-rtti -MD -MT tools/clang/lib/CIR/IR/CMakeFiles/obj.clangCIRIR.dir/Format.cpp.o -MF tools/clang/lib/CIR/IR/CMakeFiles/obj.clangCIRIR.dir/Format.cpp.o.d -o tools/clang/lib/CIR/IR/CMakeFiles/obj.clangCIRIR.dir/Format.cpp.o -c /var/llvm-compile-time-tracker/llvm-project/clang/lib/CIR/IR/Format.cpp
+In file included from /usr/include/c++/15/bits/move.h:37,
+                 from /usr/include/c++/15/bits/stl_function.h:60,
+                 from /usr/include/c++/15/functional:51,
+                 from /var/llvm-compile-time-tracker/llvm-project/llvm/include/llvm/ADT/STLForwardCompat.h:21,
+                 from /var/llvm-compile-time-tracker/llvm-project/llvm/include/llvm/Support/MathExtras.h:16,
+                 from /var/llvm-compile-time-tracker/llvm-project/llvm/include/llvm/ADT/APInt.h:19,
+                 from /var/llvm-compile-time-tracker/llvm-project/llvm/include/llvm/ADT/APFloat.h:18,
+                 from /var/llvm-compile-time-tracker/llvm-project/clang/include/clang/CIR/IR/Support.h:16,
+                 from /var/llvm-compile-time-tracker/llvm-project/clang/include/clang/CIR/IR/Arena.h:16,
+                 from /var/llvm-compile-time-tracker/llvm-project/clang/include/clang/CIR/IR/Node.h:17,
+                 from /var/llvm-compile-time-tracker/llvm-project/clang/include/clang/CIR/IR/Context.h:12,
+                 from /var/llvm-compile-time-tracker/llvm-project/clang/include/clang/CIR/IR/Operation.h:21,
+                 from /var/llvm-compile-time-tracker/llvm-project/clang/include/clang/CIR/IR/Asm.h:17,
+                 from /var/llvm-compile-time-tracker/llvm-project/clang/include/clang/CIR/IR/Format.h:17,
+                 from /var/llvm-compile-time-tracker/llvm-project/clang/lib/CIR/IR/Format.cpp:13:
+/usr/include/c++/15/type_traits: In instantiation of ‘constexpr const bool std::is_convertible_v<std::__cxx11::basic_string<char>, cir::Value>’:
+/var/llvm-compile-time-tracker/llvm-project/clang/include/clang/CIR/IR/Diagnostics.h:65:52:   required by substitution of ‘template<class T> std::enable_if_t<((bool)((((((! is_integral_v<T>) && (! is_convertible_v<T, llvm::StringRef>)) && (! is_convertible_v<T, llvm::Twine>)) && (! is_convertible_v<T, cir::Attribute>)) && (! is_convertible_v<T, cir::Type>)) && (! is_convertible_v<T, cir::Value>))), cir::Diagnostic&> cir::Diagnostic::operator<<(const T&) [with T = std::__cxx11::basic_string<char>]’
+   65 |           !std::is_convertible_v<T, Type> && !std::is_convertible_v<T, Value>,
+      |                                               ~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~
+/var/llvm-compile-time-tracker/llvm-project/clang/include/clang/CIR/IR/Diagnostics.h:48:66:   required from here
+   48 |   Diagnostic &operator<<(const Twine &s) { return *this << s.str(); }
+      |                                                                  ^
+/usr/include/c++/15/type_traits:3702:44: error: invalid use of incomplete type ‘class cir::Value’
+ 3702 |   inline constexpr bool is_convertible_v = __is_convertible(_From, _To);
+      |                                            ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /var/llvm-compile-time-tracker/llvm-project/clang/include/clang/CIR/IR/Operation.h:22:
+/var/llvm-compile-time-tracker/llvm-project/clang/include/clang/CIR/IR/Diagnostics.h:23:7: note: forward declaration of ‘class cir::Value’
+   23 | class Value;
+      |       ^~~~~
+[2377/3672] Building CXX object tools/clang/lib/CIR/IR/CMakeFiles/obj.clangCIRIR.dir/Builder.cpp.o
+FAILED: [code=1] tools/clang/lib/CIR/IR/CMakeFiles/obj.clangCIRIR.dir/Builder.cpp.o 
+CCACHE_CPP2=yes CCACHE_HASHDIR=yes CCACHE_SLOPPINESS=pch_defines,time_macros /usr/bin/ccache /usr/bin/c++ -D_GLIBCXX_USE_CXX11_ABI=1 -D_GNU_SOURCE -D__STDC_CONSTANT_MACROS -D__STDC_FORMAT_MACROS -D__STDC_LIMIT_MACROS -I/tmp/llvm-project-build-stage1/tools/clang/lib/CIR/IR -I/var/llvm-compile-time-tracker/llvm-project/clang/lib/CIR/IR -I/var/llvm-compile-time-tracker/llvm-project/clang/include -I/tmp/llvm-project-build-stage1/tools/clang/include -I/tmp/llvm-project-build-stage1/include -I/var/llvm-compile-time-tracker/llvm-project/llvm/include -fPIC -fno-semantic-interposition -fvisibility-inlines-hidden -Werror=date-time -Wall -Wextra -Wno-unused-parameter -Wwrite-strings -Wcast-qual -Wno-missing-field-initializers -pedantic -Wno-long-long -Wimplicit-fallthrough -Wno-maybe-uninitialized -Wno-nonnull -Wno-class-memaccess -Wno-dangling-reference -Wno-redundant-move -Wno-pessimizing-move -Wno-array-bounds -Wno-stringop-overread -Wno-dangling-pointer -Wno-noexcept-type -Wdelete-non-virtual-dtor -Wsuggest-override -Wno-comment -Wno-misleading-indentation -Wctad-maybe-unsupported -fdiagnostics-color -ffunction-sections -fdata-sections -fno-common -O3 -DNDEBUG -std=c++17 -fno-exceptions -funwind-tables -fno-rtti -MD -MT tools/clang/lib/CIR/IR/CMakeFiles/obj.clangCIRIR.dir/Builder.cpp.o -MF tools/clang/lib/CIR/IR/CMakeFiles/obj.clangCIRIR.dir/Builder.cpp.o.d -o tools/clang/lib/CIR/IR/CMakeFiles/obj.clangCIRIR.dir/Builder.cpp.o -c /var/llvm-compile-time-tracker/llvm-project/clang/lib/CIR/IR/Builder.cpp
+In file included from /usr/include/c++/15/bits/move.h:37,
+                 from /usr/include/c++/15/bits/stl_function.h:60,
+                 from /usr/include/c++/15/functional:51,
+                 from /var/llvm-compile-time-tracker/llvm-project/llvm/include/llvm/ADT/STLForwardCompat.h:21,
+                 from /var/llvm-compile-time-tracker/llvm-project/llvm/include/llvm/Support/MathExtras.h:16,
+                 from /var/llvm-compile-time-tracker/llvm-project/llvm/include/llvm/ADT/APInt.h:19,
+                 from /var/llvm-compile-time-tracker/llvm-project/llvm/include/llvm/ADT/APFloat.h:18,
+                 from /var/llvm-compile-time-tracker/llvm-project/clang/include/clang/CIR/IR/Support.h:16,
+                 from /var/llvm-compile-time-tracker/llvm-project/clang/include/clang/CIR/IR/Arena.h:16,
+                 from /var/llvm-compile-time-tracker/llvm-project/clang/include/clang/CIR/IR/Node.h:17,
+                 from /var/llvm-compile-time-tracker/llvm-project/clang/include/clang/CIR/IR/Context.h:12,
+                 from /var/llvm-compile-time-tracker/llvm-project/clang/include/clang/CIR/IR/Operation.h:21,
+                 from /var/llvm-compile-time-tracker/llvm-project/clang/include/clang/CIR/IR/IRMapping.h:12,
+                 from /var/llvm-compile-time-tracker/llvm-project/clang/include/clang/CIR/IR/Builder.h:16,
+                 from /var/llvm-compile-time-tracker/llvm-project/clang/lib/CIR/IR/Builder.cpp:9:
+/usr/include/c++/15/type_traits: In instantiation of ‘constexpr const bool std::is_convertible_v<std::__cxx11::basic_string<char>, cir::Value>’:
+/var/llvm-compile-time-tracker/llvm-project/clang/include/clang/CIR/IR/Diagnostics.h:65:52:   required by substitution of ‘template<class T> std::enable_if_t<((bool)((((((! is_integral_v<T>) && (! is_convertible_v<T, llvm::StringRef>)) && (! is_convertible_v<T, llvm::Twine>)) && (! is_convertible_v<T, cir::Attribute>)) && (! is_convertible_v<T, cir::Type>)) && (! is_convertible_v<T, cir::Value>))), cir::Diagnostic&> cir::Diagnostic::operator<<(const T&) [with T = std::__cxx11::basic_string<char>]’
+   65 |           !std::is_convertible_v<T, Type> && !std::is_convertible_v<T, Value>,
+      |                                               ~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~
+/var/llvm-compile-time-tracker/llvm-project/clang/include/clang/CIR/IR/Diagnostics.h:48:66:   required from here
+   48 |   Diagnostic &operator<<(const Twine &s) { return *this << s.str(); }
+      |                                                                  ^
+/usr/include/c++/15/type_traits:3702:44: error: invalid use of incomplete type ‘class cir::Value’
+ 3702 |   inline constexpr bool is_convertible_v = __is_convertible(_From, _To);
+      |                                            ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /var/llvm-compile-time-tracker/llvm-project/clang/include/clang/CIR/IR/Operation.h:22:
+/var/llvm-compile-time-tracker/llvm-project/clang/include/clang/CIR/IR/Diagnostics.h:23:7: note: forward declaration of ‘class cir::Value’
+   23 | class Value;
+      |       ^~~~~
+[2378/3672] Building CXX object tools/clang/lib/CIR/IR/CMakeFiles/obj.clangCIRIR.dir/Dominance.cpp.o
+FAILED: [code=1] tools/clang/lib/CIR/IR/CMakeFiles/obj.clangCIRIR.dir/Dominance.cpp.o 
+CCACHE_CPP2=yes CCACHE_HASHDIR=yes CCACHE_SLOPPINESS=pch_defines,time_macros /usr/bin/ccache /usr/bin/c++ -D_GLIBCXX_USE_CXX11_ABI=1 -D_GNU_SOURCE -D__STDC_CONSTANT_MACROS -D__STDC_FORMAT_MACROS -D__STDC_LIMIT_MACROS -I/tmp/llvm-project-build-stage1/tools/clang/lib/CIR/IR -I/var/llvm-compile-time-tracker/llvm-project/clang/lib/CIR/IR -I/var/llvm-compile-time-tracker/llvm-project/clang/include -I/tmp/llvm-project-build-stage1/tools/clang/include -I/tmp/llvm-project-build-stage1/include -I/var/llvm-compile-time-tracker/llvm-project/llvm/include -fPIC -fno-semantic-interposition -fvisibility-inlines-hidden -Werror=date-time -Wall -Wextra -Wno-unused-parameter -Wwrite-strings -Wcast-qual -Wno-missing-field-initializers -pedantic -Wno-long-long -Wimplicit-fallthrough -Wno-maybe-uninitialized -Wno-nonnull -Wno-class-memaccess -Wno-dangling-reference -Wno-redundant-move -Wno-pessimizing-move -Wno-array-bounds -Wno-stringop-overread -Wno-dangling-pointer -Wno-noexcept-type -Wdelete-non-virtual-dtor -Wsuggest-override -Wno-comment -Wno-misleading-indentation -Wctad-maybe-unsupported -fdiagnostics-color -ffunction-sections -fdata-sections -fno-common -O3 -DNDEBUG -std=c++17 -fno-exceptions -funwind-tables -fno-rtti -MD -MT tools/clang/lib/CIR/IR/CMakeFiles/obj.clangCIRIR.dir/Dominance.cpp.o -MF tools/clang/lib/CIR/IR/CMakeFiles/obj.clangCIRIR.dir/Dominance.cpp.o.d -o tools/clang/lib/CIR/IR/CMakeFiles/obj.clangCIRIR.dir/Dominance.cpp.o -c /var/llvm-compile-time-tracker/llvm-project/clang/lib/CIR/IR/Dominance.cpp
+In file included from /usr/include/c++/15/bits/move.h:37,
+                 from /usr/include/c++/15/bits/stl_function.h:60,
+                 from /usr/include/c++/15/functional:51,
+                 from /var/llvm-compile-time-tracker/llvm-project/llvm/include/llvm/ADT/STLForwardCompat.h:21,
+                 from /var/llvm-compile-time-tracker/llvm-project/llvm/include/llvm/Support/MathExtras.h:16,
+                 from /var/llvm-compile-time-tracker/llvm-project/llvm/include/llvm/ADT/APInt.h:19,
+                 from /var/llvm-compile-time-tracker/llvm-project/llvm/include/llvm/ADT/APFloat.h:18,
+                 from /var/llvm-compile-time-tracker/llvm-project/clang/include/clang/CIR/IR/Support.h:16,
+                 from /var/llvm-compile-time-tracker/llvm-project/clang/include/clang/CIR/IR/Arena.h:16,
+                 from /var/llvm-compile-time-tracker/llvm-project/clang/include/clang/CIR/IR/Node.h:17,
+                 from /var/llvm-compile-time-tracker/llvm-project/clang/include/clang/CIR/IR/Context.h:12,
+                 from /var/llvm-compile-time-tracker/llvm-project/clang/include/clang/CIR/IR/Operation.h:21,
+                 from /var/llvm-compile-time-tracker/llvm-project/clang/include/clang/CIR/IR/Dominance.h:17,
+                 from /var/llvm-compile-time-tracker/llvm-project/clang/lib/CIR/IR/Dominance.cpp:9:
+/usr/include/c++/15/type_traits: In instantiation of ‘constexpr const bool std::is_convertible_v<std::__cxx11::basic_string<char>, cir::Value>’:
+/var/llvm-compile-time-tracker/llvm-project/clang/include/clang/CIR/IR/Diagnostics.h:65:52:   required by substitution of ‘template<class T> std::enable_if_t<((bool)((((((! is_integral_v<T>) && (! is_convertible_v<T, llvm::StringRef>)) && (! is_convertible_v<T, llvm::Twine>)) && (! is_convertible_v<T, cir::Attribute>)) && (! is_convertible_v<T, cir::Type>)) && (! is_convertible_v<T, cir::Value>))), cir::Diagnostic&> cir::Diagnostic::operator<<(const T&) [with T = std::__cxx11::basic_string<char>]’
+   65 |           !std::is_convertible_v<T, Type> && !std::is_convertible_v<T, Value>,
+      |                                               ~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~
+/var/llvm-compile-time-tracker/llvm-project/clang/include/clang/CIR/IR/Diagnostics.h:48:66:   required from here
+   48 |   Diagnostic &operator<<(const Twine &s) { return *this << s.str(); }
+      |                                                                  ^
+/usr/include/c++/15/type_traits:3702:44: error: invalid use of incomplete type ‘class cir::Value’
+ 3702 |   inline constexpr bool is_convertible_v = __is_convertible(_From, _To);
+      |                                            ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /var/llvm-compile-time-tracker/llvm-project/clang/include/clang/CIR/IR/Operation.h:22:
+/var/llvm-compile-time-tracker/llvm-project/clang/include/clang/CIR/IR/Diagnostics.h:23:7: note: forward declaration of ‘class cir::Value’
+   23 | class Value;
+      |       ^~~~~
+[2379/3672] Building CXX object tools/clang/lib/CIR/IR/CMakeFiles/obj.clangCIRIR.dir/AsmParser.cpp.o
+FAILED: [code=1] tools/clang/lib/CIR/IR/CMakeFiles/obj.clangCIRIR.dir/AsmParser.cpp.o 
+CCACHE_CPP2=yes CCACHE_HASHDIR=yes CCACHE_SLOPPINESS=pch_defines,time_macros /usr/bin/ccache /usr/bin/c++ -D_GLIBCXX_USE_CXX11_ABI=1 -D_GNU_SOURCE -D__STDC_CONSTANT_MACROS -D__STDC_FORMAT_MACROS -D__STDC_LIMIT_MACROS -I/tmp/llvm-project-build-stage1/tools/clang/lib/CIR/IR -I/var/llvm-compile-time-tracker/llvm-project/clang/lib/CIR/IR -I/var/llvm-compile-time-tracker/llvm-project/clang/include -I/tmp/llvm-project-build-stage1/tools/clang/include -I/tmp/llvm-project-build-stage1/include -I/var/llvm-compile-time-tracker/llvm-project/llvm/include -fPIC -fno-semantic-interposition -fvisibility-inlines-hidden -Werror=date-time -Wall -Wextra -Wno-unused-parameter -Wwrite-strings -Wcast-qual -Wno-missing-field-initializers -pedantic -Wno-long-long -Wimplicit-fallthrough -Wno-maybe-uninitialized -Wno-nonnull -Wno-class-memaccess -Wno-dangling-reference -Wno-redundant-move -Wno-pessimizing-move -Wno-array-bounds -Wno-stringop-overread -Wno-dangling-pointer -Wno-noexcept-type -Wdelete-non-virtual-dtor -Wsuggest-override -Wno-comment -Wno-misleading-indentation -Wctad-maybe-unsupported -fdiagnostics-color -ffunction-sections -fdata-sections -fno-common -O3 -DNDEBUG -std=c++17 -fno-exceptions -funwind-tables -fno-rtti -MD -MT tools/clang/lib/CIR/IR/CMakeFiles/obj.clangCIRIR.dir/AsmParser.cpp.o -MF tools/clang/lib/CIR/IR/CMakeFiles/obj.clangCIRIR.dir/AsmParser.cpp.o.d -o tools/clang/lib/CIR/IR/CMakeFiles/obj.clangCIRIR.dir/AsmParser.cpp.o -c /var/llvm-compile-time-tracker/llvm-project/clang/lib/CIR/IR/AsmParser.cpp
+In file included from /usr/include/c++/15/bits/move.h:37,
+                 from /usr/include/c++/15/bits/stl_function.h:60,
+                 from /usr/include/c++/15/functional:51,
+                 from /var/llvm-compile-time-tracker/llvm-project/llvm/include/llvm/ADT/STLForwardCompat.h:21,
+                 from /var/llvm-compile-time-tracker/llvm-project/llvm/include/llvm/Support/MathExtras.h:16,
+                 from /var/llvm-compile-time-tracker/llvm-project/llvm/include/llvm/ADT/APInt.h:19,
+                 from /var/llvm-compile-time-tracker/llvm-project/llvm/include/llvm/ADT/APFloat.h:18,
+                 from /var/llvm-compile-time-tracker/llvm-project/clang/include/clang/CIR/IR/Support.h:16,
+                 from /var/llvm-compile-time-tracker/llvm-project/clang/include/clang/CIR/IR/Arena.h:16,
+                 from /var/llvm-compile-time-tracker/llvm-project/clang/include/clang/CIR/IR/Node.h:17,
+                 from /var/llvm-compile-time-tracker/llvm-project/clang/include/clang/CIR/IR/Attrs.h:16,
+                 from /var/llvm-compile-time-tracker/llvm-project/clang/include/clang/CIR/IR/Diagnostics.h:12,
+                 from /var/llvm-compile-time-tracker/llvm-project/clang/lib/CIR/IR/AsmLexer.h:12,
+                 from /var/llvm-compile-time-tracker/llvm-project/clang/lib/CIR/IR/AsmParser.cpp:9:
+/usr/include/c++/15/type_traits: In instantiation of ‘constexpr const bool std::is_convertible_v<std::__cxx11::basic_string<char>, cir::Value>’:
+/var/llvm-compile-time-tracker/llvm-project/clang/include/clang/CIR/IR/Diagnostics.h:65:52:   required by substitution of ‘template<class T> std::enable_if_t<((bool)((((((! is_integral_v<T>) && (! is_convertible_v<T, llvm::StringRef>)) && (! is_convertible_v<T, llvm::Twine>)) && (! is_convertible_v<T, cir::Attribute>)) && (! is_convertible_v<T, cir::Type>)) && (! is_convertible_v<T, cir::Value>))), cir::Diagnostic&> cir::Diagnostic::operator<<(const T&) [with T = std::__cxx11::basic_string<char>]’
+   65 |           !std::is_convertible_v<T, Type> && !std::is_convertible_v<T, Value>,
+      |                                               ~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~
+/var/llvm-compile-time-tracker/llvm-project/clang/include/clang/CIR/IR/Diagnostics.h:48:66:   required from here
+   48 |   Diagnostic &operator<<(const Twine &s) { return *this << s.str(); }
+      |                                                                  ^
+/usr/include/c++/15/type_traits:3702:44: error: invalid use of incomplete type ‘class cir::Value’
+ 3702 |   inline constexpr bool is_convertible_v = __is_convertible(_From, _To);
+      |                                            ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/var/llvm-compile-time-tracker/llvm-project/clang/include/clang/CIR/IR/Diagnostics.h:23:7: note: forward declaration of ‘class cir::Value’
+   23 | class Value;
+      |       ^~~~~
+[2380/3672] Building CXX object lib/MC/MCParser/CMakeFiles/LLVMMCParser.dir/AsmParser.cpp.o
+ninja: build stopped: subcommand failed.
+
+
+STDERR:
+Precompiled headers are disabled by default with GCC. Pass -DCMAKE_DISABLE_PRECOMPILE_HEADERS=OFF to override.
+CMake Warning at cmake/modules/HandleLLVMOptions.cmake:1483 (message):
+  Using ccache with precompiled headers with non-Clang compilers is not
+  supported and may lead to false positives.  Set
+  CMAKE_DISABLE_PRECOMPILE_HEADERS to ON/OFF to silence this warning.
+Call Stack (most recent call first):
+  CMakeLists.txt:1136 (include)
+
+
+CMake Deprecation Warning at /var/llvm-compile-time-tracker/llvm-project/clang/CMakeLists.txt:534 (message):
+  'CLANG_ENABLE_ARCMT' is deprecated as ARCMigrate has been removed from
+  Clang.  Please use 'CLANG_ENABLE_OBJC_REWRITER' instead to enable or
+  disable the Objective-C rewriter.
+
+
+Command exited with non-zero status 1
+35.68user 8.52system 0:05.37elapsed 822%CPU (0avgtext+0avgdata 442840maxresident)k
+0inputs+114944outputs (111major+4147966minor)pagefaults 0swaps
