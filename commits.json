@@ -381384,5 +381384,49 @@
             "commit_date": "2026-12-25T11:27:05-08:00",
             "subject": "[CIR] Enable ClangIR by default"
         }
+    ],
+    "fhahn\/perf\/ct4": [
+        {
+            "hash": "5c51be774cc907ead289617d94b14b42da54f969",
+            "author_name": "Igor Gorban",
+            "commit_date": "2026-12-25T13:14:30+01:00",
+            "subject": "[ValueTracking] Test unterminated block workaround with AtomicExpand (NFC) (#256149)"
+        },
+        {
+            "hash": "ee36d01cc0b9e78b00502b516263d89ef29e523b",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-12-25T18:52:16Z",
+            "subject": "[ADT] Use a null position for DenseMap end iterators (NFC)."
+        },
+        {
+            "hash": "0b1ce34f91c25be87c47dae0e9a43c21d225f42f",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-12-25T20:10:06Z",
+            "subject": "[ADT] Grow DenseMap in a separate function when inserting (NFC)."
+        },
+        {
+            "hash": "d12a5d4012d0cccdb3ca121124412adf6dd29bd5",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-12-25T20:13:05Z",
+            "subject": "[SCEV] Unique SCEVs by a typed key (NFC)."
+        },
+        {
+            "hash": "38d46dc733ce564d30a05eddcd08a233e780f32e",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-12-25T20:13:42Z",
+            "subject": "[BasicAA] Check underlying objects to skip recursive alias queries."
+        },
+        {
+            "hash": "8d6e218f8ca2a707a7f491014af27378866dbba5",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-12-25T20:15:21Z",
+            "subject": "[ADT] Use one byte per bucket for the DenseMap used array."
+        },
+        {
+            "hash": "2208c29aa60c0223b6b2d84f89518a8c8efe31e8",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-12-25T20:17:07Z",
+            "subject": "[MachineScheduler] Collect unsafe memops for clustering once (NFC)."
+        }
     ]
 }
