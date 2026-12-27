@@ -348171,6 +348171,12 @@
             "author_name": "Lagmator22",
             "commit_date": "2026-12-27T15:35:53Z",
             "subject": "[X86][AsmParser] Lower-case the mnemonic that follows a prefix (#255588)"
+        },
+        {
+            "hash": "b600ed62d4e4140d81c38d22bc089863dfde8b2f",
+            "author_name": "Xaver Fabian",
+            "commit_date": "2026-12-27T17:11:37+01:00",
+            "subject": "[ARC] Port ARCBranchFinalize to NewPM (#256442)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -381507,70 +381513,112 @@
     ],
     "fhahn\/perf\/ct3-4": [
         {
-            "hash": "d328a61393c80f7f3f60cab8e232c7e4463ccd48",
-            "author_name": "Aiden Grossman",
-            "commit_date": "2026-12-22T11:15:32-08:00",
-            "subject": "[llvm-exegesis] Update getPrefLoopAlignment call (#255402)"
+            "hash": "3dd2cee332aa0d2779dae4d23e596ed6e59cc5c2",
+            "author_name": "Marc Auberer",
+            "commit_date": "2026-12-27T10:48:25+01:00",
+            "subject": "[NFC][InstCombine] Add tests for int-to-FP casts exceeding the exponent range (#245357)"
         },
         {
-            "hash": "099423e823c44b7d45d8decf49c147c4cb5213be",
+            "hash": "7f375166df4ce1825a7807aa3e99c26ffcc54c57",
             "author_name": "Florian Hahn",
-            "commit_date": "2026-12-22T19:45:52Z",
-            "subject": "[LoopLoadElim] Skip LoopAccessInfo for loops without candidates."
+            "commit_date": "2026-12-27T15:40:06Z",
+            "subject": "[BasicAA] Add tests for pointers derived from their object (NFC)."
         },
         {
-            "hash": "5a0232e35eec4023949029af5f0a3cbc05a8bedb",
+            "hash": "b082179e20072e8ad49a6e8d056d3e5e11b9acf2",
             "author_name": "Florian Hahn",
-            "commit_date": "2026-12-22T19:45:52Z",
-            "subject": "[AArch64] Avoid duplicated scan in tryToMergeLdStUpdate (NFC)."
+            "commit_date": "2026-12-27T15:40:07Z",
+            "subject": "[BasicAA] Check underlying objects to skip recursive alias queries."
         },
         {
-            "hash": "259aef750b8d70ded2fc910ef4be54868f3ea63e",
+            "hash": "85791520aacc54f0a4cf311856b1b5fda393e0f4",
             "author_name": "Florian Hahn",
-            "commit_date": "2026-12-22T19:45:53Z",
-            "subject": "[MachineLICM] Do not collect all exiting blocks (NFC)."
+            "commit_date": "2026-12-27T15:40:08Z",
+            "subject": "[MachineScheduler] Collect unsafe memops for clustering once (NFC)."
         },
         {
-            "hash": "a0c2bd53a029441b2530c7f655246c899aa72bce",
+            "hash": "dbfac6020e4108d8ad630934a5235fc7d2404909",
             "author_name": "Florian Hahn",
-            "commit_date": "2026-12-22T19:45:53Z",
-            "subject": "[SelectOptimize] Skip inner loops without select groups."
+            "commit_date": "2026-12-27T15:40:08Z",
+            "subject": "[SCEV] Unique SCEVs by a typed key (NFC)."
         },
         {
-            "hash": "2bf2ac46cab9517d69af1f811fe0cca3b54b034e",
+            "hash": "74412d0811daa4bf0fdb5659d4b5d190f7f24acb",
             "author_name": "Florian Hahn",
-            "commit_date": "2026-12-22T19:45:53Z",
-            "subject": "[SelectOptimize] Use lazy block frequencies."
+            "commit_date": "2026-12-27T15:40:09Z",
+            "subject": "[ADT] Use a null position for DenseMap end iterators (NFC)."
         },
         {
-            "hash": "50bc5040edf456c18f8fe16cdc3f69b7670961d6",
+            "hash": "562d6944dea457b31f01fdc11f26754cf096081c",
             "author_name": "Florian Hahn",
-            "commit_date": "2026-12-22T19:45:53Z",
-            "subject": "[InterleavedLoadCombine] Only build MemorySSA with shufflevectors."
-        },
-        {
-            "hash": "7299596df98105f5ff4a345ce12f9f8e138fa019",
-            "author_name": "Florian Hahn",
-            "commit_date": "2026-12-22T19:45:53Z",
-            "subject": "[AArch64] Skip load\/store pairing with fewer than 2 candidates (NFC)."
-        },
-        {
-            "hash": "ad1df86ff210b0093ddf51b66d97b0ae93de897c",
-            "author_name": "Florian Hahn",
-            "commit_date": "2026-12-22T19:45:53Z",
-            "subject": "[RegAllocGreedy] Skip split candidates with the same interference (NFC)."
-        },
-        {
-            "hash": "9877030c5559ae55834c5aa7d68ecfe6aceef661",
-            "author_name": "Florian Hahn",
-            "commit_date": "2026-12-22T19:45:54Z",
+            "commit_date": "2026-12-27T16:04:06Z",
             "subject": "[MemDep] Avoid alias queries for loads of different objects."
         },
         {
-            "hash": "2369445035bbe56ccc6ac10543e7722ff7cb0604",
+            "hash": "98b5221603f96171329afa648b26d2975075287b",
             "author_name": "Florian Hahn",
-            "commit_date": "2026-12-22T19:45:54Z",
-            "subject": "[AArch64] Only check the base register in ld\/st update scans (NFC)."
+            "commit_date": "2026-12-27T16:04:07Z",
+            "subject": "[SROA] Add tests for allocas without accesses to rewrite (NFC)."
+        },
+        {
+            "hash": "78c9924023c349f6dafbfba84865429dd719de75",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-12-27T16:04:07Z",
+            "subject": "[SROA] Promote allocas directly if there is nothing to rewrite."
+        },
+        {
+            "hash": "753be3ac07573658906a59cf8627f8493192e0a9",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-12-27T16:04:08Z",
+            "subject": "[RegAllocGreedy] Skip split candidates with the same interference (NFC)."
+        },
+        {
+            "hash": "e6ccd3f4f35f8e0f9c78a32aad8c75b98cbbc0a7",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-12-27T16:04:08Z",
+            "subject": "[RegisterCoalescer] Skip shrinking if remat source stays live in loop."
+        },
+        {
+            "hash": "7a37ea17ddc8aff2b67ae23f00e0dcfe7dff9dfc",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-12-27T16:04:08Z",
+            "subject": "[AArch64] Only check the relevant register in ld\/st update scans (NFC)."
+        },
+        {
+            "hash": "b143a35d0413301880cf319b2ebd8c4f03a1d11c",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-12-27T16:04:09Z",
+            "subject": "[Sema] Add tests for attributes that are not a whole macro (NFC)."
+        },
+        {
+            "hash": "3ad94ab2864eac0d278e6a83959cd755878e21e0",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-12-27T16:04:09Z",
+            "subject": "[Sema] Only look up the macro of GNU attributes if needed."
+        },
+        {
+            "hash": "f7086bd202e9f4bd622e828d1eb65bb36b3d98da",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-12-27T16:04:09Z",
+            "subject": "[IR] Compute CFG successor ranges with one successors() call (NFC)."
+        },
+        {
+            "hash": "29356cc305a05474d94b9f82f0e9da4731e3b45f",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-12-27T16:04:10Z",
+            "subject": "[MachineLICM] Apply each register mask once per loop (NFC)."
+        },
+        {
+            "hash": "5a517237bebbc4289666bef897399c96f694d97a",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-12-27T16:04:10Z",
+            "subject": "[clang][Lex] Do not diagnose ^^ in OpenCL in raw mode."
+        },
+        {
+            "hash": "d7e0b26f74117ae151ed7b8656160492dd94cfa0",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-12-27T16:04:10Z",
+            "subject": "[clang][Lex] Skip rest of directives in excluded blocks (NFC)."
         }
     ],
     "davidbolvansky\/perf\/regalloc-split-cost": [
@@ -381771,45 +381819,45 @@
     ],
     "fhahn\/perf\/ct4": [
         {
-            "hash": "5c51be774cc907ead289617d94b14b42da54f969",
-            "author_name": "Igor Gorban",
-            "commit_date": "2026-12-25T13:14:30+01:00",
-            "subject": "[ValueTracking] Test unterminated block workaround with AtomicExpand (NFC) (#256149)"
+            "hash": "0fd39e1642c0ece33b54e594740d26c8511b3270",
+            "author_name": "Alexey Bataev",
+            "commit_date": "2026-12-26T16:29:24-05:00",
+            "subject": "[SLP]Include signedness in VectorCasts key"
         },
         {
-            "hash": "ee36d01cc0b9e78b00502b516263d89ef29e523b",
+            "hash": "8a5a47b15dcba28e63e671de5f274d2dd7bc5ab8",
             "author_name": "Florian Hahn",
-            "commit_date": "2026-12-25T18:52:16Z",
+            "commit_date": "2026-12-26T21:31:41Z",
             "subject": "[ADT] Use a null position for DenseMap end iterators (NFC)."
         },
         {
-            "hash": "0b1ce34f91c25be87c47dae0e9a43c21d225f42f",
+            "hash": "7c62a82ec482f6f6651d9a0c11f270af9600bac5",
             "author_name": "Florian Hahn",
-            "commit_date": "2026-12-25T20:10:06Z",
+            "commit_date": "2026-12-26T21:31:41Z",
             "subject": "[ADT] Grow DenseMap in a separate function when inserting (NFC)."
         },
         {
-            "hash": "d12a5d4012d0cccdb3ca121124412adf6dd29bd5",
+            "hash": "02d74b545237d62dc6c3fa6ca363f0bfdef8300e",
             "author_name": "Florian Hahn",
-            "commit_date": "2026-12-25T20:13:05Z",
+            "commit_date": "2026-12-26T21:31:41Z",
             "subject": "[SCEV] Unique SCEVs by a typed key (NFC)."
         },
         {
-            "hash": "38d46dc733ce564d30a05eddcd08a233e780f32e",
+            "hash": "15a65ddaa180429f181c76a76c22fbda201f4a9b",
             "author_name": "Florian Hahn",
-            "commit_date": "2026-12-25T20:13:42Z",
+            "commit_date": "2026-12-26T21:31:42Z",
             "subject": "[BasicAA] Check underlying objects to skip recursive alias queries."
         },
         {
-            "hash": "8d6e218f8ca2a707a7f491014af27378866dbba5",
+            "hash": "303137d11684390647ccdfc54620eca76e6cc06a",
             "author_name": "Florian Hahn",
-            "commit_date": "2026-12-25T20:15:21Z",
+            "commit_date": "2026-12-26T21:31:42Z",
             "subject": "[ADT] Use one byte per bucket for the DenseMap used array."
         },
         {
-            "hash": "2208c29aa60c0223b6b2d84f89518a8c8efe31e8",
+            "hash": "77ec4e4510e38db23887e45c885b62891281088e",
             "author_name": "Florian Hahn",
-            "commit_date": "2026-12-25T20:17:07Z",
+            "commit_date": "2026-12-26T21:31:42Z",
             "subject": "[MachineScheduler] Collect unsafe memops for clustering once (NFC)."
         }
     ],
