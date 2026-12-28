@@ -349035,6 +349035,42 @@
             "author_name": "Andrei Elovikov",
             "commit_date": "2026-12-28T22:31:32Z",
             "subject": "[VPlan] Insert induction end values to the end of the preheader (#247893)"
+        },
+        {
+            "hash": "7c8cf350628d09f3d81c0ff9d27a94835ea0c0dc",
+            "author_name": "Konstantinos Parasyris",
+            "commit_date": "2026-12-28T14:49:48-08:00",
+            "subject": "[mlir][LLVMIR] Preserve the integer width of module flag values (#254819)"
+        },
+        {
+            "hash": "558ee49cf7b14e1b8dff44ac091e88d6be8908e8",
+            "author_name": "Pedro Lobo",
+            "commit_date": "2026-12-28T22:50:55Z",
+            "subject": "[ValueTracking] Don't look through cross-lane operations in `impliesPoison()` (#256671)"
+        },
+        {
+            "hash": "2b4b8de9732c57332a251785a0308c61930af2ca",
+            "author_name": "Pedro Lobo",
+            "commit_date": "2026-12-28T22:50:56Z",
+            "subject": "[ValueTracking] Handle `bitinsert` and `bitextract` in `canCreateUndefOrPoison()` (#256495)"
+        },
+        {
+            "hash": "0ca480c4badbb79224dc81dbc059c9fe3654cf6f",
+            "author_name": "Xaver Fabian",
+            "commit_date": "2026-12-28T23:51:44+01:00",
+            "subject": "[ARC] Port ARCAsmPrinter to NewPM (#256998)"
+        },
+        {
+            "hash": "6c500b93a7e60d038549df595dbe5b43874c380e",
+            "author_name": "Xaver Fabian",
+            "commit_date": "2026-12-28T23:52:51+01:00",
+            "subject": "[PowerPC] Port PPCPrepareIFuncsOnAIX to NewPM (#257000)"
+        },
+        {
+            "hash": "7493783bf800dc1845b6697887d658f287af836b",
+            "author_name": "Eric Ross",
+            "commit_date": "2026-12-28T16:54:06-06:00",
+            "subject": "Revert \"[ValueTracking] Disable computeKnownFPClass\/simplifyDemandedUseFPClass for ppc_fp128\" (#256993)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
