@@ -348609,6 +348609,18 @@
             "author_name": "Alexis Engelke",
             "commit_date": "2026-12-28T13:04:43Z",
             "subject": "[Vectorize] Move last cl::opt to VectorizeOptions (NFCI) (#252054)"
+        },
+        {
+            "hash": "f58d27a7a678a77233ad6584f358bc2358cff035",
+            "author_name": "Ambuj A.",
+            "commit_date": "2026-12-28T13:06:36Z",
+            "subject": "[X86] Do not fold extending loads into a subvector broadcast (#256747)"
+        },
+        {
+            "hash": "682e078d8d0812d512c76039d23a6f891cb085e5",
+            "author_name": "Simon Pilgrim",
+            "commit_date": "2026-12-28T13:12:50Z",
+            "subject": "[X86] Try to use the SelectionDAG::getExtractVectorElt helper where we can. NFC. (#256811)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -382441,6 +382453,32 @@
             "author_name": "Haojian Wu",
             "commit_date": "2026-12-28T12:51:02Z",
             "subject": "Encapsulate 4-entry FileID MRU cache in SourceManager::FileIDMRUCache"
+        }
+    ],
+    "hokein\/perf\/sourcemanager-4entry-cache-inline-lookup": [
+        {
+            "hash": "0a1e11e9dec637d1bf1317e9155fb5f66d0195cf",
+            "author_name": "Matt Arsenault",
+            "commit_date": "2026-12-22T23:20:38+08:00",
+            "subject": "AMDGPU: Add 512B GL2 prefetch hint support for gfx1260 (#255246)"
+        },
+        {
+            "hash": "82180c69cc4676e75a61774c084fec63854f34ca",
+            "author_name": "Haojian Wu",
+            "commit_date": "2026-12-23T15:36:43Z",
+            "subject": "[clang][Basic] Replace SourceManager FileID cache with a 4-entry MRU cache (NFC)"
+        },
+        {
+            "hash": "896bb8077ec70e2e7eb93a8e136b7736bd11095b",
+            "author_name": "Haojian Wu",
+            "commit_date": "2026-12-28T12:51:02Z",
+            "subject": "Encapsulate 4-entry FileID MRU cache in SourceManager::FileIDMRUCache"
+        },
+        {
+            "hash": "84f54b61e7bb23f6a2ce0323e89ef16e0807e1a3",
+            "author_name": "Haojian Wu",
+            "commit_date": "2026-12-28T13:05:47Z",
+            "subject": "Experiment: inline full 4-entry FileIDMRUCache::lookup in getFileID\/getDecomposedLoc"
         }
     ]
 }
