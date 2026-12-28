@@ -348423,6 +348423,12 @@
             "author_name": "Brad Smith",
             "commit_date": "2026-12-28T03:46:33-05:00",
             "subject": "[Clang][Mips] Use musl for -mabi=32 with a muslabi64 or muslabin32 triple (#256554)"
+        },
+        {
+            "hash": "e58580e4ce3483fb9ffec53f01837c200b427b75",
+            "author_name": "Juan Manuel Martinez Caama\u00f1o",
+            "commit_date": "2026-12-28T10:02:03+01:00",
+            "subject": "[AMDGPU][test] Re-enable disabled (RxN\/FIXME) RUN lines (#255982)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -382221,6 +382227,20 @@
             "author_name": "0xdeafbeef",
             "commit_date": "2026-12-28T08:28:52Z",
             "subject": "[CaptureTracking] Drop Worklist.reserve in PointerMayBeCaptured (NFC) (#\u200b256130)"
+        }
+    ],
+    "llvmbot\/perf\/pr-256124": [
+        {
+            "hash": "7c83b473031eac9839c297eff9ac30a98479f272",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-12-27T21:56:56Z",
+            "subject": "[VPlan] Intersect metadata of all recipes merged by cse (#256659)"
+        },
+        {
+            "hash": "1f2e1b67d6e194f2214341ed774686ea5787a274",
+            "author_name": "0xdeafbeef",
+            "commit_date": "2026-12-28T09:02:32Z",
+            "subject": "[Reassociate] Skip copying empty RedoInsts per basic block (NFC) (#\u200b256124)"
         }
     ]
 }
