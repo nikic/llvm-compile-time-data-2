@@ -348921,6 +348921,30 @@
             "author_name": "Chandler Carruth",
             "commit_date": "2026-12-28T12:37:13-08:00",
             "subject": "[Clang][AST] Cache the built `LinkageComputer` on the `ASTContext` (#254811)"
+        },
+        {
+            "hash": "d53d8c9beaafb0a5536b1765b3aaf86b410eac57",
+            "author_name": "Alexey Kreshchuk",
+            "commit_date": "2026-12-28T12:40:16-08:00",
+            "subject": "[mlir][Python] Acquire the GIL in Transform interface callbacks (#255977)"
+        },
+        {
+            "hash": "e2b7166d9e272eceb8bc90f889d44cfdb2120b23",
+            "author_name": "Divyansh Yadav",
+            "commit_date": "2026-12-28T20:40:54Z",
+            "subject": "[AArch64][GlobalISel] Only bitcast 64-bit pointer vectors in G_SHUFFLE_VECTOR legalization (#241725)"
+        },
+        {
+            "hash": "47b8f7bedb2cadd43dab7d1ea3e4e90c20a0fc03",
+            "author_name": "Fangrui Song",
+            "commit_date": "2026-12-28T12:41:50-08:00",
+            "subject": "[llvm-debuginfo-analyzer] Avoid quadratic LVRange::addEntry. NFC (#256953)"
+        },
+        {
+            "hash": "e019e7d7e5bcc7280b54cfc90c5f24501b9f80d6",
+            "author_name": "ShengYi Hung",
+            "commit_date": "2026-12-28T20:47:37Z",
+            "subject": "[Clang][Sema] Add missing compile-time expression override (#256756)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -382893,10 +382917,16 @@
     ],
     "hokein\/perf\/nosanitizelist-cache": [
         {
-            "hash": "1d3d9c7b589e6471edc0d8a2272c399d2ce6a13c",
+            "hash": "fef0f6b1288c607de82561f1733622b6a4ae5d15",
+            "author_name": "Mayank meena",
+            "commit_date": "2026-12-28T14:26:54-05:00",
+            "subject": "[libc][cmake] Warn when main header is missing for enabled entrypoint (#250737)"
+        },
+        {
+            "hash": "09096f48fac668c9f864d6d7e2c24a329c36d6d5",
             "author_name": "Haojian Wu",
-            "commit_date": "2020-07-13T12:05:09+02:00",
-            "subject": "[clang] Include type specifiers in typo correction when checking isCXXDeclarationSpecifiers."
+            "commit_date": "2026-12-28T20:01:23Z",
+            "subject": "[clang] Cache NoSanitizeList lookups and short-circuit empty prefixes"
         }
     ],
     "llvmbot\/perf\/pr-256937": [
