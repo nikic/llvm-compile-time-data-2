@@ -382190,5 +382190,19 @@
             "commit_date": "2026-12-28T07:44:48Z",
             "subject": "[Clang][Sema] Reject template arguments not equivalent to their copies (part of P2308R1) (#\u200b193754)"
         }
+    ],
+    "llvmbot\/perf\/pr-256130": [
+        {
+            "hash": "c0d4a97f991185906495e98afd967911d9efbd83",
+            "author_name": "Eric Ross",
+            "commit_date": "2026-12-27T21:33:03-06:00",
+            "subject": "[ValueTracking][KnownFPClass] Handle NSZ for minimum(num)\/maximum(num) (#242145)"
+        },
+        {
+            "hash": "052fb9f441b389c909cb65a1e678f72afb17fca8",
+            "author_name": "0xdeafbeef",
+            "commit_date": "2026-12-28T08:28:52Z",
+            "subject": "[CaptureTracking] Drop Worklist.reserve in PointerMayBeCaptured (NFC) (#\u200b256130)"
+        }
     ]
 }
