@@ -348687,6 +348687,12 @@
             "author_name": "Alexis Engelke",
             "commit_date": "2026-12-28T16:03:36+01:00",
             "subject": "[CodeView][NFC] Remove global ctors and DenseMap empty keys (#256833)"
+        },
+        {
+            "hash": "d16603f2ffce53c6c98b0c07ffb918bc6d91ec39",
+            "author_name": "Matt Arsenault",
+            "commit_date": "2026-12-28T23:22:30+08:00",
+            "subject": "ARM: Require SSA in pre-regalloc load\/store optimizer (#256766)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -382565,6 +382571,76 @@
             "author_name": "Haojian Wu",
             "commit_date": "2026-12-28T13:39:11Z",
             "subject": "Encapsulate 4-entry FileID MRU cache in SourceManager::FileIDMRUCache"
+        }
+    ],
+    "llvmbot\/perf\/pr-256857": [
+        {
+            "hash": "b335b2c9b980982d9b441955aeaeaa78b8c07587",
+            "author_name": "Alexis Engelke",
+            "commit_date": "2026-12-28T15:43:30+01:00",
+            "subject": "[Scalar][NFC] Remove all global ctors (#256810)"
+        },
+        {
+            "hash": "99d407eb3c9d40e1c35f79fe9d0b3050ee62cb83",
+            "author_name": "0xdeafbeef",
+            "commit_date": "2026-12-28T15:24:13Z",
+            "subject": "[CGProfile] Skip symtab when no function has entry count (NFC) (#\u200b256857)"
+        }
+    ],
+    "llvmbot\/perf\/pr-256859": [
+        {
+            "hash": "b335b2c9b980982d9b441955aeaeaa78b8c07587",
+            "author_name": "Alexis Engelke",
+            "commit_date": "2026-12-28T15:43:30+01:00",
+            "subject": "[Scalar][NFC] Remove all global ctors (#256810)"
+        },
+        {
+            "hash": "9dd1f6fa75c7c70550f586bcf5ea5145489676b6",
+            "author_name": "0xdeafbeef",
+            "commit_date": "2026-12-28T15:24:36Z",
+            "subject": "[BreakFalseDeps] Build RegisterClassInfo lazily (NFC) (#\u200b256859)"
+        }
+    ],
+    "llvmbot\/perf\/pr-256860": [
+        {
+            "hash": "4c2ef588996c5a112bef4464986fffc150a522ac",
+            "author_name": "Tim Gymnich",
+            "commit_date": "2026-12-28T14:54:39Z",
+            "subject": "[TableGen] Match scalar and vector bitwise not with one fragment (#255279)"
+        },
+        {
+            "hash": "f0e809267fe370622bcb83e019125426181bd4af",
+            "author_name": "0xdeafbeef",
+            "commit_date": "2026-12-28T15:25:06Z",
+            "subject": "[LiveDebugValues] Skip functions without a subprogram (NFC) (#\u200b256860)"
+        }
+    ],
+    "llvmbot\/perf\/pr-256865": [
+        {
+            "hash": "f7ec75907683a83e462dc50b275c1fe273a84467",
+            "author_name": "Alexis Engelke",
+            "commit_date": "2026-12-28T16:03:36+01:00",
+            "subject": "[CodeView][NFC] Remove global ctors and DenseMap empty keys (#256833)"
+        },
+        {
+            "hash": "cb300a1d2b01f341d3fc83f3675619458f48b578",
+            "author_name": "0xdeafbeef",
+            "commit_date": "2026-12-28T15:25:34Z",
+            "subject": "[X86] Number X86OptimizeLEAs instructions only for OptSize (NFC) (#\u200b256865)"
+        }
+    ],
+    "llvmbot\/perf\/pr-256866": [
+        {
+            "hash": "f7ec75907683a83e462dc50b275c1fe273a84467",
+            "author_name": "Alexis Engelke",
+            "commit_date": "2026-12-28T16:03:36+01:00",
+            "subject": "[CodeView][NFC] Remove global ctors and DenseMap empty keys (#256833)"
+        },
+        {
+            "hash": "91e59a5756896a20f230925b77f7231a20a60819",
+            "author_name": "0xdeafbeef",
+            "commit_date": "2026-12-28T15:26:04Z",
+            "subject": "[Analysis] Use SmallDenseMap in LastRunTrackingInfo (NFC) (#\u200b256866)"
         }
     ]
 }
