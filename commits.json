@@ -382492,5 +382492,25 @@
             "commit_date": "2026-12-28T13:05:47Z",
             "subject": "Experiment: inline full 4-entry FileIDMRUCache::lookup in getFileID\/getDecomposedLoc"
         }
+    ],
+    "hokein\/perf\/sourcemanager-4entry-cache-v3": [
+        {
+            "hash": "0a1e11e9dec637d1bf1317e9155fb5f66d0195cf",
+            "author_name": "Matt Arsenault",
+            "commit_date": "2026-12-22T23:20:38+08:00",
+            "subject": "AMDGPU: Add 512B GL2 prefetch hint support for gfx1260 (#255246)"
+        },
+        {
+            "hash": "82180c69cc4676e75a61774c084fec63854f34ca",
+            "author_name": "Haojian Wu",
+            "commit_date": "2026-12-23T15:36:43Z",
+            "subject": "[clang][Basic] Replace SourceManager FileID cache with a 4-entry MRU cache (NFC)"
+        },
+        {
+            "hash": "65ff87165545cd0e2564bbcfaa32a1d93a433ab1",
+            "author_name": "Haojian Wu",
+            "commit_date": "2026-12-28T13:39:11Z",
+            "subject": "Encapsulate 4-entry FileID MRU cache in SourceManager::FileIDMRUCache"
+        }
     ]
 }
