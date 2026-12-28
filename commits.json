@@ -348945,6 +348945,12 @@
             "author_name": "ShengYi Hung",
             "commit_date": "2026-12-28T20:47:37Z",
             "subject": "[Clang][Sema] Add missing compile-time expression override (#256756)"
+        },
+        {
+            "hash": "76fb6ba02b5c36fee268f0cb9c059c6cfbfcb1f6",
+            "author_name": "Andrei Elovikov",
+            "commit_date": "2026-12-28T21:06:43Z",
+            "subject": "[NFC][VPlan] More tests for VPlan-based stride speculation (#245410)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -382955,6 +382961,32 @@
             "author_name": "0xdeafbeef",
             "commit_date": "2026-12-28T20:07:54Z",
             "subject": "[BasicAA] Fast-path lifetime markers for distinct objects (NFC) (#\u200b256942)"
+        }
+    ],
+    "nikic\/perf\/attrlist-inline-split": [
+        {
+            "hash": "0480820698a7db258c1a0c49d900f85f6b46db92",
+            "author_name": "Juan Manuel Martinez Caama\u00f1o",
+            "commit_date": "2026-12-28T10:17:13Z",
+            "subject": "[AMDGPU][test] Re-enable disabled (XUN) RUN lines and auto-generate `dpp-combine.ll` (#256000)"
+        },
+        {
+            "hash": "76baf699442d44f1afd59781f41d4753e424d196",
+            "author_name": "Vladimir Petrzhikovskii",
+            "commit_date": "2026-12-28T20:59:29Z",
+            "subject": "[IR] Make AttributeList::hasAttrSomewhere() inline (NFC)"
+        },
+        {
+            "hash": "05cc76aa7ba721dde78ea6402f4230d0bc09bcb6",
+            "author_name": "Vladimir Petrzhikovskii",
+            "commit_date": "2026-12-28T20:59:29Z",
+            "subject": "[IR] Cache function MemoryEffects in AttributeListImpl (NFC)"
+        },
+        {
+            "hash": "ff6bd5708fb3fc3d779a34d48173224c5bc77490",
+            "author_name": "Vladimir Petrzhikovskii",
+            "commit_date": "2026-12-28T20:59:30Z",
+            "subject": "[IR] Add inline fast path for hasParamAttr() and hasRetAttr() (NFC)"
         }
     ]
 }
