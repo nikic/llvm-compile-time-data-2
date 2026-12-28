@@ -348327,6 +348327,12 @@
             "author_name": "Nick Riasanovsky",
             "commit_date": "2026-12-28T09:20:05+08:00",
             "subject": "[Clang][Sema][NFC] Use -verify-directives for overload display order (#256634)"
+        },
+        {
+            "hash": "d79044f545fd3c332dcc5b283621ba84d77ced6e",
+            "author_name": "Son Tuan Vu",
+            "commit_date": "2026-12-27T18:09:12-08:00",
+            "subject": "[DAGCombiner] Keep add flags when moving a constant to the RHS (#255610)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -359259,6 +359265,36 @@
             "author_name": "Asuka",
             "commit_date": "2026-12-28T02:04:01Z",
             "subject": "[DFAJumpThreading] Do not treat blocks with live-through state as determinators (#241067)"
+        },
+        {
+            "hash": "ca2035011f509a6e029c7e0fa3262e7c00b7b085",
+            "author_name": "Paul Murphy",
+            "commit_date": "2026-12-28T02:04:42Z",
+            "subject": "[PowerPC] Avoid narrowing loads for pc-rel got addresses (#252493)"
+        },
+        {
+            "hash": "fdf4b72a16e3c972b4da89a91929ccc91ed915e2",
+            "author_name": "Simon Pilgrim",
+            "commit_date": "2026-12-28T02:05:37Z",
+            "subject": "[X86] Add test coverage for #254548 (#254608)"
+        },
+        {
+            "hash": "b8f005933712d927587d7fed4176c6f2d6a03128",
+            "author_name": "Simon Pilgrim",
+            "commit_date": "2026-12-28T02:05:37Z",
+            "subject": "[X86] Limit concat(extract_subvector(x,lo), extract_subvector(x,hi)) --> extract_subvector(x,lo) to legal source types (#254625)"
+        },
+        {
+            "hash": "769224d3e576c8a98d43b02e125cb1786d5e40cf",
+            "author_name": "Martin Storsj\u00f6",
+            "commit_date": "2026-12-28T02:06:17Z",
+            "subject": "[LLD] [COFF] Check that _pei386_runtime_relocator actually is linked in (#254513)"
+        },
+        {
+            "hash": "f0b172f3201d0e7a070c48361fd4c8b4105e323f",
+            "author_name": "Tim Besard",
+            "commit_date": "2026-12-28T02:06:54Z",
+            "subject": "[AArch64] Ignore processor families for inlining (#239528)"
         }
     ],
     "momchil-velikov\/perf\/extra-late-passes-squished": [
