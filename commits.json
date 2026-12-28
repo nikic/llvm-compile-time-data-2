@@ -348885,6 +348885,18 @@
             "author_name": "Simon Pilgrim",
             "commit_date": "2026-12-28T20:00:10Z",
             "subject": "[X86] removeUnnecessaryPermutes - handle bitcast(packss(permute(x),permute(y))) patterns (#256946)"
+        },
+        {
+            "hash": "d22dd9ab7d2bbe1e26a147ea79731dbb80b652ca",
+            "author_name": "Joel Walker",
+            "commit_date": "2026-12-28T15:05:31-05:00",
+            "subject": "[ValueTracking] Don't form min\/max from a not with a poison element (#256948)"
+        },
+        {
+            "hash": "816d52001a13f8987c4ab287184184c9ca5e8ebe",
+            "author_name": "ShengYi Hung",
+            "commit_date": "2026-12-28T14:07:33-06:00",
+            "subject": "[MemDep][Loads] Use the stored load's alignment in isStorePreservingMemoryLocation (#256745)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -382861,6 +382873,34 @@
             "author_name": "Haojian Wu",
             "commit_date": "2020-07-13T12:05:09+02:00",
             "subject": "[clang] Include type specifiers in typo correction when checking isCXXDeclarationSpecifiers."
+        }
+    ],
+    "llvmbot\/perf\/pr-256937": [
+        {
+            "hash": "5201158a1ac851705fb474b27444c238ab485984",
+            "author_name": "Joel Walker",
+            "commit_date": "2026-12-28T13:20:12-05:00",
+            "subject": "[ValueTracking] Check that the phi is the addend in fma recurrences (#256897)"
+        },
+        {
+            "hash": "d5f32f73af0b60338290f922f784a38ecaf65994",
+            "author_name": "0xdeafbeef",
+            "commit_date": "2026-12-28T20:08:28Z",
+            "subject": "[IR] Inline AttributeList memory effects and attr checks (NFC) (#\u200b256937)"
+        }
+    ],
+    "llvmbot\/perf\/pr-256942": [
+        {
+            "hash": "201dd3358817b74bc9207dd17370c3f41da4ed0f",
+            "author_name": "Gensoul",
+            "commit_date": "2026-12-28T18:28:12Z",
+            "subject": "[UpdateTestChecks] Recognize hidden functions on Darwin ARM (#255381)"
+        },
+        {
+            "hash": "a2c0fa44cdfdb6d139f0c064045aa44f9df3d5cc",
+            "author_name": "0xdeafbeef",
+            "commit_date": "2026-12-28T20:07:54Z",
+            "subject": "[BasicAA] Fast-path lifetime markers for distinct objects (NFC) (#\u200b256942)"
         }
     ]
 }
