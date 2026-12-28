@@ -348597,6 +348597,18 @@
             "author_name": "Michael Kruse",
             "commit_date": "2026-12-28T13:33:37+01:00",
             "subject": "[clang-format] Ignore file mode changes (#253254)"
+        },
+        {
+            "hash": "5743da507c4ca71a77567f057fd4d3b43223566e",
+            "author_name": "woruyu",
+            "commit_date": "2026-12-28T20:58:06+08:00",
+            "subject": "[X86] Account for shift offsets when decoding PACKSS as a shuffle (#256385)"
+        },
+        {
+            "hash": "00bee30b382efd007f0c25b2a6904d1a54076e5a",
+            "author_name": "Alexis Engelke",
+            "commit_date": "2026-12-28T13:04:43Z",
+            "subject": "[Vectorize] Move last cl::opt to VectorizeOptions (NFCI) (#252054)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -382409,6 +382421,26 @@
             "author_name": "0xdeafbeef",
             "commit_date": "2026-12-28T09:02:32Z",
             "subject": "[Reassociate] Skip copying empty RedoInsts per basic block (NFC) (#\u200b256124)"
+        }
+    ],
+    "hokein\/perf\/sourcemanager-4entry-cache-v2": [
+        {
+            "hash": "0a1e11e9dec637d1bf1317e9155fb5f66d0195cf",
+            "author_name": "Matt Arsenault",
+            "commit_date": "2026-12-22T23:20:38+08:00",
+            "subject": "AMDGPU: Add 512B GL2 prefetch hint support for gfx1260 (#255246)"
+        },
+        {
+            "hash": "82180c69cc4676e75a61774c084fec63854f34ca",
+            "author_name": "Haojian Wu",
+            "commit_date": "2026-12-23T15:36:43Z",
+            "subject": "[clang][Basic] Replace SourceManager FileID cache with a 4-entry MRU cache (NFC)"
+        },
+        {
+            "hash": "896bb8077ec70e2e7eb93a8e136b7736bd11095b",
+            "author_name": "Haojian Wu",
+            "commit_date": "2026-12-28T12:51:02Z",
+            "subject": "Encapsulate 4-entry FileID MRU cache in SourceManager::FileIDMRUCache"
         }
     ]
 }
