@@ -349089,6 +349089,12 @@
             "author_name": "Simon Pilgrim",
             "commit_date": "2026-12-28T23:40:12Z",
             "subject": "[X86] Add test coverage for #254794 (#257016)"
+        },
+        {
+            "hash": "c350e2aadad3ee45a36b9ca75271484bd2b74a10",
+            "author_name": "Craig Topper",
+            "commit_date": "2026-12-28T17:29:09-08:00",
+            "subject": "[DAGCombiner] Add freeze to (select_cc seteq (and x, y), 0, 0, A) -> (and (sra (shl x)), A) fold (#257042)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
