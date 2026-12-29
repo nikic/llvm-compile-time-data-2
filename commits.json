@@ -349095,6 +349095,12 @@
             "author_name": "Craig Topper",
             "commit_date": "2026-12-28T17:29:09-08:00",
             "subject": "[DAGCombiner] Add freeze to (select_cc seteq (and x, y), 0, 0, A) -> (and (sra (shl x)), A) fold (#257042)"
+        },
+        {
+            "hash": "9f765d5a2cf7f75bbe79acb6a54c017716cd11a7",
+            "author_name": "woruyu",
+            "commit_date": "2026-12-29T10:14:20+08:00",
+            "subject": "[InstCombine] Check ppc_fp128 constants before narrowing fcmp (#251389)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
