@@ -349665,6 +349665,12 @@
             "author_name": "Vaisman",
             "commit_date": "2026-12-29T21:16:10+01:00",
             "subject": "[mlir][vector] Fix unrolling of scalable vector.load (#254664)"
+        },
+        {
+            "hash": "5b28e1654301b86204576c5d923550b08e08dce3",
+            "author_name": "Joel Walker",
+            "commit_date": "2026-12-29T15:28:03-05:00",
+            "subject": "[SelectionDAG] Don't add nsz to selects that don't become min\/max (#257059)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -383743,6 +383749,44 @@
             "author_name": "artagnon",
             "commit_date": "2026-12-29T18:13:26Z",
             "subject": "[ValueTracking] Make Depth param count downward (NFC) (#\u200b248251)"
+        }
+    ],
+    "fhahn\/perf\/memdep-skip-alias-queries": [
+        {
+            "hash": "1b3dcd7bb41967ce50eb3eb6160d942868420c61",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-12-29T11:30:09Z",
+            "subject": "Revert \"[DAGCombiner] Fix one-use FMA reassociation\" (#257169)"
+        },
+        {
+            "hash": "44b1cc99170b8e1b8ee49904db4623d8574f3d10",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-12-29T11:41:54Z",
+            "subject": "[GVN] Add tests for loads with different underlying objects (NFC)."
+        },
+        {
+            "hash": "ead1db66a6e983edb0c2e3457a2f17f0c7363940",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-12-29T11:41:54Z",
+            "subject": "[MemDep] Avoid alias queries for loads of different objects."
+        },
+        {
+            "hash": "07f8d9ba9ee62ccd3eb713b2305ff664c322bb72",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-12-29T13:01:03Z",
+            "subject": "fixup! [MemDep] Avoid alias queries for loads of different objects."
+        },
+        {
+            "hash": "f88fba5d56273a71aed67e6781b27225dca44b46",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-12-29T13:55:16Z",
+            "subject": "fixup! [MemDep] Avoid alias queries for loads of different objects."
+        },
+        {
+            "hash": "ad7b8c608005f34ff3bd81eab30ca2f50008b312",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-12-29T16:51:29Z",
+            "subject": "fixup! [MemDep] Avoid alias queries for loads of different objects."
         }
     ]
 }
