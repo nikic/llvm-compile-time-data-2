@@ -1,0 +1,223 @@
+MESSAGE: Execution of "sudo -u lctt-runner ./build_llvm_project_stage1.sh" failed
+
+STDOUT:
+[3126/3532] Building CXX object tools/clang/lib/FrontendTool/CMakeFiles/obj.clangFrontendTool.dir/ExecuteCompilerInvocation.cpp.o
+[3127/3532] Building AArch64GenGlobalISel.inc...
+[3128/3532] Building AArch64GenDAGISel.inc...
+[3129/3532] Building X86GenSubtargetInfo.inc...
+[3130/3532] Building X86GenInstrInfo.inc...
+[3131/3532] Building CXX object lib/Target/X86/MCTargetDesc/CMakeFiles/LLVMX86Desc.dir/X86ShuffleDecode.cpp.o
+[3132/3532] Building CXX object lib/Target/X86/MCTargetDesc/CMakeFiles/LLVMX86Desc.dir/X86MCAsmInfo.cpp.o
+[3133/3532] Building CXX object lib/Target/X86/TargetInfo/CMakeFiles/LLVMX86Info.dir/X86TargetInfo.cpp.o
+[3134/3532] Building CXX object lib/Target/X86/MCTargetDesc/CMakeFiles/LLVMX86Desc.dir/X86AsmBackend.cpp.o
+[3135/3532] Building CXX object lib/Target/X86/MCTargetDesc/CMakeFiles/LLVMX86Desc.dir/X86MnemonicTables.cpp.o
+[3136/3532] Building CXX object lib/Target/X86/MCTargetDesc/CMakeFiles/LLVMX86Desc.dir/X86ATTInstPrinter.cpp.o
+[3137/3532] Building CXX object lib/Target/X86/MCTargetDesc/CMakeFiles/LLVMX86Desc.dir/X86InstPrinterCommon.cpp.o
+[3138/3532] Building CXX object lib/Target/X86/MCTargetDesc/CMakeFiles/LLVMX86Desc.dir/X86EncodingOptimization.cpp.o
+[3139/3532] Building CXX object lib/Target/X86/MCTargetDesc/CMakeFiles/LLVMX86Desc.dir/X86MCTargetDesc.cpp.o
+[3140/3532] Building CXX object lib/Target/X86/MCTargetDesc/CMakeFiles/LLVMX86Desc.dir/X86MCLFIRewriter.cpp.o
+[3141/3532] Building CXX object lib/Target/X86/MCTargetDesc/CMakeFiles/LLVMX86Desc.dir/X86MachObjectWriter.cpp.o
+[3142/3532] Building CXX object lib/Target/X86/MCTargetDesc/CMakeFiles/LLVMX86Desc.dir/X86InstComments.cpp.o
+[3143/3532] Building CXX object lib/Target/X86/MCTargetDesc/CMakeFiles/LLVMX86Desc.dir/X86IntelInstPrinter.cpp.o
+[3144/3532] Building CXX object lib/Target/X86/MCTargetDesc/CMakeFiles/LLVMX86Desc.dir/X86MCCodeEmitter.cpp.o
+[3145/3532] Linking CXX static library lib/libLLVMX86Info.a
+[3146/3532] Building CXX object lib/Target/X86/MCTargetDesc/CMakeFiles/LLVMX86Desc.dir/X86WinCOFFStreamer.cpp.o
+[3147/3532] Building CXX object lib/Target/X86/MCTargetDesc/CMakeFiles/LLVMX86Desc.dir/X86ELFObjectWriter.cpp.o
+[3148/3532] Building CXX object lib/Target/X86/CMakeFiles/LLVMX86CodeGen.dir/X86ArgumentStackSlotRebase.cpp.o
+[3149/3532] Building CXX object lib/Target/X86/MCTargetDesc/CMakeFiles/LLVMX86Desc.dir/X86WinCOFFObjectWriter.cpp.o
+[3150/3532] Building CXX object lib/Target/X86/CMakeFiles/LLVMX86CodeGen.dir/X86AvoidTrailingCall.cpp.o
+[3151/3532] Building CXX object lib/Target/X86/CMakeFiles/LLVMX86CodeGen.dir/X86CallingConv.cpp.o
+[3152/3532] Building CXX object lib/Target/X86/CMakeFiles/LLVMX86CodeGen.dir/X86AsmPrinter.cpp.o
+[3153/3532] Building CXX object lib/Target/X86/CMakeFiles/LLVMX86CodeGen.dir/X86CallFrameOptimization.cpp.o
+[3154/3532] Building CXX object lib/Target/X86/MCTargetDesc/CMakeFiles/LLVMX86Desc.dir/X86WinCOFFTargetStreamer.cpp.o
+[3155/3532] Building CXX object lib/Target/X86/CMakeFiles/LLVMX86CodeGen.dir/X86LowerAMXType.cpp.o
+[3156/3532] Building CXX object lib/Target/X86/CMakeFiles/LLVMX86CodeGen.dir/X86CleanupLocalDynamicTLS.cpp.o
+[3157/3532] Building CXX object lib/Target/X86/CMakeFiles/LLVMX86CodeGen.dir/X86CmovConversion.cpp.o
+[3158/3532] Building CXX object lib/Target/X86/CMakeFiles/LLVMX86CodeGen.dir/X86DomainReassignment.cpp.o
+[3159/3532] Building CXX object lib/Target/X86/CMakeFiles/LLVMX86CodeGen.dir/X86CodeGenPassBuilder.cpp.o
+[3160/3532] Building CXX object lib/Target/X86/CMakeFiles/LLVMX86CodeGen.dir/X86FastPreTileConfig.cpp.o
+[3161/3532] Building CXX object lib/Target/X86/CMakeFiles/LLVMX86CodeGen.dir/X86TileConfig.cpp.o
+[3162/3532] Building CXX object lib/Target/X86/CMakeFiles/LLVMX86CodeGen.dir/X86LowerAMXIntrinsics.cpp.o
+[3163/3532] Building CXX object lib/Target/X86/CMakeFiles/LLVMX86CodeGen.dir/X86PreTileConfig.cpp.o
+[3164/3532] Building CXX object lib/Target/X86/CMakeFiles/LLVMX86CodeGen.dir/X86LowerTileCopy.cpp.o
+[3165/3532] Building CXX object lib/Target/X86/CMakeFiles/LLVMX86CodeGen.dir/X86FastTileConfig.cpp.o
+[3166/3532] Building CXX object lib/Target/X86/CMakeFiles/LLVMX86CodeGen.dir/X86FenceNonTemporalStores.cpp.o
+[3167/3532] Building CXX object lib/Target/X86/CMakeFiles/LLVMX86CodeGen.dir/X86GlobalBaseReg.cpp.o
+[3168/3532] Building CXX object lib/Target/X86/CMakeFiles/LLVMX86CodeGen.dir/X86FixupBWInsts.cpp.o
+[3169/3532] Building CXX object lib/Target/X86/CMakeFiles/LLVMX86CodeGen.dir/X86FastISel.cpp.o
+[3170/3532] Building CXX object lib/Target/X86/CMakeFiles/LLVMX86CodeGen.dir/X86FixupLEAs.cpp.o
+[3171/3532] Building CXX object lib/Target/X86/CMakeFiles/LLVMX86CodeGen.dir/X86ExpandPseudo.cpp.o
+[3172/3532] Building CXX object lib/Target/X86/CMakeFiles/LLVMX86CodeGen.dir/X86FixupSetCC.cpp.o
+[3173/3532] Building CXX object lib/Target/X86/CMakeFiles/LLVMX86CodeGen.dir/X86FixupInstTuning.cpp.o
+[3174/3532] Building CXX object lib/Target/X86/CMakeFiles/LLVMX86CodeGen.dir/X86FixupVectorConstants.cpp.o
+[3175/3532] Building CXX object lib/Target/X86/CMakeFiles/LLVMX86CodeGen.dir/X86AvoidStoreForwardingBlocks.cpp.o
+[3176/3532] Building CXX object lib/Target/X86/CMakeFiles/LLVMX86CodeGen.dir/X86FlagsCopyLowering.cpp.o
+[3177/3532] Building CXX object lib/Target/X86/CMakeFiles/LLVMX86CodeGen.dir/X86FloatingPoint.cpp.o
+[3178/3532] Building CXX object lib/Target/X86/CMakeFiles/LLVMX86CodeGen.dir/X86DynAllocaExpander.cpp.o
+[3179/3532] Building CXX object lib/Target/X86/CMakeFiles/LLVMX86CodeGen.dir/X86IndirectThunks.cpp.o
+[3180/3532] Building CXX object lib/Target/X86/CMakeFiles/LLVMX86CodeGen.dir/X86ISelLoweringCall.cpp.o
+[3181/3532] Building CXX object lib/Target/X86/CMakeFiles/LLVMX86CodeGen.dir/X86IndirectBranchTracking.cpp.o
+[3182/3532] Building CXX object lib/Target/X86/CMakeFiles/LLVMX86CodeGen.dir/X86InsertVZeroUpper.cpp.o
+[3183/3532] Building CXX object lib/Target/X86/CMakeFiles/LLVMX86CodeGen.dir/X86ISelDAGToDAG.cpp.o
+[3184/3532] Building CXX object lib/Target/X86/CMakeFiles/LLVMX86CodeGen.dir/X86LFIRewritePass.cpp.o
+[3185/3532] Building CXX object lib/Target/X86/CMakeFiles/LLVMX86CodeGen.dir/X86InsertX87Wait.cpp.o
+[3186/3532] Building CXX object lib/Target/X86/CMakeFiles/LLVMX86CodeGen.dir/X86InterleavedAccess.cpp.o
+[3187/3532] Building CXX object lib/Target/X86/CMakeFiles/LLVMX86CodeGen.dir/X86InstCombineIntrinsic.cpp.o
+[3188/3532] Building CXX object lib/Target/X86/CMakeFiles/LLVMX86CodeGen.dir/X86InstrFoldTables.cpp.o
+[3189/3532] Building CXX object lib/Target/X86/CMakeFiles/LLVMX86CodeGen.dir/X86MachineFunctionInfo.cpp.o
+[3190/3532] Building CXX object lib/Target/X86/CMakeFiles/LLVMX86CodeGen.dir/X86ISelLowering.cpp.o
+[3191/3532] Building CXX object lib/Target/X86/CMakeFiles/LLVMX86CodeGen.dir/X86FrameLowering.cpp.o
+[3192/3532] Building CXX object lib/Target/X86/CMakeFiles/LLVMX86CodeGen.dir/X86CompressEVEX.cpp.o
+[3193/3532] Building CXX object lib/Target/X86/CMakeFiles/LLVMX86CodeGen.dir/X86InstrFMA3Info.cpp.o
+[3194/3532] Building CXX object lib/Target/X86/CMakeFiles/LLVMX86CodeGen.dir/X86InstrInfo.cpp.o
+[3195/3532] Building CXX object lib/Target/X86/CMakeFiles/LLVMX86CodeGen.dir/X86LoadValueInjectionRetHardening.cpp.o
+[3196/3532] Building CXX object lib/Target/X86/CMakeFiles/LLVMX86CodeGen.dir/X86ShuffleDecodeConstantPool.cpp.o
+[3197/3532] Building CXX object lib/Target/X86/CMakeFiles/LLVMX86CodeGen.dir/X86MCInstLower.cpp.o
+[3198/3532] Building CXX object lib/Target/X86/CMakeFiles/LLVMX86CodeGen.dir/X86MacroFusion.cpp.o
+[3199/3532] Building CXX object lib/Target/X86/CMakeFiles/LLVMX86CodeGen.dir/X86PartialReduction.cpp.o
+[3200/3532] Building CXX object lib/Target/X86/CMakeFiles/LLVMX86CodeGen.dir/X86LoadValueInjectionLoadHardening.cpp.o
+[3201/3532] Building CXX object lib/Target/X86/CMakeFiles/LLVMX86CodeGen.dir/X86OptimizeLEAs.cpp.o
+[3202/3532] Building CXX object lib/Target/X86/CMakeFiles/LLVMX86CodeGen.dir/X86ReturnThunks.cpp.o
+[3203/3532] Building CXX object lib/Target/X86/CMakeFiles/LLVMX86CodeGen.dir/X86RegisterInfo.cpp.o
+[3204/3532] Building CXX object lib/Target/X86/CMakeFiles/LLVMX86CodeGen.dir/X86TargetObjectFile.cpp.o
+[3205/3532] Building CXX object lib/Target/X86/CMakeFiles/LLVMX86CodeGen.dir/X86WinEHState.cpp.o
+[3206/3532] Building CXX object lib/Target/X86/CMakeFiles/LLVMX86CodeGen.dir/X86PadShortFunction.cpp.o
+[3207/3532] Building CXX object lib/Target/X86/CMakeFiles/LLVMX86CodeGen.dir/X86SpeculativeLoadHardening.cpp.o
+[3208/3532] Building CXX object lib/Target/X86/CMakeFiles/LLVMX86CodeGen.dir/X86SpeculativeExecutionSideEffectSuppression.cpp.o
+[3209/3532] Building CXX object lib/Target/X86/CMakeFiles/LLVMX86CodeGen.dir/X86SelectionDAGInfo.cpp.o
+[3210/3532] Building CXX object lib/Target/X86/CMakeFiles/LLVMX86CodeGen.dir/X86SuppressAPXForReloc.cpp.o
+[3211/3532] Building CXX object lib/Target/X86/CMakeFiles/LLVMX86CodeGen.dir/X86TargetMachine.cpp.o
+[3212/3532] Building CXX object lib/Target/X86/CMakeFiles/LLVMX86CodeGen.dir/X86WinEHUnwindV2.cpp.o
+[3213/3532] Building CXX object lib/Target/X86/CMakeFiles/LLVMX86CodeGen.dir/X86WinEHUnwindV3.cpp.o
+[3214/3532] Building CXX object lib/Target/X86/CMakeFiles/LLVMX86CodeGen.dir/X86TargetTransformInfo.cpp.o
+[3215/3532] Building CXX object lib/Target/X86/CMakeFiles/LLVMX86CodeGen.dir/GISel/X86CallLowering.cpp.o
+[3216/3532] Building CXX object lib/Target/X86/CMakeFiles/LLVMX86CodeGen.dir/X86Subtarget.cpp.o
+[3217/3532] Building CXX object lib/Target/X86/CMakeFiles/LLVMX86CodeGen.dir/GISel/X86LegalizerInfo.cpp.o
+[3218/3532] Building CXX object lib/Target/X86/CMakeFiles/LLVMX86CodeGen.dir/GISel/X86PostLegalizerCombiner.cpp.o
+[3219/3532] Building CXX object lib/Target/X86/CMakeFiles/LLVMX86CodeGen.dir/GISel/X86InstructionSelector.cpp.o
+[3220/3532] Building CXX object lib/Target/X86/CMakeFiles/LLVMX86CodeGen.dir/GISel/X86PreLegalizerCombiner.cpp.o
+[3221/3532] Building CXX object lib/Target/X86/AsmParser/CMakeFiles/LLVMX86AsmParser.dir/X86AsmParser.cpp.o
+[3222/3532] Building CXX object lib/Target/X86/CMakeFiles/LLVMX86CodeGen.dir/GISel/X86RegisterBankInfo.cpp.o
+[3223/3532] Linking CXX static library lib/libLLVMX86Desc.a
+[3224/3532] Building CXX object lib/Target/X86/Disassembler/CMakeFiles/LLVMX86Disassembler.dir/X86Disassembler.cpp.o
+[3225/3532] Linking CXX static library lib/libLLVMX86Disassembler.a
+[3226/3532] Building CXX object lib/MC/MCParser/CMakeFiles/LLVMMCParser.dir/AsmParser.cpp.o
+[3227/3532] Linking CXX static library lib/libLLVMMCParser.a
+[3228/3532] Linking CXX static library lib/libLLVMX86AsmParser.a
+[3229/3532] Linking CXX static library lib/libLLVMObject.a
+[3230/3532] Linking CXX static library lib/libLLVMDlltoolDriver.a
+[3231/3532] Linking CXX static library lib/libLLVMLibDriver.a
+[3232/3532] Linking CXX static library lib/libLLVMDebugInfoDWARF.a
+[3233/3532] Linking CXX static library lib/libLLVMTextAPIBinaryReader.a
+[3234/3532] Linking CXX static library lib/libLLVMDebugInfoGSYM.a
+[3235/3532] Linking CXX static library lib/libLLVMDebugInfoPDB.a
+[3236/3532] Linking CXX static library lib/libLLVMSymbolize.a
+[3237/3532] Linking CXX static library lib/libLLVMProfileData.a
+[3238/3532] Linking CXX static library lib/libLLVMCoverage.a
+[3239/3532] Linking CXX static library lib/libLLVMAnalysis.a
+[3240/3532] Linking CXX static library lib/libLLVMFrontendAtomic.a
+[3241/3532] Linking CXX static library lib/libLLVMIRPrinter.a
+[3242/3532] Linking CXX static library lib/libLLVMTarget.a
+[3243/3532] Linking CXX static library lib/libLLVMBitWriter.a
+[3244/3532] Linking CXX static library lib/libLLVMSandboxIR.a
+[3245/3532] Linking CXX static library lib/libLLVMCGData.a
+[3246/3532] Linking CXX static library lib/libLLVMTransformUtils.a
+[3247/3532] Linking CXX static library lib/libLLVMFrontendOffloading.a
+[3248/3532] Linking CXX static library lib/libLLVMHipStdPar.a
+[3249/3532] Linking CXX static library lib/libLLVMLinker.a
+[3250/3532] Linking CXX static library lib/libLLVMAggressiveInstCombine.a
+[3251/3532] Linking CXX static library lib/libLLVMObjCARCOpts.a
+[3252/3532] Linking CXX static library lib/libLLVMInstCombine.a
+[3253/3532] Linking CXX static library lib/libLLVMInstrumentation.a
+[3254/3532] Linking CXX static library lib/libLLVMFrontendDriver.a
+[3255/3532] Linking CXX static library lib/libLLVMVectorize.a
+[3256/3532] Linking CXX static library lib/libLLVMScalarOpts.a
+[3257/3532] Linking CXX static library lib/libLLVMFrontendOpenMP.a
+[3258/3532] Linking CXX static library lib/libLLVMipo.a
+[3259/3532] Linking CXX static library lib/libLLVMCoroutines.a
+[3260/3532] Linking CXX static library lib/libclangBasic.a
+[3261/3532] Linking CXX static library lib/libclangOptions.a
+[3262/3532] Linking CXX static library lib/libclangAPINotes.a
+[3263/3532] Linking CXX static library lib/libclangLex.a
+[3264/3532] Linking CXX static library lib/libclangRewrite.a
+[3265/3532] Linking CXX static library lib/libclangToolingCore.a
+[3266/3532] Linking CXX static library lib/libLLVMCodeGen.a
+[3267/3532] Generating VCSVersion.inc
+[3268/3532] Linking CXX static library lib/libLLVMAsmPrinter.a
+[3269/3532] Building CXX object tools/lld/Common/CMakeFiles/lldCommon.dir/DWARF.cpp.o
+[3270/3532] Building CXX object tools/lld/Common/CMakeFiles/lldCommon.dir/Parallel.cpp.o
+[3271/3532] Building CXX object tools/lld/Common/CMakeFiles/lldCommon.dir/Reproduce.cpp.o
+[3272/3532] Building CXX object tools/lld/Common/CMakeFiles/lldCommon.dir/TargetOptionsCommandFlags.cpp.o
+[3273/3532] Building CXX object tools/lld/Common/CMakeFiles/lldCommon.dir/Timer.cpp.o
+[3274/3532] Building CXX object tools/lld/Common/CMakeFiles/lldCommon.dir/Utils.cpp.o
+[3275/3532] Building CXX object tools/lld/Common/CMakeFiles/lldCommon.dir/Args.cpp.o
+[3276/3532] Building CXX object tools/lld/Common/CMakeFiles/lldCommon.dir/CommonLinkerContext.cpp.o
+[3277/3532] Building CXX object tools/lld/Common/CMakeFiles/lldCommon.dir/DriverDispatcher.cpp.o
+[3278/3532] Building CXX object tools/lld/Common/CMakeFiles/lldCommon.dir/ErrorHandler.cpp.o
+[3279/3532] Building CXX object tools/lld/Common/CMakeFiles/lldCommon.dir/Filesystem.cpp.o
+[3280/3532] Building CXX object tools/lld/Common/CMakeFiles/lldCommon.dir/Memory.cpp.o
+[3281/3532] Building CXX object tools/lld/Common/CMakeFiles/lldCommon.dir/Strings.cpp.o
+[3282/3532] Building CXX object tools/lld/Common/CMakeFiles/lldCommon.dir/Version.cpp.o
+[3283/3532] Linking CXX static library lib/liblldCommon.a
+[3284/3532] Linking CXX static library lib/libclangAST.a
+[3285/3532] Linking CXX static library lib/libclangUnifiedSymbolResolution.a
+[3286/3532] Linking CXX static library lib/libclangEdit.a
+[3287/3532] Linking CXX static library lib/libclangCodeGenUtils.a
+[3288/3532] Linking CXX static library lib/libclangInstallAPI.a
+[3289/3532] Linking CXX static library lib/libclangScalableStaticAnalysisCore.a
+[3290/3532] Linking CXX static library lib/libclangASTMatchers.a
+[3291/3532] Linking CXX static library lib/libclangScalableStaticAnalysisSourceTransformation.a
+[3292/3532] Linking CXX static library lib/libclangAnalysis.a
+[3293/3532] Linking CXX static library lib/libclangAnalysisLifetimeSafety.a
+[3294/3532] Linking CXX static library lib/libclangScalableStaticAnalysisAnalyses.a
+[3295/3532] Linking CXX static library lib/libclangSema.a
+[3296/3532] Linking CXX static library lib/libclangParse.a
+[3297/3532] Linking CXX static library lib/libclangSerialization.a
+[3298/3532] Linking CXX static library lib/libclangFrontend.a
+[3299/3532] Linking CXX static library lib/libclangScalableStaticAnalysisFrontend.a
+[3300/3532] Linking CXX static library lib/libclangRewriteFrontend.a
+[3301/3532] Linking CXX static library lib/libclangDependencyScanning.a
+[3302/3532] Linking CXX static library lib/libclangExtractAPI.a
+[3303/3532] Linking CXX static library lib/libclangDriver.a
+[3304/3532] Building CXX object lib/CodeGen/SelectionDAG/CMakeFiles/LLVMSelectionDAG.dir/DAGCombiner.cpp.o
+FAILED: [code=1] lib/CodeGen/SelectionDAG/CMakeFiles/LLVMSelectionDAG.dir/DAGCombiner.cpp.o 
+CCACHE_CPP2=yes CCACHE_HASHDIR=yes CCACHE_SLOPPINESS=pch_defines,time_macros /usr/bin/ccache /usr/bin/c++ -D_GLIBCXX_USE_CXX11_ABI=1 -D_GNU_SOURCE -D__STDC_CONSTANT_MACROS -D__STDC_FORMAT_MACROS -D__STDC_LIMIT_MACROS -I/tmp/llvm-project-build-stage1/lib/CodeGen/SelectionDAG -I/var/llvm-compile-time-tracker/llvm-project/llvm/lib/CodeGen/SelectionDAG -I/tmp/llvm-project-build-stage1/include -I/var/llvm-compile-time-tracker/llvm-project/llvm/include -fPIC -fno-semantic-interposition -fvisibility-inlines-hidden -Werror=date-time -Wall -Wextra -Wno-unused-parameter -Wwrite-strings -Wcast-qual -Wno-missing-field-initializers -pedantic -Wno-long-long -Wimplicit-fallthrough -Wno-maybe-uninitialized -Wno-nonnull -Wno-class-memaccess -Wno-dangling-reference -Wno-redundant-move -Wno-pessimizing-move -Wno-array-bounds -Wno-stringop-overread -Wno-dangling-pointer -Wno-noexcept-type -Wdelete-non-virtual-dtor -Wsuggest-override -Wno-comment -Wno-misleading-indentation -Wctad-maybe-unsupported -fdiagnostics-color -ffunction-sections -fdata-sections -O3 -DNDEBUG -std=c++17 -fno-exceptions -funwind-tables -fno-rtti -MD -MT lib/CodeGen/SelectionDAG/CMakeFiles/LLVMSelectionDAG.dir/DAGCombiner.cpp.o -MF lib/CodeGen/SelectionDAG/CMakeFiles/LLVMSelectionDAG.dir/DAGCombiner.cpp.o.d -o lib/CodeGen/SelectionDAG/CMakeFiles/LLVMSelectionDAG.dir/DAGCombiner.cpp.o -c /var/llvm-compile-time-tracker/llvm-project/llvm/lib/CodeGen/SelectionDAG/DAGCombiner.cpp
+/var/llvm-compile-time-tracker/llvm-project/llvm/lib/CodeGen/SelectionDAG/DAGCombiner.cpp: In member function ‘llvm::SDValue {anonymous}::DAGCombiner::visitIMINMAX(llvm::SDNode*)’:
+/var/llvm-compile-time-tracker/llvm-project/llvm/lib/CodeGen/SelectionDAG/DAGCombiner.cpp:6665:30: warning: enumerated and non-enumerated type in conditional expression [-Wextra]
+ 6664 |     unsigned NarrowOpc = !IsSExt && IsSigned
+      |                          ~~~~~~~~~~~~~~~~~~~
+ 6665 |                              ? ISD::getOppositeSignednessMinMaxOpcode(Opcode)
+      |                              ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+ 6666 |                              : Opcode;
+      |                              ~~~~~~~~
+/var/llvm-compile-time-tracker/llvm-project/llvm/lib/CodeGen/SelectionDAG/DAGCombiner.cpp: In lambda function:
+/var/llvm-compile-time-tracker/llvm-project/llvm/lib/CodeGen/SelectionDAG/DAGCombiner.cpp:19395:31: error: too few arguments to function ‘bool isContractableFMUL(llvm::SDValue, bool)’
+19395 |         if (isContractableFMUL(FMul) && FMul.hasOneUse()) {
+      |             ~~~~~~~~~~~~~~~~~~^~~~~~
+/var/llvm-compile-time-tracker/llvm-project/llvm/lib/CodeGen/SelectionDAG/DAGCombiner.cpp:19262:13: note: declared here
+19262 | static bool isContractableFMUL(SDValue N, bool HasFMAD) {
+      |             ^~~~~~~~~~~~~~~~~~
+[3305/3532] Building AArch64GenInstrInfo.inc...
+[3306/3532] Building AArch64GenSubtargetInfo.inc...
+ninja: build stopped: subcommand failed.
+
+
+STDERR:
+Precompiled headers are disabled by default with GCC. Pass -DCMAKE_DISABLE_PRECOMPILE_HEADERS=OFF to override.
+CMake Warning at cmake/modules/HandleLLVMOptions.cmake:1483 (message):
+  Using ccache with precompiled headers with non-Clang compilers is not
+  supported and may lead to false positives.  Set
+  CMAKE_DISABLE_PRECOMPILE_HEADERS to ON/OFF to silence this warning.
+Call Stack (most recent call first):
+  CMakeLists.txt:1140 (include)
+
+
+CMake Deprecation Warning at /var/llvm-compile-time-tracker/llvm-project/clang/CMakeLists.txt:542 (message):
+  'CLANG_ENABLE_ARCMT' is deprecated as ARCMigrate has been removed from
+  Clang.  Please use 'CLANG_ENABLE_OBJC_REWRITER' instead to enable or
+  disable the Objective-C rewriter.
+
+
+Command exited with non-zero status 1
+80.51user 14.47system 0:08.27elapsed 1148%CPU (0avgtext+0avgdata 787964maxresident)k
+0inputs+52880outputs (265major+7340089minor)pagefaults 0swaps
