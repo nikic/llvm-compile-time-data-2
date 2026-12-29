@@ -349233,6 +349233,12 @@
             "author_name": "Matt Arsenault",
             "commit_date": "2026-12-29T07:17:56Z",
             "subject": "clang\/Preprocessor: Replace grep with FileCheck in tests (#256417)"
+        },
+        {
+            "hash": "7246804817dcc37df962380b2683c79289593e6a",
+            "author_name": "Yuta Mukai",
+            "commit_date": "2026-12-29T16:19:33+09:00",
+            "subject": "[AArch64] Add scheduling model and tuning for FUJITSU-MONAKA (#256770)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -383269,6 +383275,20 @@
             "author_name": "Vladimir Petrzhikovskii",
             "commit_date": "2026-12-28T20:59:30Z",
             "subject": "[IR] Add inline fast path for hasParamAttr() and hasRetAttr() (NFC)"
+        }
+    ],
+    "llvmbot\/perf\/pr-257119": [
+        {
+            "hash": "101047b0ece14fc4e1ba9309696023937fdead2b",
+            "author_name": "Hongyu Chen",
+            "commit_date": "2026-12-29T06:53:13Z",
+            "subject": "[RISCV][P-ext] Fold packed shifts with out-of-range constant shift amounts (#256928)"
+        },
+        {
+            "hash": "7bfa366b753455592f6a0703367454ce7d241183",
+            "author_name": "chandlerc",
+            "commit_date": "2026-12-29T07:23:44Z",
+            "subject": "[Clang][AST] Add a fast path linkage computation and reduce its overhead (#\u200b257119)"
         }
     ]
 }
