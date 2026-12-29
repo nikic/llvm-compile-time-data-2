@@ -383794,5 +383794,63 @@
             "commit_date": "2026-12-29T21:09:18Z",
             "subject": "fixup! [MemDep] Avoid alias queries for loads of different objects."
         }
+    ],
+    "hokein\/perf\/sourcemanager-4entry-cache-move-backward": [
+        {
+            "hash": "0a1e11e9dec637d1bf1317e9155fb5f66d0195cf",
+            "author_name": "Matt Arsenault",
+            "commit_date": "2026-12-22T23:20:38+08:00",
+            "subject": "AMDGPU: Add 512B GL2 prefetch hint support for gfx1260 (#255246)"
+        },
+        {
+            "hash": "82180c69cc4676e75a61774c084fec63854f34ca",
+            "author_name": "Haojian Wu",
+            "commit_date": "2026-12-23T15:36:43Z",
+            "subject": "[clang][Basic] Replace SourceManager FileID cache with a 4-entry MRU cache (NFC)"
+        },
+        {
+            "hash": "65ff87165545cd0e2564bbcfaa32a1d93a433ab1",
+            "author_name": "Haojian Wu",
+            "commit_date": "2026-12-28T13:39:11Z",
+            "subject": "Encapsulate 4-entry FileID MRU cache in SourceManager::FileIDMRUCache"
+        },
+        {
+            "hash": "333456a3b3f4cc28e1033134feaa72cd040eef9b",
+            "author_name": "Haojian Wu",
+            "commit_date": "2026-12-29T21:23:35Z",
+            "subject": "Experiment: use std::move_backward in FileIDMRUCache::insert"
+        }
+    ],
+    "hokein\/perf\/sourcemanager-4entry-cache-rotate": [
+        {
+            "hash": "0a1e11e9dec637d1bf1317e9155fb5f66d0195cf",
+            "author_name": "Matt Arsenault",
+            "commit_date": "2026-12-22T23:20:38+08:00",
+            "subject": "AMDGPU: Add 512B GL2 prefetch hint support for gfx1260 (#255246)"
+        },
+        {
+            "hash": "82180c69cc4676e75a61774c084fec63854f34ca",
+            "author_name": "Haojian Wu",
+            "commit_date": "2026-12-23T15:36:43Z",
+            "subject": "[clang][Basic] Replace SourceManager FileID cache with a 4-entry MRU cache (NFC)"
+        },
+        {
+            "hash": "65ff87165545cd0e2564bbcfaa32a1d93a433ab1",
+            "author_name": "Haojian Wu",
+            "commit_date": "2026-12-28T13:39:11Z",
+            "subject": "Encapsulate 4-entry FileID MRU cache in SourceManager::FileIDMRUCache"
+        },
+        {
+            "hash": "333456a3b3f4cc28e1033134feaa72cd040eef9b",
+            "author_name": "Haojian Wu",
+            "commit_date": "2026-12-29T21:23:35Z",
+            "subject": "Experiment: use std::move_backward in FileIDMRUCache::insert"
+        },
+        {
+            "hash": "ed5ae0a66a80e1b03684441b1aaf7d420336098a",
+            "author_name": "Haojian Wu",
+            "commit_date": "2026-12-29T21:24:20Z",
+            "subject": "Experiment: use std::rotate in FileIDMRUCache::lookup"
+        }
     ]
 }
