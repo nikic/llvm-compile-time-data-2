@@ -349971,6 +349971,24 @@
             "author_name": "Bal\u00e1zs Benics",
             "commit_date": "2026-12-30T10:38:11Z",
             "subject": "[clang][CFG] Do not destroy temporaries in unevaluated typeid operands (#257007)"
+        },
+        {
+            "hash": "6ca469d73886c3f558ce1917d1092c7d19e5ed32",
+            "author_name": "Matt Arsenault",
+            "commit_date": "2026-12-30T18:51:02+08:00",
+            "subject": "CodeGen: Require NoPHIs in passes after PHI elimination (#257159)"
+        },
+        {
+            "hash": "2d1056a0903454d02897dbfae2743e9ef1520c36",
+            "author_name": "Matt Arsenault",
+            "commit_date": "2026-12-30T18:54:08+08:00",
+            "subject": "CodeGen: Fix MIR tests running post-RA passes on invalid input (#257477)"
+        },
+        {
+            "hash": "e9350da0da39b3916e7826810d81c44e22577837",
+            "author_name": "Jared Wyles",
+            "commit_date": "2026-12-30T10:58:08Z",
+            "subject": "[CMake] Pass -fpch-instantiate-templates for Apple Clang PCH builds (#256878)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
