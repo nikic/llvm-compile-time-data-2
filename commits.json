@@ -350013,6 +350013,12 @@
             "author_name": "Matt Arsenault",
             "commit_date": "2026-12-30T11:18:33Z",
             "subject": "Bitstream: Decode single-chunk VBR fields inline (#244003)"
+        },
+        {
+            "hash": "1a6f3bef59e745281599c552682c960299861f23",
+            "author_name": "Bal\u00e1zs Benics",
+            "commit_date": "2026-12-30T12:39:06+01:00",
+            "subject": "[clang][CFG] Do not destroy temporaries in unselected _Generic operands (#257008)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -384095,27 +384101,33 @@
     ],
     "fhahn\/perf\/memdep-skip-alias-queries": [
         {
-            "hash": "1b3dcd7bb41967ce50eb3eb6160d942868420c61",
-            "author_name": "Florian Hahn",
-            "commit_date": "2026-12-29T11:30:09Z",
-            "subject": "Revert \"[DAGCombiner] Fix one-use FMA reassociation\" (#257169)"
+            "hash": "4f381ee12d5610dd59a7fb3dcb135321140217c9",
+            "author_name": "Yi Kong",
+            "commit_date": "2026-12-30T17:26:33+09:00",
+            "subject": "[llvm-profgen] Introduce ProfgenError and propagate Error in main() (#256159)"
         },
         {
-            "hash": "44b1cc99170b8e1b8ee49904db4623d8574f3d10",
+            "hash": "b2920fc24be74fbb03fcbc2c9791eb690443688e",
             "author_name": "Florian Hahn",
-            "commit_date": "2026-12-29T11:41:54Z",
+            "commit_date": "2026-12-30T08:46:58Z",
             "subject": "[GVN] Add tests for loads with different underlying objects (NFC)."
         },
         {
-            "hash": "ead1db66a6e983edb0c2e3457a2f17f0c7363940",
+            "hash": "a53c3288e3a6945b909c8e0e4b7da1cb35fa60b3",
             "author_name": "Florian Hahn",
-            "commit_date": "2026-12-29T11:41:54Z",
+            "commit_date": "2026-12-30T08:46:59Z",
             "subject": "[MemDep] Avoid alias queries for loads of different objects."
         },
         {
-            "hash": "b7d180f6bbfbfed2c5bae0d11082e4ae6742a4ef",
+            "hash": "f647ec3975320793fad417cee11c4fdb1afcd479",
             "author_name": "Florian Hahn",
-            "commit_date": "2026-12-29T21:09:18Z",
+            "commit_date": "2026-12-30T08:46:59Z",
+            "subject": "fixup! [MemDep] Avoid alias queries for loads of different objects."
+        },
+        {
+            "hash": "0797528684762de92e8eac0e35204d534d75bcc7",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-12-30T11:15:48Z",
             "subject": "fixup! [MemDep] Avoid alias queries for loads of different objects."
         }
     ],
@@ -384219,10 +384231,36 @@
             "subject": "[CodeView] Emit one S_LOCAL per stack-slot variable (#250461)"
         },
         {
-            "hash": "2ee6b33555154db3d0ca945b31ab56824fc186fb",
+            "hash": "b284d8b313f39c6f449242de9befedfc84a91975",
             "author_name": "Alexis Engelke",
-            "commit_date": "2026-12-30T11:17:41Z",
+            "commit_date": "2026-12-30T11:32:16Z",
             "subject": "C++ 20"
+        },
+        {
+            "hash": "21c9837e96280572c7ee99cfc3513d82f6a6ff40",
+            "author_name": "Alexis Engelke",
+            "commit_date": "2026-12-30T11:37:05Z",
+            "subject": "disable pch"
+        },
+        {
+            "hash": "c95c68451831965cffbe4c8a5771b15b44a78bd7",
+            "author_name": "Alexis Engelke",
+            "commit_date": "2026-12-30T11:37:21Z",
+            "subject": "Revert \"C++ 20\""
+        }
+    ],
+    "llvmbot\/perf\/pr-257471": [
+        {
+            "hash": "c36f6a285c4cd8e95620936a75af475d04649089",
+            "author_name": "Matt Arsenault",
+            "commit_date": "2026-12-30T11:18:33Z",
+            "subject": "Bitstream: Decode single-chunk VBR fields inline (#244003)"
+        },
+        {
+            "hash": "a64962295298979f525d7e497dd8c3b02cf44532",
+            "author_name": "mingmingl-llvm",
+            "commit_date": "2026-12-30T11:38:52Z",
+            "subject": "[Bitstream] Decode multi-chunk VBRs in a single word load (#\u200b257471)"
         }
     ]
 }
