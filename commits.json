@@ -349989,6 +349989,24 @@
             "author_name": "Jared Wyles",
             "commit_date": "2026-12-30T10:58:08Z",
             "subject": "[CMake] Pass -fpch-instantiate-templates for Apple Clang PCH builds (#256878)"
+        },
+        {
+            "hash": "8786bde3c61a5649e7b9f62ec06b329ffacf3611",
+            "author_name": "Matt Arsenault",
+            "commit_date": "2026-12-30T19:09:42+08:00",
+            "subject": "X86: Handle LEA defs in a subclass in OptimizeLEAs (#256841)"
+        },
+        {
+            "hash": "18cadeeaaf24f0c96841a84d3111ca7621a2badb",
+            "author_name": "Bill Wendling",
+            "commit_date": "2026-12-30T03:14:57-08:00",
+            "subject": "[TargetLowering] Don't abort on a scalable aggregate asm operand (#256681)"
+        },
+        {
+            "hash": "456641b888acb775d24a2228bf556f7915e89db1",
+            "author_name": "Matt Arsenault",
+            "commit_date": "2026-12-30T19:16:00+08:00",
+            "subject": "CodeGen: Replace grep with FileCheck in tests (#256726)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -384185,6 +384203,20 @@
             "author_name": "zyn0217",
             "commit_date": "2026-12-30T06:28:46Z",
             "subject": "[Clang] Remove duplicate constraint checking in diagnostics (#\u200b257432)"
+        }
+    ],
+    "aengelke\/perf\/cxx20": [
+        {
+            "hash": "cb71eebd638fa6ea371d893b7123638b5fc34c98",
+            "author_name": "Shawn Walker-Salas",
+            "commit_date": "2026-12-29T12:33:02Z",
+            "subject": "[CodeView] Emit one S_LOCAL per stack-slot variable (#250461)"
+        },
+        {
+            "hash": "2ee6b33555154db3d0ca945b31ab56824fc186fb",
+            "author_name": "Alexis Engelke",
+            "commit_date": "2026-12-30T11:17:41Z",
+            "subject": "C++ 20"
         }
     ]
 }

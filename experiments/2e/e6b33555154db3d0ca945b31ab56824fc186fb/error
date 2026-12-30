@@ -1,0 +1,223 @@
+MESSAGE: Execution of "sudo -u lctt-runner ./build_llvm_project_stage1.sh" failed
+
+STDOUT:
+[2575/6383] Building CXX object lib/Transforms/InstCombine/CMakeFiles/LLVMInstCombine.dir/InstCombinePHI.cpp.o
+[2576/6383] Building CXX object lib/Frontend/Atomic/CMakeFiles/LLVMFrontendAtomic.dir/Atomic.cpp.o
+[2577/6383] Building CXX object lib/Frontend/Offloading/CMakeFiles/LLVMFrontendOffloading.dir/Utility.cpp.o
+[2578/6383] Building CXX object lib/Transforms/InstCombine/CMakeFiles/LLVMInstCombine.dir/InstCombineSimplifyDemandedFP.cpp.o
+[2579/6383] Building CXX object lib/Transforms/InstCombine/CMakeFiles/LLVMInstCombine.dir/InstCombineLoadStoreAlloca.cpp.o
+[2580/6383] Building CXX object lib/Transforms/AggressiveInstCombine/CMakeFiles/LLVMAggressiveInstCombine.dir/AggressiveInstCombine.cpp.o
+[2581/6383] Building CXX object lib/Transforms/InstCombine/CMakeFiles/LLVMInstCombine.dir/InstCombineMulDivRem.cpp.o
+[2582/6383] Building CXX object lib/Transforms/InstCombine/CMakeFiles/LLVMInstCombine.dir/InstCombineCasts.cpp.o
+[2583/6383] Building CXX object lib/Transforms/InstCombine/CMakeFiles/LLVMInstCombine.dir/InstCombineAddSub.cpp.o
+[2584/6383] Building CXX object lib/Frontend/Offloading/CMakeFiles/LLVMFrontendOffloading.dir/PropertySet.cpp.o
+[2585/6383] Building CXX object lib/Transforms/Scalar/CMakeFiles/LLVMScalarOpts.dir/AnnotationRemarks.cpp.o
+[2586/6383] Building CXX object lib/Transforms/InstCombine/CMakeFiles/LLVMInstCombine.dir/InstCombineSimplifyDemanded.cpp.o
+[2587/6383] Building CXX object lib/Transforms/InstCombine/CMakeFiles/LLVMInstCombine.dir/InstCombineSelect.cpp.o
+[2588/6383] Building CXX object lib/Frontend/Offloading/CMakeFiles/LLVMFrontendOffloading.dir/OffloadWrapper.cpp.o
+[2589/6383] Building CXX object lib/Transforms/InstCombine/CMakeFiles/LLVMInstCombine.dir/InstCombineAndOrXor.cpp.o
+[2590/6383] Building CXX object lib/Transforms/Scalar/CMakeFiles/LLVMScalarOpts.dir/AlignmentFromAssumptions.cpp.o
+[2591/6383] Building CXX object lib/Transforms/Scalar/CMakeFiles/LLVMScalarOpts.dir/BDCE.cpp.o
+[2592/6383] Building CXX object lib/Transforms/Utils/CMakeFiles/LLVMTransformUtils.dir/SimplifyCFG.cpp.o
+/var/llvm-compile-time-tracker/llvm-project/llvm/lib/Transforms/Utils/SimplifyCFG.cpp: In lambda function:
+/var/llvm-compile-time-tracker/llvm-project/llvm/lib/Transforms/Utils/SimplifyCFG.cpp:1952:42: warning: implicit capture of ‘this’ via ‘[=]’ is deprecated in C++20 [-Wdeprecated]
+ 1952 |           all_of(OtherSuccIterPairRange, [=](const auto &Pair) {
+      |                                          ^
+/var/llvm-compile-time-tracker/llvm-project/llvm/lib/Transforms/Utils/SimplifyCFG.cpp:1952:42: note: add explicit ‘this’ or ‘*this’ capture
+[2593/6383] Linking CXX static library lib/libLLVMTransformUtils.a
+[2594/6383] Linking CXX static library lib/libLLVMAggressiveInstCombine.a
+[2595/6383] Building CXX object lib/Transforms/Scalar/CMakeFiles/LLVMScalarOpts.dir/DCE.cpp.o
+[2596/6383] Building CXX object lib/Transforms/Scalar/CMakeFiles/LLVMScalarOpts.dir/CallSiteSplitting.cpp.o
+[2597/6383] Building CXX object lib/Transforms/Scalar/CMakeFiles/LLVMScalarOpts.dir/ADCE.cpp.o
+[2598/6383] Building CXX object lib/Transforms/InstCombine/CMakeFiles/LLVMInstCombine.dir/InstCombineVectorOps.cpp.o
+[2599/6383] Building CXX object lib/Transforms/Scalar/CMakeFiles/LLVMScalarOpts.dir/CorrelatedValuePropagation.cpp.o
+[2600/6383] Building CXX object lib/Transforms/Scalar/CMakeFiles/LLVMScalarOpts.dir/DropUnnecessaryAssumes.cpp.o
+[2601/6383] Building CXX object lib/Transforms/Scalar/CMakeFiles/LLVMScalarOpts.dir/ConstantHoisting.cpp.o
+[2602/6383] Building CXX object lib/Transforms/Scalar/CMakeFiles/LLVMScalarOpts.dir/FlattenCFGPass.cpp.o
+[2603/6383] Building CXX object lib/Transforms/Scalar/CMakeFiles/LLVMScalarOpts.dir/DivRemPairs.cpp.o
+[2604/6383] Building CXX object lib/Transforms/InstCombine/CMakeFiles/LLVMInstCombine.dir/InstructionCombining.cpp.o
+[2605/6383] Building CXX object lib/Transforms/Scalar/CMakeFiles/LLVMScalarOpts.dir/IVUsersPrinter.cpp.o
+[2606/6383] Building CXX object lib/Transforms/InstCombine/CMakeFiles/LLVMInstCombine.dir/InstCombineCalls.cpp.o
+[2607/6383] Building CXX object lib/Transforms/InstCombine/CMakeFiles/LLVMInstCombine.dir/InstCombineCompares.cpp.o
+[2608/6383] Linking CXX static library lib/libLLVMInstCombine.a
+[2609/6383] Building CXX object lib/Transforms/Scalar/CMakeFiles/LLVMScalarOpts.dir/ExpandMemCmp.cpp.o
+[2610/6383] Building CXX object lib/Transforms/Scalar/CMakeFiles/LLVMScalarOpts.dir/Float2Int.cpp.o
+[2611/6383] Building CXX object lib/Transforms/Scalar/CMakeFiles/LLVMScalarOpts.dir/GuardWidening.cpp.o
+[2612/6383] Building CXX object lib/Transforms/Scalar/CMakeFiles/LLVMScalarOpts.dir/EarlyCSE.cpp.o
+[2613/6383] Building CXX object lib/Transforms/Scalar/CMakeFiles/LLVMScalarOpts.dir/HoistZeroCostConditionalValues.cpp.o
+[2614/6383] Building CXX object lib/Transforms/Scalar/CMakeFiles/LLVMScalarOpts.dir/InductiveRangeCheckElimination.cpp.o
+[2615/6383] Building CXX object lib/Transforms/Scalar/CMakeFiles/LLVMScalarOpts.dir/InferAlignment.cpp.o
+[2616/6383] Building CXX object lib/Transforms/Scalar/CMakeFiles/LLVMScalarOpts.dir/ConstraintElimination.cpp.o
+[2617/6383] Building CXX object lib/Transforms/Scalar/CMakeFiles/LLVMScalarOpts.dir/InstSimplifyPass.cpp.o
+[2618/6383] Building CXX object lib/Transforms/Scalar/CMakeFiles/LLVMScalarOpts.dir/GVNSink.cpp.o
+/var/llvm-compile-time-tracker/llvm-project/llvm/lib/Transforms/Scalar/GVNSink.cpp: In lambda function:
+/var/llvm-compile-time-tracker/llvm-project/llvm/lib/Transforms/Scalar/GVNSink.cpp:446:39: warning: implicit capture of ‘this’ via ‘[=]’ is deprecated in C++20 [-Wdeprecated]
+  446 |       hash_code H = exp->getHashValue([=](Value *V) { return lookupOrAdd(V); });
+      |                                       ^
+/var/llvm-compile-time-tracker/llvm-project/llvm/lib/Transforms/Scalar/GVNSink.cpp:446:39: note: add explicit ‘this’ or ‘*this’ capture
+[2619/6383] Building CXX object lib/Transforms/Scalar/CMakeFiles/LLVMScalarOpts.dir/GVNHoist.cpp.o
+[2620/6383] Building CXX object lib/Transforms/Scalar/CMakeFiles/LLVMScalarOpts.dir/InferAddressSpaces.cpp.o
+/var/llvm-compile-time-tracker/llvm-project/llvm/lib/Transforms/Scalar/InferAddressSpaces.cpp: In lambda function:
+/var/llvm-compile-time-tracker/llvm-project/llvm/lib/Transforms/Scalar/InferAddressSpaces.cpp:1380:34: warning: implicit capture of ‘this’ via ‘[=]’ is deprecated in C++20 [-Wdeprecated]
+ 1380 |       if (any_of(ConstantPtrOps, [=](Constant *C) {
+      |                                  ^
+/var/llvm-compile-time-tracker/llvm-project/llvm/lib/Transforms/Scalar/InferAddressSpaces.cpp:1380:34: note: add explicit ‘this’ or ‘*this’ capture
+[2621/6383] Building CXX object lib/Transforms/Scalar/CMakeFiles/LLVMScalarOpts.dir/DFAJumpThreading.cpp.o
+[2622/6383] Building CXX object lib/Transforms/Scalar/CMakeFiles/LLVMScalarOpts.dir/DeadStoreElimination.cpp.o
+[2623/6383] Building CXX object lib/Transforms/Scalar/CMakeFiles/LLVMScalarOpts.dir/LoopAccessAnalysisPrinter.cpp.o
+[2624/6383] Building CXX object lib/Transforms/Scalar/CMakeFiles/LLVMScalarOpts.dir/IndVarSimplify.cpp.o
+[2625/6383] Building CXX object lib/Transforms/Scalar/CMakeFiles/LLVMScalarOpts.dir/LogicalSROA.cpp.o
+[2626/6383] Building CXX object lib/Transforms/Scalar/CMakeFiles/LLVMScalarOpts.dir/JumpTableToSwitch.cpp.o
+[2627/6383] Building CXX object lib/Transforms/Scalar/CMakeFiles/LLVMScalarOpts.dir/LoopSink.cpp.o
+[2628/6383] Building CXX object lib/Transforms/Scalar/CMakeFiles/LLVMScalarOpts.dir/LoopBoundSplit.cpp.o
+[2629/6383] Building CXX object lib/Transforms/Scalar/CMakeFiles/LLVMScalarOpts.dir/GVN.cpp.o
+[2630/6383] Building CXX object lib/Transforms/Scalar/CMakeFiles/LLVMScalarOpts.dir/LoopDataPrefetch.cpp.o
+[2631/6383] Building CXX object lib/Transforms/Scalar/CMakeFiles/LLVMScalarOpts.dir/LoopDeletion.cpp.o
+[2632/6383] Building CXX object lib/Transforms/Scalar/CMakeFiles/LLVMScalarOpts.dir/LoopInstSimplify.cpp.o
+[2633/6383] Building CXX object lib/Transforms/Scalar/CMakeFiles/LLVMScalarOpts.dir/JumpThreading.cpp.o
+[2634/6383] Building CXX object lib/Transforms/Scalar/CMakeFiles/LLVMScalarOpts.dir/LowerAtomicPass.cpp.o
+[2635/6383] Building CXX object lib/Transforms/Scalar/CMakeFiles/LLVMScalarOpts.dir/LoopDistribute.cpp.o
+[2636/6383] Building CXX object lib/Transforms/Scalar/CMakeFiles/LLVMScalarOpts.dir/LoopFuse.cpp.o
+[2637/6383] Building CXX object lib/Transforms/Scalar/CMakeFiles/LLVMScalarOpts.dir/LoopLoadElimination.cpp.o
+[2638/6383] Building CXX object lib/Transforms/Scalar/CMakeFiles/LLVMScalarOpts.dir/LoopPassManager.cpp.o
+[2639/6383] Building CXX object lib/Transforms/Scalar/CMakeFiles/LLVMScalarOpts.dir/LoopFlatten.cpp.o
+[2640/6383] Building CXX object lib/Transforms/Scalar/CMakeFiles/LLVMScalarOpts.dir/LoopRotation.cpp.o
+[2641/6383] Building CXX object lib/Transforms/Scalar/CMakeFiles/LLVMScalarOpts.dir/LoopUnrollAndJamPass.cpp.o
+[2642/6383] Building CXX object lib/Transforms/Scalar/CMakeFiles/LLVMScalarOpts.dir/LoopPredication.cpp.o
+[2643/6383] Building CXX object lib/Transforms/Scalar/CMakeFiles/LLVMScalarOpts.dir/LICM.cpp.o
+[2644/6383] Building CXX object lib/Transforms/Scalar/CMakeFiles/LLVMScalarOpts.dir/LowerGuardIntrinsic.cpp.o
+[2645/6383] Building CXX object lib/Transforms/Scalar/CMakeFiles/LLVMScalarOpts.dir/LoopTermFold.cpp.o
+[2646/6383] Building CXX object lib/Transforms/Scalar/CMakeFiles/LLVMScalarOpts.dir/LoopVersioningLICM.cpp.o
+[2647/6383] Building CXX object lib/Transforms/Scalar/CMakeFiles/LLVMScalarOpts.dir/LoopSimplifyCFG.cpp.o
+[2648/6383] Building CXX object lib/Transforms/Scalar/CMakeFiles/LLVMScalarOpts.dir/MakeGuardsExplicit.cpp.o
+[2649/6383] Building CXX object lib/Transforms/Scalar/CMakeFiles/LLVMScalarOpts.dir/LowerWidenableCondition.cpp.o
+[2650/6383] Building CXX object lib/Transforms/Scalar/CMakeFiles/LLVMScalarOpts.dir/LowerConstantIntrinsics.cpp.o
+[2651/6383] Building CXX object lib/Transforms/Scalar/CMakeFiles/LLVMScalarOpts.dir/LowerExpectIntrinsic.cpp.o
+[2652/6383] Building CXX object lib/Transforms/Scalar/CMakeFiles/LLVMScalarOpts.dir/Scalar.cpp.o
+[2653/6383] Building CXX object lib/Transforms/Scalar/CMakeFiles/LLVMScalarOpts.dir/LoopInterchange.cpp.o
+[2654/6383] Building CXX object lib/Transforms/Scalar/CMakeFiles/LLVMScalarOpts.dir/MergedLoadStoreMotion.cpp.o
+[2655/6383] Building CXX object lib/Transforms/Scalar/CMakeFiles/LLVMScalarOpts.dir/Reg2Mem.cpp.o
+[2656/6383] Building CXX object lib/Transforms/Scalar/CMakeFiles/LLVMScalarOpts.dir/LoopIdiomRecognize.cpp.o
+[2657/6383] Building CXX object lib/Transforms/Scalar/CMakeFiles/LLVMScalarOpts.dir/PartiallyInlineLibCalls.cpp.o
+[2658/6383] Building CXX object lib/Transforms/Scalar/CMakeFiles/LLVMScalarOpts.dir/LoopUnrollPass.cpp.o
+[2659/6383] Building CXX object lib/Transforms/Scalar/CMakeFiles/LLVMScalarOpts.dir/SCCP.cpp.o
+[2660/6383] Building CXX object lib/Transforms/Scalar/CMakeFiles/LLVMScalarOpts.dir/LowerMatrixIntrinsics.cpp.o
+FAILED: [code=1] lib/Transforms/Scalar/CMakeFiles/LLVMScalarOpts.dir/LowerMatrixIntrinsics.cpp.o 
+CCACHE_CPP2=yes CCACHE_HASHDIR=yes CCACHE_SLOPPINESS=pch_defines,time_macros /usr/bin/ccache /usr/bin/c++ -D_GLIBCXX_USE_CXX11_ABI=1 -D_GNU_SOURCE -D__STDC_CONSTANT_MACROS -D__STDC_FORMAT_MACROS -D__STDC_LIMIT_MACROS -I/tmp/llvm-project-build-stage1/lib/Transforms/Scalar -I/var/llvm-compile-time-tracker/llvm-project/llvm/lib/Transforms/Scalar -I/tmp/llvm-project-build-stage1/include -I/var/llvm-compile-time-tracker/llvm-project/llvm/include -fPIC -fno-semantic-interposition -fvisibility-inlines-hidden -Werror=date-time -Wall -Wextra -Wno-unused-parameter -Wwrite-strings -Wcast-qual -Wno-missing-field-initializers -pedantic -Wno-long-long -Wimplicit-fallthrough -Wno-maybe-uninitialized -Wno-nonnull -Wno-class-memaccess -Wno-dangling-reference -Wno-redundant-move -Wno-pessimizing-move -Wno-array-bounds -Wno-stringop-overread -Wno-dangling-pointer -Wno-noexcept-type -Wdelete-non-virtual-dtor -Wsuggest-override -Wno-comment -Wno-misleading-indentation -Wctad-maybe-unsupported -fdiagnostics-color -ffunction-sections -fdata-sections -O3 -DNDEBUG -std=c++20 -fno-exceptions -funwind-tables -fno-rtti -MD -MT lib/Transforms/Scalar/CMakeFiles/LLVMScalarOpts.dir/LowerMatrixIntrinsics.cpp.o -MF lib/Transforms/Scalar/CMakeFiles/LLVMScalarOpts.dir/LowerMatrixIntrinsics.cpp.o.d -fmodules-ts -fmodule-mapper=lib/Transforms/Scalar/CMakeFiles/LLVMScalarOpts.dir/LowerMatrixIntrinsics.cpp.o.modmap -MD -fdeps-format=p1689r5 -x c++ -o lib/Transforms/Scalar/CMakeFiles/LLVMScalarOpts.dir/LowerMatrixIntrinsics.cpp.o -c /var/llvm-compile-time-tracker/llvm-project/llvm/lib/Transforms/Scalar/LowerMatrixIntrinsics.cpp
+In file included from /var/llvm-compile-time-tracker/llvm-project/llvm/include/llvm/ADT/ADL.h:12,
+                 from /var/llvm-compile-time-tracker/llvm-project/llvm/include/llvm/ADT/DenseMap.h:24,
+                 from /var/llvm-compile-time-tracker/llvm-project/llvm/include/llvm/IR/PassManager.h:40,
+                 from /var/llvm-compile-time-tracker/llvm-project/llvm/include/llvm/Transforms/Scalar/LowerMatrixIntrinsics.h:16,
+                 from /var/llvm-compile-time-tracker/llvm-project/llvm/lib/Transforms/Scalar/LowerMatrixIntrinsics.cpp:20:
+/usr/include/c++/15/type_traits: In instantiation of ‘constexpr const bool std::__is_implicitly_default_constructible_v<{anonymous}::LowerMatrixIntrinsics::MatrixTy>’:
+/usr/include/c++/15/type_traits:1368:23:   required from ‘struct std::__is_implicitly_default_constructible<{anonymous}::LowerMatrixIntrinsics::MatrixTy>’
+ 1368 |     : __bool_constant<__is_implicitly_default_constructible_v<_Tp>>
+      |                       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/c++/15/type_traits:189:35:   required by substitution of ‘template<class ... _Bn> std::__detail::__first_t<std::integral_constant<bool, true>, typename std::enable_if<(bool)(_Bn::value), void>::type ...> std::__detail::__and_fn(int) [with _Bn = {std::__is_implicitly_default_constructible<llvm::Value*>, std::__is_implicitly_default_constructible<{anonymous}::LowerMatrixIntrinsics::MatrixTy>}]’
+  189 |                                       __enable_if_t<bool(_Bn::value)>...>;
+      |                                                               ^~~~~
+/usr/include/c++/15/type_traits:205:42:   required from ‘struct std::__and_<std::__is_implicitly_default_constructible<llvm::Value*>, std::__is_implicitly_default_constructible<{anonymous}::LowerMatrixIntrinsics::MatrixTy> >’
+  205 |     : decltype(__detail::__and_fn<_Bn...>(0))
+      |                ~~~~~~~~~~~~~~~~~~~~~~~~~~^~~
+/usr/include/c++/15/type_traits:210:34:   required from ‘struct std::__not_<std::__and_<std::__is_implicitly_default_constructible<llvm::Value*>, std::__is_implicitly_default_constructible<{anonymous}::LowerMatrixIntrinsics::MatrixTy> > >’
+  210 |     : __bool_constant<!bool(_Pp::value)>
+      |                                  ^~~~~
+/usr/include/c++/15/bits/stl_pair.h:362:16:   required from ‘struct std::pair<llvm::Value*, {anonymous}::LowerMatrixIntrinsics::MatrixTy>’
+  362 |       explicit(__not_<__and_<__is_implicitly_default_constructible<_T1>,
+      |                ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  363 |                              __is_implicitly_default_constructible<_T2>>>())
+      |                              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/c++/15/type_traits:1340:25:   required by substitution of ‘template<class _Tp, class ... _Args> using std::__is_trivially_constructible_impl = std::__bool_constant<__is_trivially_constructible(_Tp, _Args ...)> [with _Tp = std::pair<llvm::Value*, {anonymous}::LowerMatrixIntrinsics::MatrixTy>; _Args = {const std::pair<llvm::Value*, {anonymous}::LowerMatrixIntrinsics::MatrixTy>&}]’
+ 1340 |       = __bool_constant<__is_trivially_constructible(_Tp, _Args...)>;
+      |                         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/c++/15/type_traits:1404:12:   required from ‘struct std::is_trivially_copy_constructible<std::pair<llvm::Value*, {anonymous}::LowerMatrixIntrinsics::MatrixTy> >’
+ 1404 |     struct is_trivially_copy_constructible
+      |            ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/var/llvm-compile-time-tracker/llvm-project/llvm/include/llvm/ADT/SmallVector.h:344:79:   required from ‘class llvm::SmallVectorImpl<std::pair<llvm::Value*, {anonymous}::LowerMatrixIntrinsics::MatrixTy> >’
+  344 | template <typename T, bool = (std::is_trivially_copy_constructible<T>::value) &&
+      |                              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~
+  345 |                              (std::is_trivially_move_constructible<T>::value) &&
+      |                              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~  
+/var/llvm-compile-time-tracker/llvm-project/llvm/include/llvm/ADT/SmallVector.h:1268:22:   required from ‘class llvm::SmallVector<std::pair<llvm::Value*, {anonymous}::LowerMatrixIntrinsics::MatrixTy>, 0>’
+ 1268 | class LLVM_GSL_OWNER SmallVector : public SmallVectorImpl<T>,
+      |                      ^~~~~~~~~~~
+/var/llvm-compile-time-tracker/llvm-project/llvm/include/llvm/ADT/MapVector.h:42:9:   required from ‘class llvm::MapVector<llvm::Value*, {anonymous}::LowerMatrixIntrinsics::MatrixTy>’
+   42 |   using value_type = typename VectorType::value_type;
+      |         ^~~~~~~~~~
+/var/llvm-compile-time-tracker/llvm-project/llvm/lib/Transforms/Scalar/LowerMatrixIntrinsics.cpp:522:32:   required from here
+  522 |   MapVector<Value *, MatrixTy> Inst2ColumnMatrix;
+      |                                ^~~~~~~~~~~~~~~~~
+/usr/include/c++/15/type_traits:1364:41: error: default member initializer for ‘{anonymous}::LowerMatrixIntrinsics::OpInfoTy::NumStores’ required before the end of its enclosing class
+ 1364 |       = requires (void(&__f)(_Tp)) { __f({}); };
+      |                                      ~~~^~~~
+/var/llvm-compile-time-tracker/llvm-project/llvm/lib/Transforms/Scalar/LowerMatrixIntrinsics.cpp:341:24: note: defined here
+  341 |     unsigned NumStores = 0;
+      |                        ^~~~
+/usr/include/c++/15/type_traits:1364:41: error: default member initializer for ‘{anonymous}::LowerMatrixIntrinsics::OpInfoTy::NumLoads’ required before the end of its enclosing class
+ 1364 |       = requires (void(&__f)(_Tp)) { __f({}); };
+      |                                      ~~~^~~~
+/var/llvm-compile-time-tracker/llvm-project/llvm/lib/Transforms/Scalar/LowerMatrixIntrinsics.cpp:343:23: note: defined here
+  343 |     unsigned NumLoads = 0;
+      |                       ^~~~
+/usr/include/c++/15/type_traits:1364:41: error: default member initializer for ‘{anonymous}::LowerMatrixIntrinsics::OpInfoTy::NumComputeOps’ required before the end of its enclosing class
+ 1364 |       = requires (void(&__f)(_Tp)) { __f({}); };
+      |                                      ~~~^~~~
+/var/llvm-compile-time-tracker/llvm-project/llvm/lib/Transforms/Scalar/LowerMatrixIntrinsics.cpp:345:28: note: defined here
+  345 |     unsigned NumComputeOps = 0;
+      |                            ^~~~
+/usr/include/c++/15/type_traits:1364:41: error: default member initializer for ‘{anonymous}::LowerMatrixIntrinsics::OpInfoTy::NumExposedTransposes’ required before the end of its enclosing class
+ 1364 |       = requires (void(&__f)(_Tp)) { __f({}); };
+      |                                      ~~~^~~~
+/var/llvm-compile-time-tracker/llvm-project/llvm/lib/Transforms/Scalar/LowerMatrixIntrinsics.cpp:349:35: note: defined here
+  349 |     unsigned NumExposedTransposes = 0;
+      |                                   ^~~~
+/var/llvm-compile-time-tracker/llvm-project/llvm/lib/Transforms/Scalar/LowerMatrixIntrinsics.cpp: In member function ‘std::pair<{anonymous}::LowerMatrixIntrinsics::OpInfoTy, {anonymous}::LowerMatrixIntrinsics::OpInfoTy> {anonymous}::LowerMatrixIntrinsics::RemarkGenerator::sumOpInfos(llvm::Value*, llvm::SmallPtrSetImpl<llvm::Value*>&, const llvm::SmallSetVector<llvm::Value*, 32>&, llvm::DenseMap<llvm::Value*, llvm::SmallPtrSet<llvm::Value*, 2> >&) const’:
+/var/llvm-compile-time-tracker/llvm-project/llvm/lib/Transforms/Scalar/LowerMatrixIntrinsics.cpp:2808:17: error: could not convert ‘<brace-enclosed initializer list>()’ from ‘<brace-enclosed initializer list>’ to ‘std::pair<{anonymous}::LowerMatrixIntrinsics::OpInfoTy, {anonymous}::LowerMatrixIntrinsics::OpInfoTy>’
+ 2808 |         return {};
+      |                 ^
+      |                 |
+      |                 <brace-enclosed initializer list>
+/var/llvm-compile-time-tracker/llvm-project/llvm/lib/Transforms/Scalar/LowerMatrixIntrinsics.cpp:2812:17: error: could not convert ‘<brace-enclosed initializer list>()’ from ‘<brace-enclosed initializer list>’ to ‘std::pair<{anonymous}::LowerMatrixIntrinsics::OpInfoTy, {anonymous}::LowerMatrixIntrinsics::OpInfoTy>’
+ 2812 |         return {};
+      |                 ^
+      |                 |
+      |                 <brace-enclosed initializer list>
+[2661/6383] Building CXX object lib/Transforms/Scalar/CMakeFiles/LLVMScalarOpts.dir/PlaceSafepoints.cpp.o
+[2662/6383] Building CXX object lib/Transforms/Scalar/CMakeFiles/LLVMScalarOpts.dir/NaryReassociate.cpp.o
+[2663/6383] Building CXX object lib/Transforms/Scalar/CMakeFiles/LLVMScalarOpts.dir/MemCpyOptimizer.cpp.o
+[2664/6383] Building CXX object lib/Transforms/Scalar/CMakeFiles/LLVMScalarOpts.dir/ScalarOptions.cpp.o
+[2665/6383] Building CXX object lib/Transforms/Scalar/CMakeFiles/LLVMScalarOpts.dir/MergeICmps.cpp.o
+[2666/6383] Building CXX object lib/Transforms/Scalar/CMakeFiles/LLVMScalarOpts.dir/SpeculativeExecution.cpp.o
+[2667/6383] Building CXX object lib/Transforms/Scalar/CMakeFiles/LLVMScalarOpts.dir/Sink.cpp.o
+[2668/6383] Building CXX object lib/Transforms/Scalar/CMakeFiles/LLVMScalarOpts.dir/SimplifyCFGPass.cpp.o
+[2669/6383] Building CXX object lib/Transforms/Scalar/CMakeFiles/LLVMScalarOpts.dir/Scalarizer.cpp.o
+[2670/6383] Building CXX object lib/Transforms/Scalar/CMakeFiles/LLVMScalarOpts.dir/Reassociate.cpp.o
+[2671/6383] Building CXX object lib/Transforms/Scalar/CMakeFiles/LLVMScalarOpts.dir/ScalarizeMaskedMemIntrin.cpp.o
+[2672/6383] Building CXX object lib/Transforms/Scalar/CMakeFiles/LLVMScalarOpts.dir/SeparateConstOffsetFromGEP.cpp.o
+[2673/6383] Building CXX object lib/Transforms/Scalar/CMakeFiles/LLVMScalarOpts.dir/LoopStrengthReduce.cpp.o
+[2674/6383] Building CXX object lib/Transforms/Scalar/CMakeFiles/LLVMScalarOpts.dir/RewriteStatepointsForGC.cpp.o
+[2675/6383] Building CXX object lib/Transforms/Scalar/CMakeFiles/LLVMScalarOpts.dir/NewGVN.cpp.o
+[2676/6383] Building CXX object lib/Transforms/Scalar/CMakeFiles/LLVMScalarOpts.dir/SimpleLoopUnswitch.cpp.o
+[2677/6383] Building CXX object lib/Transforms/Scalar/CMakeFiles/LLVMScalarOpts.dir/SROA.cpp.o
+ninja: build stopped: subcommand failed.
+
+
+STDERR:
+Precompiled headers are disabled by default with GCC. Pass -DCMAKE_DISABLE_PRECOMPILE_HEADERS=OFF to override.
+CMake Warning at cmake/modules/HandleLLVMOptions.cmake:1483 (message):
+  Using ccache with precompiled headers with non-Clang compilers is not
+  supported and may lead to false positives.  Set
+  CMAKE_DISABLE_PRECOMPILE_HEADERS to ON/OFF to silence this warning.
+Call Stack (most recent call first):
+  CMakeLists.txt:1140 (include)
+
+
+CMake Deprecation Warning at /var/llvm-compile-time-tracker/llvm-project/clang/CMakeLists.txt:542 (message):
+  'CLANG_ENABLE_ARCMT' is deprecated as ARCMigrate has been removed from
+  Clang.  Please use 'CLANG_ENABLE_OBJC_REWRITER' instead to enable or
+  disable the Objective-C rewriter.
+
+
+Command exited with non-zero status 1
+2825.51user 165.56system 3:10.26elapsed 1572%CPU (0avgtext+0avgdata 851620maxresident)k
+488inputs+26008outputs (90major+89981586minor)pagefaults 0swaps
