@@ -1,0 +1,211 @@
+MESSAGE: Execution of "sudo -u lctt-runner ./build_llvm_project_stage2.sh" failed
+
+STDOUT:
+2  clang++   0x00005ba51cde4880
+3  libc.so.6 0x00007dea8b445d10
+4  clang++   0x00005ba51f84af69 clang::OverloadCandidateSet::destroyCandidates() + 233
+5  clang++   0x00005ba51f881959 clang::Sema::BuildOverloadedCallExpr(clang::Scope*, clang::Expr*, clang::UnresolvedLookupExpr*, clang::SourceLocation, llvm::MutableArrayRef<clang::Expr*>, clang::SourceLocation, clang::Expr*, bool, bool) + 473
+6  clang++   0x00005ba51f4d9e3d clang::Sema::BuildCallExpr(clang::Scope*, clang::Expr*, clang::SourceLocation, llvm::MutableArrayRef<clang::Expr*>, clang::SourceLocation, clang::Expr*, bool, bool) + 4381
+7  clang++   0x00005ba51f4daab4 clang::Sema::ActOnCallExpr(clang::Scope*, clang::Expr*, clang::SourceLocation, llvm::MutableArrayRef<clang::Expr*>, clang::SourceLocation, clang::Expr*) + 84
+8  clang++   0x00005ba51fabb524
+9  clang++   0x00005ba51faae050
+10 clang++   0x00005ba51fab07c1
+11 clang++   0x00005ba51fab291e clang::Sema::SubstType(clang::TypeSourceInfo*, clang::MultiLevelTemplateArgumentList const&, clang::SourceLocation, clang::DeclarationName, bool) + 174
+12 clang++   0x00005ba51fad28fd clang::Sema::SubstBaseSpecifiers(clang::CXXRecordDecl*, clang::CXXRecordDecl*, clang::MultiLevelTemplateArgumentList const&) + 1053
+13 clang++   0x00005ba51fad3415 clang::Sema::InstantiateClassImpl(clang::SourceLocation, clang::CXXRecordDecl*, clang::CXXRecordDecl*, clang::MultiLevelTemplateArgumentList const&, clang::TemplateSpecializationKind, bool) + 1077
+14 clang++   0x00005ba51fae3fd8 clang::Sema::InstantiateClassTemplateSpecialization(clang::SourceLocation, clang::ClassTemplateSpecializationDecl*, clang::TemplateSpecializationKind, bool, bool) + 488
+15 clang++   0x00005ba51fb57d62
+16 clang++   0x00005ba5208ebd64 clang::StackExhaustionHandler::runWithSufficientStackSpace(clang::SourceLocation, llvm::function_ref<void ()>) + 84
+17 clang++   0x00005ba51fb60244 clang::Sema::RequireCompleteTypeImpl(clang::SourceLocation, clang::QualType, clang::Sema::CompleteTypeKind, clang::Sema::TypeDiagnoser*) + 1668
+18 clang++   0x00005ba51fb603c5 clang::Sema::RequireCompleteType(clang::SourceLocation, clang::QualType, clang::Sema::CompleteTypeKind, clang::Sema::TypeDiagnoser&) + 21
+19 clang++   0x00005ba51f1b928e clang::Sema::RequireCompleteDeclContext(clang::CXXScopeSpec&, clang::DeclContext*) + 222
+20 clang++   0x00005ba51f68e62c clang::Sema::LookupParsedName(clang::LookupResult&, clang::Scope*, clang::CXXScopeSpec*, clang::QualType, bool, bool) + 396
+21 clang++   0x00005ba51f4f2772 clang::Sema::BuildQualifiedDeclarationNameExpr(clang::CXXScopeSpec&, clang::DeclarationNameInfo const&, bool, clang::TypeSourceInfo**) + 226
+22 clang++   0x00005ba51fac9ff5
+23 clang++   0x00005ba51fac1cbe
+24 clang++   0x00005ba51fabdc5a
+25 clang++   0x00005ba51faad078
+26 clang++   0x00005ba51fab07c1
+27 clang++   0x00005ba51fab1a8f
+28 clang++   0x00005ba51fab21a4 clang::Sema::SubstType(clang::QualType, clang::MultiLevelTemplateArgumentList const&, clang::SourceLocation, clang::DeclarationName, bool*) + 164
+29 clang++   0x00005ba51f96ff87 clang::Sema::CheckTemplateArgument(clang::NamedDecl*, clang::TemplateArgumentLoc&, clang::NamedDecl*, clang::SourceLocation, clang::SourceLocation, unsigned int, clang::Sema::CheckTemplateArgumentInfo&, clang::Sema::CheckTemplateArgumentKind) + 3399
+30 clang++   0x00005ba51f9c609a
+31 clang++   0x00005ba51fa14e6d clang::Sema::FinishTemplateArgumentDeduction(clang::FunctionTemplateDecl*, llvm::SmallVectorImpl<clang::DeducedTemplateArgument>&, unsigned int, clang::FunctionDecl*&, clang::sema::TemplateDeductionInfo&, llvm::SmallVectorImpl<clang::Sema::OriginalCallArg> const*, bool, bool, bool, llvm::function_ref<bool (bool)>) + 589
+32 clang++   0x00005ba51fa1605f
+33 clang++   0x00005ba5208ebd64 clang::StackExhaustionHandler::runWithSufficientStackSpace(clang::SourceLocation, llvm::function_ref<void ()>) + 84
+34 clang++   0x00005ba51f9f340a clang::Sema::DeduceTemplateArguments(clang::FunctionTemplateDecl*, clang::TemplateArgumentListInfo*, llvm::ArrayRef<clang::Expr*>, clang::FunctionDecl*&, clang::sema::TemplateDeductionInfo&, bool, bool, bool, clang::QualType, clang::Expr::Classification, bool, llvm::function_ref<bool (llvm::ArrayRef<clang::QualType>, bool)>) + 8586
+35 clang++   0x00005ba51f86cb41
+36 clang++   0x00005ba51f86d213 clang::OverloadCandidateSet::InjectNonDeducedTemplateCandidates(clang::Sema&) + 147
+37 clang++   0x00005ba51f86d34c clang::OverloadCandidateSet::BestViableFunction(clang::Sema&, clang::SourceLocation, clang::OverloadCandidate*&) + 76
+38 clang++   0x00005ba51f63a620
+39 clang++   0x00005ba51f6540ce
+40 clang++   0x00005ba51f63e099 clang::InitializationSequence::InitializeFrom(clang::Sema&, clang::InitializedEntity const&, clang::InitializationKind const&, llvm::MutableArrayRef<clang::Expr*>, bool, bool) + 5593
+41 clang++   0x00005ba51f5b6d6c clang::Sema::BuildCXXTypeConstructExpr(clang::TypeSourceInfo*, clang::SourceLocation, llvm::MutableArrayRef<clang::Expr*>, clang::SourceLocation, bool) + 2348
+42 clang++   0x00005ba51fac030d
+43 clang++   0x00005ba51fab97c7
+44 clang++   0x00005ba51faa1600
+45 clang++   0x00005ba51fae34b1 clang::Sema::SubstStmt(clang::Stmt*, clang::MultiLevelTemplateArgumentList const&) + 145
+46 clang++   0x00005ba51fb36abf clang::Sema::InstantiateFunctionDefinition(clang::SourceLocation, clang::FunctionDecl*, bool, bool, bool) + 3071
+47 clang++   0x00005ba5208ebd64 clang::StackExhaustionHandler::runWithSufficientStackSpace(clang::SourceLocation, llvm::function_ref<void ()>) + 84
+48 clang++   0x00005ba51f4eb880 clang::Sema::MarkFunctionReferenced(clang::SourceLocation, clang::FunctionDecl*, bool) + 1792
+49 clang++   0x00005ba51f4ecb11
+50 clang++   0x00005ba51f4ecf09 clang::Sema::BuildDeclRefExpr(clang::ValueDecl*, clang::QualType, clang::ExprValueKind, clang::DeclarationNameInfo const&, clang::NestedNameSpecifierLoc, clang::NamedDecl*, clang::SourceLocation, clang::TemplateArgumentListInfo const*) + 281
+51 clang++   0x00005ba51f84fe08 clang::Sema::FixOverloadedFunctionReference(clang::Expr*, clang::DeclAccessPair, clang::FunctionDecl*) + 1560
+52 clang++   0x00005ba51f880be5
+53 clang++   0x00005ba51f881bac clang::Sema::BuildOverloadedCallExpr(clang::Scope*, clang::Expr*, clang::UnresolvedLookupExpr*, clang::SourceLocation, llvm::MutableArrayRef<clang::Expr*>, clang::SourceLocation, clang::Expr*, bool, bool) + 1068
+54 clang++   0x00005ba51f4d9e3d clang::Sema::BuildCallExpr(clang::Scope*, clang::Expr*, clang::SourceLocation, llvm::MutableArrayRef<clang::Expr*>, clang::SourceLocation, clang::Expr*, bool, bool) + 4381
+55 clang++   0x00005ba51f4daab4 clang::Sema::ActOnCallExpr(clang::Scope*, clang::Expr*, clang::SourceLocation, llvm::MutableArrayRef<clang::Expr*>, clang::SourceLocation, clang::Expr*) + 84
+56 clang++   0x00005ba51f0172ed clang::Parser::ParsePostfixExpressionSuffix(clang::ActionResult<clang::Expr*, true>) + 3885
+57 clang++   0x00005ba51f00fcb3 clang::Parser::ParseCastExpression(clang::CastParseKind, bool, bool&, clang::TypoCorrectionTypeBehavior, bool, bool*) + 1123
+58 clang++   0x00005ba51f010bde clang::Parser::ParseCastExpression(clang::CastParseKind, bool, bool&, clang::TypoCorrectionTypeBehavior, bool, bool*) + 5006
+59 clang++   0x00005ba51f0122f7 clang::Parser::ParseCastExpression(clang::CastParseKind, bool, clang::TypoCorrectionTypeBehavior, bool, bool*) + 55
+60 clang++   0x00005ba51f01243e clang::Parser::ParseAssignmentExpression(clang::TypoCorrectionTypeBehavior) + 62
+61 clang++   0x00005ba51f015df2 clang::Parser::ParseExpression(clang::TypoCorrectionTypeBehavior) + 18
+62 clang++   0x00005ba51f09282f clang::Parser::ParseReturnStatement() + 111
+63 clang++   0x00005ba51f096507 clang::Parser::ParseStatementOrDeclarationAfterAttributes(llvm::SmallVector<clang::Stmt*, 24u>&, clang::Parser::ParsedStmtContext, clang::SourceLocation*, clang::ParsedAttributes&, clang::ParsedAttributes&, llvm::ArrayRef<clang::LabelDecl*>) + 1607
+64 clang++   0x00005ba51f097e18 clang::Parser::ParseStatementOrDeclaration(llvm::SmallVector<clang::Stmt*, 24u>&, clang::Parser::ParsedStmtContext, clang::SourceLocation*, llvm::ArrayRef<clang::LabelDecl*>) + 376
+65 clang++   0x00005ba51f099164 clang::Parser::ParseCompoundStatementBody(bool, bool*) + 1396
+66 clang++   0x00005ba51f099abf
+67 clang++   0x00005ba5208ebd64 clang::StackExhaustionHandler::runWithSufficientStackSpace(clang::SourceLocation, llvm::function_ref<void ()>) + 84
+68 clang++   0x00005ba51f090ab9 clang::Parser::ParseCompoundStatement(bool, unsigned int, bool*) + 153
+69 clang++   0x00005ba51f096721 clang::Parser::ParseStatementOrDeclarationAfterAttributes(llvm::SmallVector<clang::Stmt*, 24u>&, clang::Parser::ParsedStmtContext, clang::SourceLocation*, clang::ParsedAttributes&, clang::ParsedAttributes&, llvm::ArrayRef<clang::LabelDecl*>) + 2145
+70 clang++   0x00005ba51f097e18 clang::Parser::ParseStatementOrDeclaration(llvm::SmallVector<clang::Stmt*, 24u>&, clang::Parser::ParsedStmtContext, clang::SourceLocation*, llvm::ArrayRef<clang::LabelDecl*>) + 376
+71 clang++   0x00005ba51f099b48 clang::Parser::ParseStatement(clang::SourceLocation*, clang::Parser::ParsedStmtContext, llvm::ArrayRef<clang::LabelDecl*>) + 120
+72 clang++   0x00005ba51f09daf4 clang::Parser::ParseIfStatement(clang::SourceLocation*) + 1428
+73 clang++   0x00005ba51f096587 clang::Parser::ParseStatementOrDeclarationAfterAttributes(llvm::SmallVector<clang::Stmt*, 24u>&, clang::Parser::ParsedStmtContext, clang::SourceLocation*, clang::ParsedAttributes&, clang::ParsedAttributes&, llvm::ArrayRef<clang::LabelDecl*>) + 1735
+74 clang++   0x00005ba51f097e18 clang::Parser::ParseStatementOrDeclaration(llvm::SmallVector<clang::Stmt*, 24u>&, clang::Parser::ParsedStmtContext, clang::SourceLocation*, llvm::ArrayRef<clang::LabelDecl*>) + 376
+75 clang++   0x00005ba51f099164 clang::Parser::ParseCompoundStatementBody(bool, bool*) + 1396
+76 clang++   0x00005ba51f0999c9 clang::Parser::ParseFunctionStatementBody(clang::Decl*, clang::Parser::ParseScope&) + 201
+77 clang++   0x00005ba51ef96688 clang::Parser::ParseFunctionDefinition(clang::ParsingDeclarator&, clang::Parser::ParsedTemplateInfo const&, clang::LateParsedAttrList*) + 2456
+78 clang++   0x00005ba51efe5879 clang::Parser::ParseDeclGroup(clang::ParsingDeclSpec&, clang::DeclaratorContext, clang::ParsedAttributes&, clang::Parser::ParsedTemplateInfo&, clang::SourceLocation*, clang::Parser::ForRangeInit*) + 6249
+79 clang++   0x00005ba51ef91271 clang::Parser::ParseDeclOrFunctionDefInternal(clang::ParsedAttributes&, clang::ParsedAttributes&, clang::ParsingDeclSpec&, clang::AccessSpecifier) + 977
+80 clang++   0x00005ba51ef91a08 clang::Parser::ParseDeclarationOrFunctionDefinition(clang::ParsedAttributes&, clang::ParsedAttributes&, clang::ParsingDeclSpec*, clang::AccessSpecifier) + 936
+81 clang++   0x00005ba51ef9c0b3 clang::Parser::ParseExternalDeclaration(clang::ParsedAttributes&, clang::ParsedAttributes&, clang::ParsingDeclSpec*) + 643
+82 clang++   0x00005ba51ef9d07d clang::Parser::ParseTopLevelDecl(clang::OpaquePtr<clang::DeclGroupRef>&, clang::Sema::ModuleImportState&) + 397
+83 clang++   0x00005ba51ef8007b clang::ParseAST(clang::Sema&, bool, bool) + 539
+84 clang++   0x00005ba51dc1ae30 clang::FrontendAction::Execute() + 48
+85 clang++   0x00005ba51dba963f clang::CompilerInstance::ExecuteAction(clang::FrontendAction&) + 1663
+86 clang++   0x00005ba51dce13fc clang::ExecuteCompilerInvocation(clang::CompilerInstance*) + 268
+87 clang++   0x00005ba51b4fe1c4 cc1_main(llvm::ArrayRef<char const*>, char const*, void*) + 7844
+88 clang++   0x00005ba51b4f6454
+89 clang++   0x00005ba51b4f64c8
+90 clang++   0x00005ba51d95abfd
+91 clang++   0x00005ba51cde4be8 llvm::CrashRecoveryContext::RunSafely(llvm::function_ref<void ()>) + 40
+92 clang++   0x00005ba51d95c7f8
+93 clang++   0x00005ba51d9177de clang::driver::Compilation::ExecuteCommand(clang::driver::Command const&, clang::driver::Command const*&, bool) const + 174
+94 clang++   0x00005ba51d91a545 clang::driver::Compilation::ExecuteJobs(clang::driver::JobList const&, llvm::SmallVectorImpl<std::pair<int, clang::driver::Command const*>>&, bool) const + 613
+95 clang++   0x00005ba51d934c9c clang::driver::Driver::ExecuteCompilation(clang::driver::Compilation&, llvm::SmallVectorImpl<std::pair<int, clang::driver::Command const*>>&) + 364
+96 clang++   0x00005ba51b4f959d clang_main(int, char**, llvm::ToolContext const&) + 9117
+97 clang++   0x00005ba51b4bdb3c main + 124
+98 libc.so.6 0x00007dea8b42a601
+99 libc.so.6 0x00007dea8b42a718 __libc_start_main + 136
+100 clang++   0x00005ba51b4f5e75 _start + 37
+clang++: error: clang frontend command failed due to signal (use -v to see invocation)
+clang version 24.0.0git
+Target: x86_64-unknown-linux-gnu
+Thread model: posix
+InstalledDir: /tmp/llvm-project-build-stage1/bin
+clang++: note: diagnostic msg: 
+********************
+
+PLEASE ATTACH THE FOLLOWING CRASH REPRODUCER FILES TO THE BUG REPORT:
+clang++: note: diagnostic msg: /tmp/MicrosoftDemangle-98e515.cpp
+clang++: note: diagnostic msg: /tmp/MicrosoftDemangle-98e515.sh
+clang++: note: diagnostic msg: 
+
+********************
+/tmp/llvm-project-build-stage1/bin/clang++: Segmentation fault
+[77/3238] Building CXX object lib/Support/CMakeFiles/LLVMSupport.dir/cmake_pch.hxx.pch
+FAILED: [code=139] lib/Support/CMakeFiles/LLVMSupport.dir/cmake_pch.hxx.pch 
+/var/llvm-compile-time-tracker/timeit_launcher.sh /tmp/llvm-project-build-stage1/bin/clang++ -D_GLIBCXX_USE_CXX11_ABI=1 -D_GNU_SOURCE -D__STDC_CONSTANT_MACROS -D__STDC_FORMAT_MACROS -D__STDC_LIMIT_MACROS -I/tmp/llvm-project-build-stage2/lib/Support -I/var/llvm-compile-time-tracker/llvm-project/llvm/lib/Support -I/tmp/llvm-project-build-stage2/include -I/var/llvm-compile-time-tracker/llvm-project/llvm/include -I/var/llvm-compile-time-tracker/llvm-project/llvm/../third-party/siphash/include -I/var/llvm-compile-time-tracker/llvm-project/llvm/../libc -fPIC -fno-semantic-interposition -fvisibility-inlines-hidden -Werror=date-time -Werror=unguarded-availability-new -Wall -Wextra -Wno-unused-parameter -Wwrite-strings -Wcast-qual -Wmissing-field-initializers -pedantic -Wno-long-long -Wc++98-compat-extra-semi -Wimplicit-fallthrough -Wcovered-switch-default -Wno-noexcept-type -Wnon-virtual-dtor -Wdelete-non-virtual-dtor -Wsuggest-override -Wstring-conversion -Wno-pass-failed -Wmisleading-indentation -Wctad-maybe-unsupported -fdiagnostics-color -ffunction-sections -fdata-sections -Xclang -fno-pch-timestamp -flto=thin -Werror=global-constructors -O3 -DNDEBUG -std=c++17 -fno-exceptions -funwind-tables -fno-rtti -Wno-c99-extensions -Winvalid-pch -fpch-instantiate-templates -Xclang -emit-pch -Xclang -include -Xclang /tmp/llvm-project-build-stage2/lib/Support/CMakeFiles/LLVMSupport.dir/cmake_pch.hxx -x c++-header -MD -MT lib/Support/CMakeFiles/LLVMSupport.dir/cmake_pch.hxx.pch -MF lib/Support/CMakeFiles/LLVMSupport.dir/cmake_pch.hxx.pch.d -o lib/Support/CMakeFiles/LLVMSupport.dir/cmake_pch.hxx.pch -c /tmp/llvm-project-build-stage2/lib/Support/CMakeFiles/LLVMSupport.dir/cmake_pch.hxx.cxx
+PLEASE submit a bug report to https://github.com/llvm/llvm-project/issues/ and include the crash backtrace and dumped files.
+Stack dump:
+0.	Program arguments: /tmp/llvm-project-build-stage1/bin/clang++ -D_GLIBCXX_USE_CXX11_ABI=1 -D_GNU_SOURCE -D__STDC_CONSTANT_MACROS -D__STDC_FORMAT_MACROS -D__STDC_LIMIT_MACROS -I/tmp/llvm-project-build-stage2/lib/Support -I/var/llvm-compile-time-tracker/llvm-project/llvm/lib/Support -I/tmp/llvm-project-build-stage2/include -I/var/llvm-compile-time-tracker/llvm-project/llvm/include -I/var/llvm-compile-time-tracker/llvm-project/llvm/../third-party/siphash/include -I/var/llvm-compile-time-tracker/llvm-project/llvm/../libc -fPIC -fno-semantic-interposition -fvisibility-inlines-hidden -Werror=date-time -Werror=unguarded-availability-new -Wall -Wextra -Wno-unused-parameter -Wwrite-strings -Wcast-qual -Wmissing-field-initializers -pedantic -Wno-long-long -Wc++98-compat-extra-semi -Wimplicit-fallthrough -Wcovered-switch-default -Wno-noexcept-type -Wnon-virtual-dtor -Wdelete-non-virtual-dtor -Wsuggest-override -Wstring-conversion -Wno-pass-failed -Wmisleading-indentation -Wctad-maybe-unsupported -fdiagnostics-color -ffunction-sections -fdata-sections -Xclang -fno-pch-timestamp -flto=thin -Werror=global-constructors -O3 -DNDEBUG -std=c++17 -fno-exceptions -funwind-tables -fno-rtti -Wno-c99-extensions -Winvalid-pch -fpch-instantiate-templates -Xclang -emit-pch -Xclang -include -Xclang /tmp/llvm-project-build-stage2/lib/Support/CMakeFiles/LLVMSupport.dir/cmake_pch.hxx -x c++-header -MD -MT lib/Support/CMakeFiles/LLVMSupport.dir/cmake_pch.hxx.pch -MF lib/Support/CMakeFiles/LLVMSupport.dir/cmake_pch.hxx.pch.d -o lib/Support/CMakeFiles/LLVMSupport.dir/cmake_pch.hxx.pch -c /tmp/llvm-project-build-stage2/lib/Support/CMakeFiles/LLVMSupport.dir/cmake_pch.hxx.cxx
+1.	/usr/lib/gcc/x86_64-linux-gnu/15/../../../../include/c++/15/bits/basic_string.h:4987:46: current parser token ';'
+2.	/usr/lib/gcc/x86_64-linux-gnu/15/../../../../include/c++/15/bits/basic_string.h:4895:1: parsing namespace 'std'
+3.	/usr/lib/gcc/x86_64-linux-gnu/15/../../../../include/c++/15/bits/basic_string.h:4971:10: parsing namespace 'std::literals'
+4.	/usr/lib/gcc/x86_64-linux-gnu/15/../../../../include/c++/15/bits/basic_string.h:4973:10: parsing namespace 'std::string_literals'
+5.	/usr/lib/gcc/x86_64-linux-gnu/15/../../../../include/c++/15/bits/basic_string.h:4987:5: parsing function body 'std::operator""s'
+6.	/usr/lib/gcc/x86_64-linux-gnu/15/../../../../include/c++/15/bits/basic_string.h:4987:5: in compound statement ('{}')
+Stack dump without symbol names (ensure you have llvm-symbolizer in your PATH or set the environment var `LLVM_SYMBOLIZER_PATH` to point to it):
+0  clang++   0x000060a60d39a48c llvm::sys::PrintStackTrace(llvm::raw_ostream&, int) + 60
+1  clang++   0x000060a60d397f74 llvm::sys::CleanupOnSignal(unsigned long) + 228
+2  clang++   0x000060a60d2be880
+3  libc.so.6 0x00007e701be45d10
+4  clang++   0x000060a60fd24f69 clang::OverloadCandidateSet::destroyCandidates() + 233
+5  clang++   0x000060a60fd4aae9
+6  clang++   0x000060a60fd3fe48
+7  clang++   0x000060a60fd4068d
+8  clang++   0x000060a60fd40e19
+9  clang++   0x000060a60fd45fff clang::Sema::AddOverloadCandidate(clang::FunctionDecl*, clang::DeclAccessPair, llvm::ArrayRef<clang::Expr*>, clang::OverloadCandidateSet&, bool, bool, bool, bool, clang::CallExpr::ADLCallKind, llvm::MutableArrayRef<clang::ImplicitConversionSequence>, clang::OverloadCandidateParamOrder, bool, bool) + 2815
+10 clang++   0x000060a60fb02932
+11 clang++   0x000060a60fb14620
+12 clang++   0x000060a60fb1637f
+13 clang++   0x000060a60fb17148 clang::InitializationSequence::InitializeFrom(clang::Sema&, clang::InitializedEntity const&, clang::InitializationKind const&, llvm::MutableArrayRef<clang::Expr*>, bool, bool) + 1672
+14 clang++   0x000060a60fa90d6c clang::Sema::BuildCXXTypeConstructExpr(clang::TypeSourceInfo*, clang::SourceLocation, llvm::MutableArrayRef<clang::Expr*>, clang::SourceLocation, bool) + 2348
+15 clang++   0x000060a60fa9129f clang::Sema::ActOnCXXTypeConstructExpr(clang::OpaquePtr<clang::QualType>, clang::SourceLocation, llvm::MutableArrayRef<clang::Expr*>, clang::SourceLocation, bool) + 127
+16 clang++   0x000060a60f5014ed clang::Parser::ParseCXXTypeConstructExpression(clang::DeclSpec const&) + 1437
+17 clang++   0x000060a60f4eb7a8 clang::Parser::ParseCastExpression(clang::CastParseKind, bool, bool&, clang::TypoCorrectionTypeBehavior, bool, bool*) + 8024
+18 clang++   0x000060a60f4eabde clang::Parser::ParseCastExpression(clang::CastParseKind, bool, bool&, clang::TypoCorrectionTypeBehavior, bool, bool*) + 5006
+19 clang++   0x000060a60f4ec2f7 clang::Parser::ParseCastExpression(clang::CastParseKind, bool, clang::TypoCorrectionTypeBehavior, bool, bool*) + 55
+20 clang++   0x000060a60f4ec43e clang::Parser::ParseAssignmentExpression(clang::TypoCorrectionTypeBehavior) + 62
+21 clang++   0x000060a60f4efdf2 clang::Parser::ParseExpression(clang::TypoCorrectionTypeBehavior) + 18
+22 clang++   0x000060a60f56c82f clang::Parser::ParseReturnStatement() + 111
+23 clang++   0x000060a60f570507 clang::Parser::ParseStatementOrDeclarationAfterAttributes(llvm::SmallVector<clang::Stmt*, 24u>&, clang::Parser::ParsedStmtContext, clang::SourceLocation*, clang::ParsedAttributes&, clang::ParsedAttributes&, llvm::ArrayRef<clang::LabelDecl*>) + 1607
+24 clang++   0x000060a60f571e18 clang::Parser::ParseStatementOrDeclaration(llvm::SmallVector<clang::Stmt*, 24u>&, clang::Parser::ParsedStmtContext, clang::SourceLocation*, llvm::ArrayRef<clang::LabelDecl*>) + 376
+25 clang++   0x000060a60f573164 clang::Parser::ParseCompoundStatementBody(bool, bool*) + 1396
+26 clang++   0x000060a60f5739c9 clang::Parser::ParseFunctionStatementBody(clang::Decl*, clang::Parser::ParseScope&) + 201
+27 clang++   0x000060a60f470688 clang::Parser::ParseFunctionDefinition(clang::ParsingDeclarator&, clang::Parser::ParsedTemplateInfo const&, clang::LateParsedAttrList*) + 2456
+28 clang++   0x000060a60f4bf879 clang::Parser::ParseDeclGroup(clang::ParsingDeclSpec&, clang::DeclaratorContext, clang::ParsedAttributes&, clang::Parser::ParsedTemplateInfo&, clang::SourceLocation*, clang::Parser::ForRangeInit*) + 6249
+29 clang++   0x000060a60f46b271 clang::Parser::ParseDeclOrFunctionDefInternal(clang::ParsedAttributes&, clang::ParsedAttributes&, clang::ParsingDeclSpec&, clang::AccessSpecifier) + 977
+30 clang++   0x000060a60f46ba08 clang::Parser::ParseDeclarationOrFunctionDefinition(clang::ParsedAttributes&, clang::ParsedAttributes&, clang::ParsingDeclSpec*, clang::AccessSpecifier) + 936
+31 clang++   0x000060a60f4760b3 clang::Parser::ParseExternalDeclaration(clang::ParsedAttributes&, clang::ParsedAttributes&, clang::ParsingDeclSpec*) + 643
+32 clang++   0x000060a60f4d65d5 clang::Parser::ParseInnerNamespace(llvm::SmallVector<clang::Parser::InnerNamespaceInfo, 4u> const&, unsigned int, clang::SourceLocation&, clang::ParsedAttributes&, clang::BalancedDelimiterTracker&) + 517
+33 clang++   0x000060a60f4d73a5 clang::Parser::ParseNamespace(clang::DeclaratorContext, clang::SourceLocation&, clang::SourceLocation) + 3301
+34 clang++   0x000060a60f4c07af clang::Parser::ParseDeclaration(clang::DeclaratorContext, clang::SourceLocation&, clang::ParsedAttributes&, clang::ParsedAttributes&, clang::SourceLocation*) + 927
+35 clang++   0x000060a60f4760ff clang::Parser::ParseExternalDeclaration(clang::ParsedAttributes&, clang::ParsedAttributes&, clang::ParsingDeclSpec*) + 719
+36 clang++   0x000060a60f4d65d5 clang::Parser::ParseInnerNamespace(llvm::SmallVector<clang::Parser::InnerNamespaceInfo, 4u> const&, unsigned int, clang::SourceLocation&, clang::ParsedAttributes&, clang::BalancedDelimiterTracker&) + 517
+37 clang++   0x000060a60f4d73a5 clang::Parser::ParseNamespace(clang::DeclaratorContext, clang::SourceLocation&, clang::SourceLocation) + 3301
+38 clang++   0x000060a60f4c07af clang::Parser::ParseDeclaration(clang::DeclaratorContext, clang::SourceLocation&, clang::ParsedAttributes&, clang::ParsedAttributes&, clang::SourceLocation*) + 927
+39 clang++   0x000060a60f4760ff clang::Parser::ParseExternalDeclaration(clang::ParsedAttributes&, clang::ParsedAttributes&, clang::ParsingDeclSpec*) + 719
+40 clang++   0x000060a60f4d65d5 clang::Parser::ParseInnerNamespace(llvm::SmallVector<clang::Parser::InnerNamespaceInfo, 4u> const&, unsigned int, clang::SourceLocation&, clang::ParsedAttributes&, clang::BalancedDelimiterTracker&) + 517
+41 clang++   0x000060a60f4d73a5 clang::Parser::ParseNamespace(clang::DeclaratorContext, clang::SourceLocation&, clang::SourceLocation) + 3301
+42 clang++   0x000060a60f4c07af clang::Parser::ParseDeclaration(clang::DeclaratorContext, clang::SourceLocation&, clang::ParsedAttributes&, clang::ParsedAttributes&, clang::SourceLocation*) + 927
+43 clang++   0x000060a60f4760ff clang::Parser::ParseExternalDeclaration(clang::ParsedAttributes&, clang::ParsedAttributes&, clang::ParsingDeclSpec*) + 719
+44 clang++   0x000060a60f47707d clang::Parser::ParseTopLevelDecl(clang::OpaquePtr<clang::DeclGroupRef>&, clang::Sema::ModuleImportState&) + 397
+45 clang++   0x000060a60f45a07b clang::ParseAST(clang::Sema&, bool, bool) + 539
+46 clang++   0x000060a60e0f4e30 clang::FrontendAction::Execute() + 48
+47 clang++   0x000060a60e08363f clang::CompilerInstance::ExecuteAction(clang::FrontendAction&) + 1663
+48 clang++   0x000060a60e1bb3fc clang::ExecuteCompilerInvocation(clang::CompilerInstance*) + 268
+49 clang++   0x000060a60b9d81c4 cc1_main(llvm::ArrayRef<char const*>, char const*, void*) + 7844
+50 clang++   0x000060a60b9d0454
+51 clang++   0x000060a60b9d04c8
+52 clang++   0x000060a60de34bfd
+53 clang++   0x000060a60d2bebe8 llvm::CrashRecoveryContext::RunSafely(llvm::function_ref<void ()>) + 40
+54 clang++   0x000060a60de367f8
+55 clang++   0x000060a60ddf17de clang::driver::Compilation::ExecuteCommand(clang::driver::Command const&, clang::driver::Command const*&, bool) const + 174
+56 clang++   0x000060a60ddf4545 clang::driver::Compilation::ExecuteJobs(clang::driver::JobList const&, llvm::SmallVectorImpl<std::pair<int, clang::driver::Command const*>>&, bool) const + 613
+57 clang++   0x000060a60de0ec9c clang::driver::Driver::ExecuteCompilation(clang::driver::Compilation&, llvm::SmallVectorImpl<std::pair<int, clang::driver::Command const*>>&) + 364
+58 clang++   0x000060a60b9d359d clang_main(int, char**, llvm::ToolContext const&) + 9117
+59 clang++   0x000060a60b997b3c main + 124
+60 libc.so.6 0x00007e701be2a601
+61 libc.so.6 0x00007e701be2a718 __libc_start_main + 136
+62 clang++   0x000060a60b9cfe75 _start + 37
+clang++: error: clang frontend command failed due to signal (use -v to see invocation)
+clang version 24.0.0git
+Target: x86_64-unknown-linux-gnu
+Thread model: posix
+InstalledDir: /tmp/llvm-project-build-stage1/bin
+clang++: error: unable to execute command: Segmentation fault (core dumped)
+clang++: note: diagnostic msg: Error generating preprocessed source(s).
+/tmp/llvm-project-build-stage1/bin/clang++: Segmentation fault
+ninja: build stopped: subcommand failed.
+
+
+STDERR:
+CMake Deprecation Warning at /var/llvm-compile-time-tracker/llvm-project/clang/CMakeLists.txt:542 (message):
+  'CLANG_ENABLE_ARCMT' is deprecated as ARCMigrate has been removed from
+  Clang.  Please use 'CLANG_ENABLE_OBJC_REWRITER' instead to enable or
+  disable the Objective-C rewriter.
+
+
