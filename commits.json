@@ -385666,5 +385666,31 @@
             "commit_date": "2026-12-31T21:20:07Z",
             "subject": "[clang] Expose SourceManager::getPresumedFilename and use it in CGDebugInfo"
         }
+    ],
+    "hokein\/perf\/sourcemanager-tier1-opts": [
+        {
+            "hash": "610735a6a4be1013ef82c33253069328ecc74837",
+            "author_name": "Joel Walker",
+            "commit_date": "2026-12-31T08:23:41-05:00",
+            "subject": "[AArch64] Don't assert on non-simple types in combineStoreValueFPToInt (#257638)"
+        },
+        {
+            "hash": "6d1f7d70bd87a816f2ef74af3827eebfad06ca88",
+            "author_name": "Haojian Wu",
+            "commit_date": "2026-12-31T21:34:06Z",
+            "subject": "[clang][Basic] Fast-path same-FileID check in isInTheSameTranslationUnit (NFC)"
+        },
+        {
+            "hash": "a8975d0dc2a0c8299bf9aca47a3a6de6cc4e3a7a",
+            "author_name": "Haojian Wu",
+            "commit_date": "2026-12-31T21:34:27Z",
+            "subject": "[clang][Basic] Avoid redundant SLocEntry lookups in getPresumedLoc and getColumnNumber (NFC)"
+        },
+        {
+            "hash": "75dfc8f4aeed0c164ff6da949ba365a89170f9fb",
+            "author_name": "Haojian Wu",
+            "commit_date": "2026-12-31T21:35:29Z",
+            "subject": "[clang][Basic] Compute file offset directly in resolvePresumedFile (NFC)"
+        }
     ]
 }
