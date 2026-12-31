@@ -350937,6 +350937,24 @@
             "author_name": "Diogo Azevedo",
             "commit_date": "2026-12-31T16:31:22Z",
             "subject": "[clang-format] Drop 1000 split penalty on for\/if with BreakAfter* (#256936)"
+        },
+        {
+            "hash": "b9296b9a89d982550a7499e8489ab70ecd31a32b",
+            "author_name": "Eric Ross",
+            "commit_date": "2026-12-31T11:06:30-06:00",
+            "subject": "[KnownFPClass] Handle nsz in KnownFPClass::ldexp (#252088)"
+        },
+        {
+            "hash": "b6cfcf4769c98c7569184fc702693d2083c18474",
+            "author_name": "Nadav Tenenbaum",
+            "commit_date": "2026-12-31T09:16:03-08:00",
+            "subject": "[libc][RISCV] Add fast-misaligned scalar implementation of memset (#251265)"
+        },
+        {
+            "hash": "991744a0d19421cc850a14e2fd9da90046000caa",
+            "author_name": "Valentin Clement (\u30d0\u30ec\u30f3\u30bf\u30a4\u30f3 \u30af\u30ec\u30e1\u30f3)",
+            "commit_date": "2026-12-31T09:17:33-08:00",
+            "subject": "[flang-rt][cuda] Avoid inlining of ShallowCopy and ShallowCopyRank (#257871)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -385359,6 +385377,20 @@
             "author_name": "Haojian Wu",
             "commit_date": "2026-12-31T15:03:45Z",
             "subject": "[clang] Use SourceManager::getPresumedFilename in remaining filename-only callers"
+        }
+    ],
+    "llvmbot\/perf\/pr-232978": [
+        {
+            "hash": "7a4ad106ed1eb09a7eec87c068c2bbe5e1bb9c77",
+            "author_name": "Guy David",
+            "commit_date": "2026-12-31T08:54:41+02:00",
+            "subject": "[ORC-RT] Use -num-threads=0 for llvm-jitlink in objc-imageinfo.S (#256665)"
+        },
+        {
+            "hash": "a66c4f15f20c5862b3f6de771205120f39dd71cd",
+            "author_name": "changkhothuychung",
+            "commit_date": "2026-12-31T16:57:02Z",
+            "subject": "[clang] CWG2327: copy elision for direct-init with a conversion func (#\u200b232978)"
         }
     ]
 }
