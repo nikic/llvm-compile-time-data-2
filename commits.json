@@ -350745,6 +350745,12 @@
             "author_name": "diegocabello",
             "commit_date": "2026-12-31T12:30:01Z",
             "subject": "InferAlignment: avoid redundant matcher work and std::list allocations (#257739)"
+        },
+        {
+            "hash": "90ddfc2affc338a5e12f5653b8d993afc94846d6",
+            "author_name": "Tharun Babu",
+            "commit_date": "2026-12-31T13:33:25+01:00",
+            "subject": "[clang-format] Keep qualifiers before constructor and destructor names (#256198)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -384845,34 +384851,28 @@
     ],
     "fhahn\/perf\/memdep-skip-alias-queries": [
         {
-            "hash": "4f381ee12d5610dd59a7fb3dcb135321140217c9",
-            "author_name": "Yi Kong",
-            "commit_date": "2026-12-30T17:26:33+09:00",
-            "subject": "[llvm-profgen] Introduce ProfgenError and propagate Error in main() (#256159)"
+            "hash": "0e08ff7f838c67b004fb42a3fbd6837a74d1c518",
+            "author_name": "\u7c21\u79ae\u8f1d",
+            "commit_date": "2026-12-31T11:13:38Z",
+            "subject": "[clang] Fix crash on co_await with a consteval await_ready (#257405)"
         },
         {
-            "hash": "b2920fc24be74fbb03fcbc2c9791eb690443688e",
+            "hash": "d4de01dfc7b2263de0c1aa615433f3b8b6e68fee",
             "author_name": "Florian Hahn",
-            "commit_date": "2026-12-30T08:46:58Z",
+            "commit_date": "2026-12-31T11:38:19Z",
             "subject": "[GVN] Add tests for loads with different underlying objects (NFC)."
         },
         {
-            "hash": "a53c3288e3a6945b909c8e0e4b7da1cb35fa60b3",
+            "hash": "9589ce888debb82160f26eb0e8188273b9414681",
             "author_name": "Florian Hahn",
-            "commit_date": "2026-12-30T08:46:59Z",
+            "commit_date": "2026-12-31T11:38:19Z",
             "subject": "[MemDep] Avoid alias queries for loads of different objects."
         },
         {
-            "hash": "f647ec3975320793fad417cee11c4fdb1afcd479",
+            "hash": "bbf1715d49e4c3dda7c7066e256cd7c0e76cc900",
             "author_name": "Florian Hahn",
-            "commit_date": "2026-12-30T08:46:59Z",
-            "subject": "fixup! [MemDep] Avoid alias queries for loads of different objects."
-        },
-        {
-            "hash": "0797528684762de92e8eac0e35204d534d75bcc7",
-            "author_name": "Florian Hahn",
-            "commit_date": "2026-12-30T11:15:48Z",
-            "subject": "fixup! [MemDep] Avoid alias queries for loads of different objects."
+            "commit_date": "2026-12-31T12:28:47Z",
+            "subject": "fixup! move logic to AA"
         }
     ],
     "hokein\/perf\/sourcemanager-4entry-cache-move-backward": [
