@@ -350823,6 +350823,24 @@
             "author_name": "Ray",
             "commit_date": "2026-12-31T13:55:06Z",
             "subject": "[AMDGPU] Disallow unsupported clamp and omod on V_DOT2C_F32_{F16,BF16}_e64 (#256381)"
+        },
+        {
+            "hash": "814c444e7748dc84e9b5dd38456aa0e8b987eab6",
+            "author_name": "Jonathan Zakharov",
+            "commit_date": "2026-12-31T08:57:38-05:00",
+            "subject": "[HLSL][SPIR-V] Signed integer stage inputs\/outputs are declared as unsigned integers (#249968)"
+        },
+        {
+            "hash": "cf343cce79e2b0cdcc880ab24b63a71968ffc695",
+            "author_name": "Arseniy Obolenskiy",
+            "commit_date": "2026-12-31T15:02:23+01:00",
+            "subject": "[AMDGPU] Handle S_BCNT0 in moveToVALU (#256972)"
+        },
+        {
+            "hash": "2aba32cc344b5a4576a5186c295791471cfaf6b1",
+            "author_name": "Jay Foad",
+            "commit_date": "2026-12-31T14:05:07Z",
+            "subject": "[AMDGPU] Merge GCNPassConfig into AMDGPUPassConfig. NFC. (#257619)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -385167,6 +385185,20 @@
             "author_name": "d0k",
             "commit_date": "2026-12-31T11:36:04Z",
             "subject": "[clang][AST] Migrate more AST FoldingSet pools to UniquingSet (NFC) (#\u200b257797)"
+        }
+    ],
+    "hokein\/perf\/use-get-presumed-filename": [
+        {
+            "hash": "610735a6a4be1013ef82c33253069328ecc74837",
+            "author_name": "Joel Walker",
+            "commit_date": "2026-12-31T08:23:41-05:00",
+            "subject": "[AArch64] Don't assert on non-simple types in combineStoreValueFPToInt (#257638)"
+        },
+        {
+            "hash": "09e421fef85b2e83c071d37fbbf7c5c57b4e8452",
+            "author_name": "Haojian Wu",
+            "commit_date": "2026-12-31T13:59:45Z",
+            "subject": "[clang] Use SourceManager::getPresumedFilename across hot paths"
         }
     ]
 }
