@@ -351105,6 +351105,12 @@
             "author_name": "Alexey Bataev",
             "commit_date": "2026-12-31T15:39:18-05:00",
             "subject": "[SLP][NFC]Add a test with split node turned to gather reorder miscompilation, NFC"
+        },
+        {
+            "hash": "d69ff91ac12c18445f1bbf1c8471c299af465651",
+            "author_name": "Alexey Bataev",
+            "commit_date": "2026-12-31T15:47:26-05:00",
+            "subject": "[SLP]Keep the order of split nodes turned into gathers"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -385541,6 +385547,34 @@
             "author_name": "changkhothuychung",
             "commit_date": "2026-12-31T16:57:02Z",
             "subject": "[clang] CWG2327: copy elision for direct-init with a conversion func (#\u200b232978)"
+        }
+    ],
+    "hokein\/perf\/cgdebuginfo-setlocation-dedup": [
+        {
+            "hash": "610735a6a4be1013ef82c33253069328ecc74837",
+            "author_name": "Joel Walker",
+            "commit_date": "2026-12-31T08:23:41-05:00",
+            "subject": "[AArch64] Don't assert on non-simple types in combineStoreValueFPToInt (#257638)"
+        },
+        {
+            "hash": "57888e4fa60e807f8dcf812b6a8dec2a518b3151",
+            "author_name": "Haojian Wu",
+            "commit_date": "2026-12-31T20:48:38Z",
+            "subject": "[clang][CodeGen] Avoid duplicate getPresumedLoc in CGDebugInfo::setLocation"
+        }
+    ],
+    "hokein\/perf\/get-presumed-filename-cgdebuginfo": [
+        {
+            "hash": "610735a6a4be1013ef82c33253069328ecc74837",
+            "author_name": "Joel Walker",
+            "commit_date": "2026-12-31T08:23:41-05:00",
+            "subject": "[AArch64] Don't assert on non-simple types in combineStoreValueFPToInt (#257638)"
+        },
+        {
+            "hash": "34d72108eab2c7ff7f77c7db8adabf74e206776f",
+            "author_name": "Haojian Wu",
+            "commit_date": "2026-12-31T20:49:22Z",
+            "subject": "[clang] Expose SourceManager::getPresumedFilename and use it in CGDebugInfo"
         }
     ]
 }
