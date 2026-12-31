@@ -350853,6 +350853,36 @@
             "author_name": "Nick Riasanovsky",
             "commit_date": "2026-12-31T14:14:16Z",
             "subject": "[AMDGPU] Form VOPD3 BITOP2 from the e64 forms of AND\/OR\/XOR\/XNOR (#257002)"
+        },
+        {
+            "hash": "4d22cbd44109a2bca52adac94547c50d36ea93ce",
+            "author_name": "A. Jiang",
+            "commit_date": "2026-12-31T22:30:21+08:00",
+            "subject": "[Clang] Fix reference binding traits with cv-qualified array types (#198698)"
+        },
+        {
+            "hash": "2f63b12b67d4236eb7fd8d1e7532594213e497e6",
+            "author_name": "Qiang",
+            "commit_date": "2026-12-31T14:38:55Z",
+            "subject": "[SelectionDAG] Support non-zero constants in prepareSREMEqFold (#254976)"
+        },
+        {
+            "hash": "92efed33fc8d60b218916bf0b73c6e94fc53994f",
+            "author_name": "Simon Pilgrim",
+            "commit_date": "2026-12-31T14:45:48Z",
+            "subject": "[X86] lowerUINT_TO_FP_vec - gracefully bail out for unsupported source types (#257822)"
+        },
+        {
+            "hash": "485b3a68b5d0ba37f4ac754eb6e55f1223025ddb",
+            "author_name": "ShengYi Hung",
+            "commit_date": "2026-12-31T22:46:41+08:00",
+            "subject": "[InstCombine] Bail out partially poison lane in foldBitCeil (#257821)"
+        },
+        {
+            "hash": "4d1f472a2f3b4eb6f80441dda926562544c32b3c",
+            "author_name": "Baxi-codes",
+            "commit_date": "2026-12-31T06:54:56-08:00",
+            "subject": "[MLIR][Affine] Add a loop fusion test for an access through linearize_index (#152812)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -385207,10 +385237,74 @@
             "subject": "[AArch64] Don't assert on non-simple types in combineStoreValueFPToInt (#257638)"
         },
         {
-            "hash": "5687516797d8706cd1850e9ad0e0bc6eb989a0b4",
+            "hash": "22a1dd357602516b191285ca442c14b934ba70fc",
             "author_name": "Haojian Wu",
-            "commit_date": "2026-12-31T14:07:17Z",
+            "commit_date": "2026-12-31T14:58:40Z",
             "subject": "[clang] Use SourceManager::getPresumedFilename across hot paths"
+        }
+    ],
+    "fhahn\/perf\/densemap-end-iterators": [
+        {
+            "hash": "6834588561d05462e7c42723564b501ee65a522c",
+            "author_name": "Alexey Bataev",
+            "commit_date": "2026-12-31T07:40:53-05:00",
+            "subject": "[SLP]Penalize extracts of free GEP load indices"
+        },
+        {
+            "hash": "0eaa02f79a684eeed36151bce5c298bc78a84997",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-12-31T14:12:15Z",
+            "subject": "[ADT] Use a null position for DenseMap end iterators (NFC)."
+        }
+    ],
+    "hokein\/perf\/use-get-presumed-filename-split": [
+        {
+            "hash": "610735a6a4be1013ef82c33253069328ecc74837",
+            "author_name": "Joel Walker",
+            "commit_date": "2026-12-31T08:23:41-05:00",
+            "subject": "[AArch64] Don't assert on non-simple types in combineStoreValueFPToInt (#257638)"
+        },
+        {
+            "hash": "b33d3d05d0a91e6af38e908652aab7a157ad660a",
+            "author_name": "Haojian Wu",
+            "commit_date": "2026-12-31T15:02:51Z",
+            "subject": "[clang][Basic] Expose SourceManager::getPresumedFilename as public"
+        },
+        {
+            "hash": "8889e66bcf15b69e2c6a1a631421ff0192ea8afd",
+            "author_name": "Haojian Wu",
+            "commit_date": "2026-12-31T15:03:17Z",
+            "subject": "[clang][CodeGen] Avoid duplicate getPresumedLoc in CGDebugInfo::setLocation"
+        },
+        {
+            "hash": "e5b2fcedde76fce3ad24505783791839fab1b17b",
+            "author_name": "Haojian Wu",
+            "commit_date": "2026-12-31T15:03:18Z",
+            "subject": "[clang][CodeGen] Use SourceManager::getPresumedFilename in CGDebugInfo"
+        },
+        {
+            "hash": "ca2a6b78d14103e133ba7043b5aaf97a5c32d207",
+            "author_name": "Haojian Wu",
+            "commit_date": "2026-12-31T15:03:42Z",
+            "subject": "[clang][Lex] Use SourceManager::getPresumedFilename for __FILE__ and __FILE_NAME__"
+        },
+        {
+            "hash": "0e10279d327d19e691659fd544f5689527a0e174",
+            "author_name": "Haojian Wu",
+            "commit_date": "2026-12-31T15:03:43Z",
+            "subject": "[clang][AST] Use SourceManager::getPresumedFilename in SourceLocExpr::EvaluateInContext"
+        },
+        {
+            "hash": "3854441b4dee7764cac737f61c61f741730e1f22",
+            "author_name": "Haojian Wu",
+            "commit_date": "2026-12-31T15:03:44Z",
+            "subject": "[clang][Basic] Use SourceManager::getPresumedFilename in WarningsSpecialCaseList"
+        },
+        {
+            "hash": "b03771d6649708fe3ebaba119be8e9b92e91eba9",
+            "author_name": "Haojian Wu",
+            "commit_date": "2026-12-31T15:03:45Z",
+            "subject": "[clang] Use SourceManager::getPresumedFilename in remaining filename-only callers"
         }
     ]
 }
