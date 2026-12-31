@@ -384525,112 +384525,202 @@
     ],
     "fhahn\/perf\/ct3-4": [
         {
-            "hash": "3dd2cee332aa0d2779dae4d23e596ed6e59cc5c2",
-            "author_name": "Marc Auberer",
-            "commit_date": "2026-12-27T10:48:25+01:00",
-            "subject": "[NFC][InstCombine] Add tests for int-to-FP casts exceeding the exponent range (#245357)"
+            "hash": "6834588561d05462e7c42723564b501ee65a522c",
+            "author_name": "Alexey Bataev",
+            "commit_date": "2026-12-31T07:40:53-05:00",
+            "subject": "[SLP]Penalize extracts of free GEP load indices"
         },
         {
-            "hash": "7f375166df4ce1825a7807aa3e99c26ffcc54c57",
+            "hash": "0eaa02f79a684eeed36151bce5c298bc78a84997",
             "author_name": "Florian Hahn",
-            "commit_date": "2026-12-27T15:40:06Z",
-            "subject": "[BasicAA] Add tests for pointers derived from their object (NFC)."
-        },
-        {
-            "hash": "b082179e20072e8ad49a6e8d056d3e5e11b9acf2",
-            "author_name": "Florian Hahn",
-            "commit_date": "2026-12-27T15:40:07Z",
-            "subject": "[BasicAA] Check underlying objects to skip recursive alias queries."
-        },
-        {
-            "hash": "85791520aacc54f0a4cf311856b1b5fda393e0f4",
-            "author_name": "Florian Hahn",
-            "commit_date": "2026-12-27T15:40:08Z",
-            "subject": "[MachineScheduler] Collect unsafe memops for clustering once (NFC)."
-        },
-        {
-            "hash": "dbfac6020e4108d8ad630934a5235fc7d2404909",
-            "author_name": "Florian Hahn",
-            "commit_date": "2026-12-27T15:40:08Z",
-            "subject": "[SCEV] Unique SCEVs by a typed key (NFC)."
-        },
-        {
-            "hash": "74412d0811daa4bf0fdb5659d4b5d190f7f24acb",
-            "author_name": "Florian Hahn",
-            "commit_date": "2026-12-27T15:40:09Z",
+            "commit_date": "2026-12-31T14:12:15Z",
             "subject": "[ADT] Use a null position for DenseMap end iterators (NFC)."
         },
         {
-            "hash": "562d6944dea457b31f01fdc11f26754cf096081c",
+            "hash": "3dd3c7263711ff2b4333645cb78e73fb913fa715",
             "author_name": "Florian Hahn",
-            "commit_date": "2026-12-27T16:04:06Z",
-            "subject": "[MemDep] Avoid alias queries for loads of different objects."
+            "commit_date": "2026-12-31T14:12:15Z",
+            "subject": "[ADT] Use one byte per bucket for the DenseMap used array."
         },
         {
-            "hash": "98b5221603f96171329afa648b26d2975075287b",
+            "hash": "71af85a2c836c9be92a2ebf5aed0bcadaadf3eee",
             "author_name": "Florian Hahn",
-            "commit_date": "2026-12-27T16:04:07Z",
-            "subject": "[SROA] Add tests for allocas without accesses to rewrite (NFC)."
+            "commit_date": "2026-12-31T14:12:15Z",
+            "subject": "[ADT] Grow small DenseMaps by 4x."
         },
         {
-            "hash": "78c9924023c349f6dafbfba84865429dd719de75",
+            "hash": "4f1f3da2ce501f77ffea5d701b112540f80e157e",
             "author_name": "Florian Hahn",
-            "commit_date": "2026-12-27T16:04:07Z",
-            "subject": "[SROA] Promote allocas directly if there is nothing to rewrite."
+            "commit_date": "2026-12-31T14:12:15Z",
+            "subject": "[BasicAA] Add tests for pointers derived from their object (NFC)."
         },
         {
-            "hash": "753be3ac07573658906a59cf8627f8493192e0a9",
+            "hash": "796d977a4820219d509894fcb38ff311438341d5",
             "author_name": "Florian Hahn",
-            "commit_date": "2026-12-27T16:04:08Z",
-            "subject": "[RegAllocGreedy] Skip split candidates with the same interference (NFC)."
+            "commit_date": "2026-12-31T14:12:15Z",
+            "subject": "[BasicAA] Check underlying objects to skip recursive alias queries."
         },
         {
-            "hash": "e6ccd3f4f35f8e0f9c78a32aad8c75b98cbbc0a7",
+            "hash": "020ba91be1c4e2e7734c55b62651a8cead7d8774",
             "author_name": "Florian Hahn",
-            "commit_date": "2026-12-27T16:04:08Z",
-            "subject": "[RegisterCoalescer] Skip shrinking if remat source stays live in loop."
-        },
-        {
-            "hash": "7a37ea17ddc8aff2b67ae23f00e0dcfe7dff9dfc",
-            "author_name": "Florian Hahn",
-            "commit_date": "2026-12-27T16:04:08Z",
-            "subject": "[AArch64] Only check the relevant register in ld\/st update scans (NFC)."
-        },
-        {
-            "hash": "b143a35d0413301880cf319b2ebd8c4f03a1d11c",
-            "author_name": "Florian Hahn",
-            "commit_date": "2026-12-27T16:04:09Z",
-            "subject": "[Sema] Add tests for attributes that are not a whole macro (NFC)."
-        },
-        {
-            "hash": "3ad94ab2864eac0d278e6a83959cd755878e21e0",
-            "author_name": "Florian Hahn",
-            "commit_date": "2026-12-27T16:04:09Z",
-            "subject": "[Sema] Only look up the macro of GNU attributes if needed."
-        },
-        {
-            "hash": "f7086bd202e9f4bd622e828d1eb65bb36b3d98da",
-            "author_name": "Florian Hahn",
-            "commit_date": "2026-12-27T16:04:09Z",
-            "subject": "[IR] Compute CFG successor ranges with one successors() call (NFC)."
-        },
-        {
-            "hash": "29356cc305a05474d94b9f82f0e9da4731e3b45f",
-            "author_name": "Florian Hahn",
-            "commit_date": "2026-12-27T16:04:10Z",
-            "subject": "[MachineLICM] Apply each register mask once per loop (NFC)."
-        },
-        {
-            "hash": "5a517237bebbc4289666bef897399c96f694d97a",
-            "author_name": "Florian Hahn",
-            "commit_date": "2026-12-27T16:04:10Z",
+            "commit_date": "2026-12-31T14:12:15Z",
             "subject": "[clang][Lex] Do not diagnose ^^ in OpenCL in raw mode."
         },
         {
-            "hash": "d7e0b26f74117ae151ed7b8656160492dd94cfa0",
+            "hash": "4b8788d3cc615cec747c6d7b6d49caac4991ff94",
             "author_name": "Florian Hahn",
-            "commit_date": "2026-12-27T16:04:10Z",
+            "commit_date": "2026-12-31T14:12:15Z",
             "subject": "[clang][Lex] Skip rest of directives in excluded blocks (NFC)."
+        },
+        {
+            "hash": "5f358af31a32030dd5971b94df90f10e7e86143d",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-12-31T14:12:15Z",
+            "subject": "[GVN] Add tests for loads with different underlying objects (NFC)."
+        },
+        {
+            "hash": "c52bfcd37003295d710b4775b99b2990af1a628c",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-12-31T14:12:15Z",
+            "subject": "[MemDep] Avoid alias queries for loads of different objects."
+        },
+        {
+            "hash": "130e91754694f0a84e7c990556de0700481a48de",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-12-31T14:12:15Z",
+            "subject": "[SROA] Add tests for allocas without accesses to rewrite (NFC)."
+        },
+        {
+            "hash": "757c06ff526149f8486a44f0c4591d196f7dc5ea",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-12-31T14:12:15Z",
+            "subject": "[SROA] Promote allocas directly if there is nothing to rewrite."
+        },
+        {
+            "hash": "995cad5df9eefa49cd9242465018571ec3b92b06",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-12-31T14:12:15Z",
+            "subject": "[RegAllocGreedy] Skip split candidates with the same interference (NFC)."
+        },
+        {
+            "hash": "83710503f27a77fce07d17d74a3e36ea6769edc5",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-12-31T14:12:15Z",
+            "subject": "[RegAllocGreedy] Stop growing regions that cannot win (NFC)."
+        },
+        {
+            "hash": "ce5dac326cf2983b5406ecfa271e333473627741",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-12-31T14:12:15Z",
+            "subject": "[Sema] Add tests for attributes that are not a whole macro (NFC)."
+        },
+        {
+            "hash": "593f675b820f17643b9262a69074757a2bb23a19",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-12-31T14:12:15Z",
+            "subject": "[Sema] Only look up the macro of GNU attributes if needed."
+        },
+        {
+            "hash": "69ffa919185208fae6d8d9a8ad8b337c17a64338",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-12-31T14:12:15Z",
+            "subject": "[RegisterCoalescer] Skip shrinking if remat source stays live in loop."
+        },
+        {
+            "hash": "27edb7c8d77de71216db04acf5de70a63c719e81",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-12-31T14:12:15Z",
+            "subject": "[MachineLICM] Apply each register mask once per loop (NFC)."
+        },
+        {
+            "hash": "445dfcce84f689b642e40d7627455a051a91e9dc",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-12-31T14:12:15Z",
+            "subject": "[clang][Lex] Keep the flags for the next token in one field (NFC)."
+        },
+        {
+            "hash": "a65596c66fc1cf258a7f2728af0458061a19f8d7",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-12-31T14:12:15Z",
+            "subject": "[MachineCopyPropagation] Skip instructions if there are no copies (NFC)."
+        },
+        {
+            "hash": "bcde9f4481421966c2facebc7b37b3af1d5a8dfd",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-12-31T14:12:15Z",
+            "subject": "[IR] Compute CFG successor ranges with one successors() call (NFC)."
+        },
+        {
+            "hash": "b4942ffd7b4f77f033fff6476528e8a8c9eb606f",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-12-31T14:12:15Z",
+            "subject": "[CalledValuePropagation] Skip modules without indirect calls (NFC)."
+        },
+        {
+            "hash": "20c26c83a3a0e4749bc12ace42014cf9047024d0",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-12-31T14:12:15Z",
+            "subject": "[MachineScheduler] Collect unsafe memops for clustering once (NFC)."
+        },
+        {
+            "hash": "32740fe3c0600102f3a55995aa09c672e920817e",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-12-31T14:12:15Z",
+            "subject": "[AArch64] Only check the relevant register in ld\/st update scans (NFC)."
+        },
+        {
+            "hash": "0121fcf0fd24c4427209fa14d1428cd1e00e58e5",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-12-31T14:12:16Z",
+            "subject": "[SelectionDAG] Check divergence bit first in createOperands (NFC)."
+        },
+        {
+            "hash": "87060bb5928a8adbbda4adfb4172f9d88f8247a1",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-12-31T14:12:16Z",
+            "subject": "[AArch64,X86] Build the GlobalISel LegalizerInfo on first use (NFC)."
+        },
+        {
+            "hash": "5475994b193afaf19306c45975cd3452583ae02e",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-12-31T14:12:16Z",
+            "subject": "[InstSimplify] Avoid unneeded work in simplifyGEPInst (NFC)."
+        },
+        {
+            "hash": "6621582560f5cffcbff6c4d7475082411b77d6eb",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-12-31T14:12:16Z",
+            "subject": "[IR] Add unit test for the order of legalized CFG updates (NFC)."
+        },
+        {
+            "hash": "5a32707bf183d3852aee25cab810aacc5c72e76e",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-12-31T14:12:16Z",
+            "subject": "[Support] Use SmallMapVector to order legalized CFG updates (NFC)."
+        },
+        {
+            "hash": "5c3977a89ca0eac9c1489bf79d38fd2c04fbe0d8",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-12-31T14:12:16Z",
+            "subject": "[ADT] Make SparseBitVector's move operations noexcept (NFC)."
+        },
+        {
+            "hash": "e60269b1bdca8240f1aeb6d8abf2ffd1c2060be5",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-12-31T14:12:16Z",
+            "subject": "[InstCombine] Move getOptionalSinkBlockForInst out of run (NFC)"
+        },
+        {
+            "hash": "f7159c402cfdd674823c86c62929f2b6ccf5ecb4",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-12-31T14:12:16Z",
+            "subject": "[InstCombine] Add tests for folds in a later run (NFC)"
+        },
+        {
+            "hash": "b5ac6d988bbbeda960142e021dcaefb9fd4f5d81",
+            "author_name": "Florian Hahn",
+            "commit_date": "2026-12-31T14:12:16Z",
+            "subject": "[InstCombine] Only visit what changed since the last run."
         }
     ],
     "davidbolvansky\/perf\/regalloc-split-cost": [
@@ -385473,15 +385563,15 @@
     ],
     "fhahn\/perf\/densemap-end-iterators": [
         {
-            "hash": "6834588561d05462e7c42723564b501ee65a522c",
+            "hash": "d69ff91ac12c18445f1bbf1c8471c299af465651",
             "author_name": "Alexey Bataev",
-            "commit_date": "2026-12-31T07:40:53-05:00",
-            "subject": "[SLP]Penalize extracts of free GEP load indices"
+            "commit_date": "2026-12-31T15:47:26-05:00",
+            "subject": "[SLP]Keep the order of split nodes turned into gathers"
         },
         {
-            "hash": "0eaa02f79a684eeed36151bce5c298bc78a84997",
+            "hash": "9ab7b607d91aa5e747bbadd5235efb056062611b",
             "author_name": "Florian Hahn",
-            "commit_date": "2026-12-31T14:12:15Z",
+            "commit_date": "2026-12-31T21:12:25Z",
             "subject": "[ADT] Use a null position for DenseMap end iterators (NFC)."
         }
     ],
@@ -385571,9 +385661,9 @@
             "subject": "[AArch64] Don't assert on non-simple types in combineStoreValueFPToInt (#257638)"
         },
         {
-            "hash": "34d72108eab2c7ff7f77c7db8adabf74e206776f",
+            "hash": "4b6485a7b2f7ee38a80c3f16acab44d2909e985f",
             "author_name": "Haojian Wu",
-            "commit_date": "2026-12-31T20:49:22Z",
+            "commit_date": "2026-12-31T21:20:07Z",
             "subject": "[clang] Expose SourceManager::getPresumedFilename and use it in CGDebugInfo"
         }
     ]
