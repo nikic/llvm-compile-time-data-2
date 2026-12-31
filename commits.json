@@ -350667,6 +350667,18 @@
             "author_name": "Mersolceil",
             "commit_date": "2026-12-31T09:28:25+01:00",
             "subject": "[MLIR][LLVM] Fold integer min\/max with identical operands (#256570)"
+        },
+        {
+            "hash": "d75cda8d7c3ee50a499ea2bea84d3da9da10772e",
+            "author_name": "Vladimir Petrzhikovskii",
+            "commit_date": "2026-12-31T09:34:18+01:00",
+            "subject": "[IR] Cache MemoryEffects in AttributeListImplBase (NFC) (#256937)"
+        },
+        {
+            "hash": "67ad746fb12e8fbb129a36fd872b306407ace159",
+            "author_name": "Ye Luo",
+            "commit_date": "2026-12-31T09:36:20+01:00",
+            "subject": "[offload][acc] Create openacc directory before running offload-tblgen (#257774)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -384989,6 +385001,20 @@
             "author_name": "boomanaiden154",
             "commit_date": "2026-12-31T07:54:10Z",
             "subject": "[NFC][Utils] Break Up RecursivelyDeleteDeadPHINode (#\u200b252986)"
+        }
+    ],
+    "llvmbot\/perf\/pr-257127": [
+        {
+            "hash": "e2252f100ce68a233fc388086d2f4700f5c14616",
+            "author_name": "Mersolceil",
+            "commit_date": "2026-12-31T09:28:25+01:00",
+            "subject": "[MLIR][LLVM] Fold integer min\/max with identical operands (#256570)"
+        },
+        {
+            "hash": "f6730c7c215efd5e1b2335ac1ed20d99af8c4d7c",
+            "author_name": "tbaederr",
+            "commit_date": "2026-12-31T08:32:21Z",
+            "subject": "[clang][AST] Cache the result of `ASTContext::getCharWidth()` (#\u200b257127)"
         }
     ]
 }
