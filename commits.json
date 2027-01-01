@@ -386288,5 +386288,19 @@
             "commit_date": "2027-01-01T21:38:44+01:00",
             "subject": "[clang] Skip isExtensionDiag lookup when extension behavior is Ignored (NFC)"
         }
+    ],
+    "0xdeafbeef\/perf\/memcpyopt-skip-dest-walk": [
+        {
+            "hash": "f68abb1b085a9142f3be784647f90e24b30e6873",
+            "author_name": "Florian Hahn",
+            "commit_date": "2027-01-01T22:11:47Z",
+            "subject": "[LAA] Check dependences between multiple stores to the same pointer. (#258159)"
+        },
+        {
+            "hash": "18988ee64db4b4105777d15a98783e2025935e83",
+            "author_name": "Vladimir Petrzhikovskii",
+            "commit_date": "2027-01-01T23:28:35+01:00",
+            "subject": "[MemCpyOpt] Skip destination clobber walk when block has no prior memset (NFCI)"
+        }
     ]
 }
