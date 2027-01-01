@@ -386358,5 +386358,33 @@
             "commit_date": "2027-01-01T22:53:59Z",
             "subject": "[ADT] Use a null position for StringMap end iterators (NFC)"
         }
+    ],
+    "0xdeafbeef\/perf\/assumptioncache-skip-no-valuehandle": [
+        {
+            "hash": "f68abb1b085a9142f3be784647f90e24b30e6873",
+            "author_name": "Florian Hahn",
+            "commit_date": "2027-01-01T22:11:47Z",
+            "subject": "[LAA] Check dependences between multiple stores to the same pointer. (#258159)"
+        },
+        {
+            "hash": "1561d3dc9ced2badef0d4be10ad925e2273c38c7",
+            "author_name": "Vladimir Petrzhikovskii",
+            "commit_date": "2027-01-02T00:07:46+01:00",
+            "subject": "[AssumptionCache] Skip map lookup when Value has no ValueHandle (NFC)"
+        }
+    ],
+    "0xdeafbeef\/perf\/machineinstr-direct-implicit-operands": [
+        {
+            "hash": "f68abb1b085a9142f3be784647f90e24b30e6873",
+            "author_name": "Florian Hahn",
+            "commit_date": "2027-01-01T22:11:47Z",
+            "subject": "[LAA] Check dependences between multiple stores to the same pointer. (#258159)"
+        },
+        {
+            "hash": "933341b2708a141f03a40b359d614d3059835c97",
+            "author_name": "Vladimir Petrzhikovskii",
+            "commit_date": "2027-01-01T23:56:50+01:00",
+            "subject": "[CodeGen] Initialize implicit operands directly in MachineInstr ctor (NFC)"
+        }
     ]
 }
