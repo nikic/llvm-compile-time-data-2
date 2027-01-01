@@ -351549,6 +351549,18 @@
             "author_name": "Florian Hahn",
             "commit_date": "2027-01-01T21:04:12Z",
             "subject": "[LV] Check if there is a plan for forced epilogue VF first (NFC). (#258130)"
+        },
+        {
+            "hash": "920a44de2bcd0081adf59e58c40dc11da305d839",
+            "author_name": "Marc Auberer",
+            "commit_date": "2027-01-01T22:41:14+01:00",
+            "subject": "[IR][NFC] Remove unused includes in User header (#258149)"
+        },
+        {
+            "hash": "fa0cf9e7e7e4925d316d5cb0b6cf6ebcd6c701bb",
+            "author_name": "Florian Hahn",
+            "commit_date": "2027-01-01T21:44:45Z",
+            "subject": "[VPlan] Add VPBuilder::createSelectWithUnknownProfile (NFC). (#258158)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -386255,6 +386267,20 @@
             "author_name": "Haojian Wu",
             "commit_date": "2027-01-01T21:05:49Z",
             "subject": "[clang][Basic] Use downward galloping search in SourceManager::getFileIDLocal"
+        }
+    ],
+    "0xdeafbeef\/perf\/diag-skip-extension-lookup": [
+        {
+            "hash": "dea50c82223f174d06a6fd61bae7810783e37ec7",
+            "author_name": "forking-google-bazel-bot[bot]",
+            "commit_date": "2027-01-01T20:54:24+01:00",
+            "subject": "[Bazel] Fixes 83ffdb1 (#258135)"
+        },
+        {
+            "hash": "d65a7a2abb2951f7e9289fd721a84677471e7753",
+            "author_name": "Vladimir Petrzhikovskii",
+            "commit_date": "2027-01-01T21:38:44+01:00",
+            "subject": "[clang] Skip isExtensionDiag lookup when extension behavior is Ignored (NFC)"
         }
     ]
 }
