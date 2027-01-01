@@ -351537,6 +351537,18 @@
             "author_name": "forking-google-bazel-bot[bot]",
             "commit_date": "2027-01-01T20:54:24+01:00",
             "subject": "[Bazel] Fixes 83ffdb1 (#258135)"
+        },
+        {
+            "hash": "55439dfae4e450ebf04a21898cdaff7a7ae6efa1",
+            "author_name": "Jay Foad",
+            "commit_date": "2027-01-01T20:52:34Z",
+            "subject": "[AMDGPU] Fix miscompile of branch on ballot with partly uniform condition (#251476)"
+        },
+        {
+            "hash": "4a17cf45c935d76d5fbfdd94643bac416e655f16",
+            "author_name": "Florian Hahn",
+            "commit_date": "2027-01-01T21:04:12Z",
+            "subject": "[LV] Check if there is a plan for forced epilogue VF first (NFC). (#258130)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -386229,6 +386241,20 @@
             "author_name": "Florian Hahn",
             "commit_date": "2027-01-01T20:42:43Z",
             "subject": "[ADT] Grow small DenseMaps by 4x."
+        }
+    ],
+    "hokein\/perf\/sourcemanager-fileid-local-scan": [
+        {
+            "hash": "610735a6a4be1013ef82c33253069328ecc74837",
+            "author_name": "Joel Walker",
+            "commit_date": "2026-12-31T08:23:41-05:00",
+            "subject": "[AArch64] Don't assert on non-simple types in combineStoreValueFPToInt (#257638)"
+        },
+        {
+            "hash": "25780676f88f762710204cb7a9cf673c1fee8264",
+            "author_name": "Haojian Wu",
+            "commit_date": "2027-01-01T21:05:49Z",
+            "subject": "[clang][Basic] Use downward galloping search in SourceManager::getFileIDLocal"
         }
     ]
 }
