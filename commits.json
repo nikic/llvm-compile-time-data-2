@@ -351327,6 +351327,12 @@
             "author_name": "Jay Foad",
             "commit_date": "2027-01-01T08:38:47Z",
             "subject": "Remove Triple::isAMDGCN (#257824)"
+        },
+        {
+            "hash": "f7124d63233260aa69f9dbee541a96513f211a00",
+            "author_name": "Aiden Grossman",
+            "commit_date": "2027-01-01T00:51:16-08:00",
+            "subject": "[AMDGPU] Avoid dead loops in tests"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -385949,6 +385955,20 @@
             "author_name": "tyb0807",
             "commit_date": "2027-01-01T03:47:10Z",
             "subject": "[DAGCombiner] Keep flags when moving a constant to the RHS of commutative ops (#\u200b256735)"
+        }
+    ],
+    "llvmbot\/perf\/pr-257980": [
+        {
+            "hash": "7aa9de7fec04c34a484b46479ea814e7b3425d3a",
+            "author_name": "Alsey Coleman Miller",
+            "commit_date": "2027-01-01T00:18:33-05:00",
+            "subject": "[clang][MIPS] Support the Swift calling convention (#213446)"
+        },
+        {
+            "hash": "b9d31111f00b322bf0dddbde7a6c9d1f58cda8f9",
+            "author_name": "tvolk131",
+            "commit_date": "2027-01-01T08:48:05Z",
+            "subject": "[ValueTracking] Return early for common objects (NFC) (#\u200b257980)"
         }
     ]
 }
