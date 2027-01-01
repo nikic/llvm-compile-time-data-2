@@ -386302,5 +386302,61 @@
             "commit_date": "2027-01-01T23:28:35+01:00",
             "subject": "[MemCpyOpt] Skip destination clobber walk when block has no prior memset (NFCI)"
         }
+    ],
+    "0xdeafbeef\/perf\/dagcomb-guard-recursively-delete": [
+        {
+            "hash": "f68abb1b085a9142f3be784647f90e24b30e6873",
+            "author_name": "Florian Hahn",
+            "commit_date": "2027-01-01T22:11:47Z",
+            "subject": "[LAA] Check dependences between multiple stores to the same pointer. (#258159)"
+        },
+        {
+            "hash": "42ee41e56965b9bd60256a40acbaf1d016b52da1",
+            "author_name": "Vladimir Petrzhikovskii",
+            "commit_date": "2027-01-01T23:49:00+01:00",
+            "subject": "[DAGCombiner] Check N->use_empty() before calling recursivelyDeleteUnusedNodes (NFC)"
+        }
+    ],
+    "hokein\/perf\/densemap-iterator-numbuckets": [
+        {
+            "hash": "f68abb1b085a9142f3be784647f90e24b30e6873",
+            "author_name": "Florian Hahn",
+            "commit_date": "2027-01-01T22:11:47Z",
+            "subject": "[LAA] Check dependences between multiple stores to the same pointer. (#258159)"
+        },
+        {
+            "hash": "7a8cb5f47fba3f1a1e8d30021803875453e1b202",
+            "author_name": "Haojian Wu",
+            "commit_date": "2027-01-01T22:50:43Z",
+            "subject": "[ADT] Store NumBuckets instead of End in DenseMapIterator (NFC)"
+        }
+    ],
+    "hokein\/perf\/smallptrset-null-end": [
+        {
+            "hash": "f68abb1b085a9142f3be784647f90e24b30e6873",
+            "author_name": "Florian Hahn",
+            "commit_date": "2027-01-01T22:11:47Z",
+            "subject": "[LAA] Check dependences between multiple stores to the same pointer. (#258159)"
+        },
+        {
+            "hash": "21401ced517ab85b998e4914a424e29d92f3efa9",
+            "author_name": "Haojian Wu",
+            "commit_date": "2027-01-01T22:47:14Z",
+            "subject": "[ADT] Use a null position for SmallPtrSet end iterators (NFC)"
+        }
+    ],
+    "hokein\/perf\/stringmap-null-end": [
+        {
+            "hash": "f68abb1b085a9142f3be784647f90e24b30e6873",
+            "author_name": "Florian Hahn",
+            "commit_date": "2027-01-01T22:11:47Z",
+            "subject": "[LAA] Check dependences between multiple stores to the same pointer. (#258159)"
+        },
+        {
+            "hash": "e8ecbec8460c9e19fcc255a0d7e9cb49258ce090",
+            "author_name": "Haojian Wu",
+            "commit_date": "2027-01-01T22:53:59Z",
+            "subject": "[ADT] Use a null position for StringMap end iterators (NFC)"
+        }
     ]
 }
