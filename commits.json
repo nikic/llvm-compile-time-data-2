@@ -352083,6 +352083,42 @@
             "author_name": "Matt Turner",
             "commit_date": "2027-01-02T13:01:41-05:00",
             "subject": "[ValueTracking] A shl nsw recurrence keeps its start's sign (#257315)"
+        },
+        {
+            "hash": "05b9e9585b2ff36ce6c481ebfe682d3139060b49",
+            "author_name": "Matt Turner",
+            "commit_date": "2027-01-02T13:02:58-05:00",
+            "subject": "[MemCpyOpt] Don't treat lifetime.end as a call slot (#257320)"
+        },
+        {
+            "hash": "83b9d6a745e42f2a5e0be06daff7367e5e8068e8",
+            "author_name": "Matt Turner",
+            "commit_date": "2027-01-02T13:03:28-05:00",
+            "subject": "[LoongArch] Fix lround to i32 from half, bfloat and fp128 (#257322)"
+        },
+        {
+            "hash": "4706005581ff0569541586dbd390758b74298b5a",
+            "author_name": "Matt Turner",
+            "commit_date": "2027-01-02T13:03:46-05:00",
+            "subject": "[RISCV][GISel] Fix copies from FPRs to inline asm GPRs (#257323)"
+        },
+        {
+            "hash": "bad0f8177efe9277e60d5cc315c08d74da48cc97",
+            "author_name": "Matt Turner",
+            "commit_date": "2027-01-02T13:04:45-05:00",
+            "subject": "[GlobalISel] Skip the multiply when lowering an 8-bit G_CTPOP (#257329)"
+        },
+        {
+            "hash": "8c4891daacde5af3df7e95fd4a9afc114c3e4679",
+            "author_name": "Matt Turner",
+            "commit_date": "2027-01-02T13:05:04-05:00",
+            "subject": "[PartiallyInlineLibCalls] Use llvm.sqrt for the native square root (#257330)"
+        },
+        {
+            "hash": "ed107ebe2f8c44e00b09d3be73a16a28f36423c2",
+            "author_name": "Matt Turner",
+            "commit_date": "2027-01-02T13:07:32-05:00",
+            "subject": "[Sparc] Fold an add-like or into addresses (#258176)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
