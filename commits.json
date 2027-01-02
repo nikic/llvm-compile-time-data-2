@@ -386648,5 +386648,19 @@
             "commit_date": "2027-01-02T09:39:49Z",
             "subject": "[DAGCombiner] Check N->use_empty() before calling recursivelyDeleteUnusedNodes (NFC) (#\u200b258181)"
         }
+    ],
+    "llvmbot\/perf\/pr-258297": [
+        {
+            "hash": "874c7456ab1b6d484c5695a88250faef65562a86",
+            "author_name": "Pedro Lobo",
+            "commit_date": "2027-01-02T09:52:53Z",
+            "subject": "[SROA] Fix missed escape through `phi` and `select` (#258068)"
+        },
+        {
+            "hash": "d68acb167ba00043e090cf42c6f6f796282fff80",
+            "author_name": "cor3ntin",
+            "commit_date": "2027-01-02T10:18:22Z",
+            "subject": "[NFC] Explicitly instantiate OptionValueCopy and ErrorInfo<ErrorList> (#\u200b258297)"
+        }
     ]
 }
