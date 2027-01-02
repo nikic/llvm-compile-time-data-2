@@ -351759,6 +351759,18 @@
             "author_name": "Matt Arsenault",
             "commit_date": "2027-01-02T17:31:30+08:00",
             "subject": "libclc: Update asinpi (#258211)"
+        },
+        {
+            "hash": "87c8fa47adea23ec8079da0b43e3c1873195afab",
+            "author_name": "Matt Arsenault",
+            "commit_date": "2027-01-02T17:34:57+08:00",
+            "subject": "libclc: Disable FP contraction in the atan helpers (#258238)"
+        },
+        {
+            "hash": "91ebb07350dc115f8009881f297c378206bea763",
+            "author_name": "forking-google-bazel-bot[bot]",
+            "commit_date": "2027-01-02T01:36:19-08:00",
+            "subject": "[Bazel] Fixes 0284fab (#258273)"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -386591,6 +386603,20 @@
             "author_name": "ojhunt",
             "commit_date": "2027-01-02T02:44:02Z",
             "subject": "[clang][NFC] Improve fast-path inlining of core queries (#\u200b258206)"
+        }
+    ],
+    "llvmbot\/perf\/pr-258181": [
+        {
+            "hash": "f68abb1b085a9142f3be784647f90e24b30e6873",
+            "author_name": "Florian Hahn",
+            "commit_date": "2027-01-01T22:11:47Z",
+            "subject": "[LAA] Check dependences between multiple stores to the same pointer. (#258159)"
+        },
+        {
+            "hash": "972fe053ca2da4006ad42c18f30112d3197269e2",
+            "author_name": "0xdeafbeef",
+            "commit_date": "2027-01-02T09:39:49Z",
+            "subject": "[DAGCombiner] Check N->use_empty() before calling recursivelyDeleteUnusedNodes (NFC) (#\u200b258181)"
         }
     ]
 }
