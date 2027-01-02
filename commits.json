@@ -351951,6 +351951,30 @@
             "author_name": "Alexey Bataev",
             "commit_date": "2027-01-02T08:08:51-05:00",
             "subject": "[SLP][REVEC]Fix lane mask of shuffle gather root"
+        },
+        {
+            "hash": "8c9c7a2aafe6a02b86dd05261aeb0e0c94841923",
+            "author_name": "Alexey Bataev",
+            "commit_date": "2027-01-02T08:12:57-05:00",
+            "subject": "[SLP][REVEC]Do not add uses of erased scalars"
+        },
+        {
+            "hash": "49f93016af29dd677d6276651d5cbac4e044cb9d",
+            "author_name": "Alexey Bataev",
+            "commit_date": "2027-01-02T08:17:20-05:00",
+            "subject": "[SLP][REVEC]Fix split node operand widening"
+        },
+        {
+            "hash": "ab59f9f6b0a294c23279e30608726c7321f3688f",
+            "author_name": "Brad Smith",
+            "commit_date": "2027-01-02T13:21:12Z",
+            "subject": "[Sparc] Add the OSA 2015 and OSA 2017 instructions (#257721)"
+        },
+        {
+            "hash": "4fa98f8b6ebc953bf8db857dcb37dc47538e4d67",
+            "author_name": "Alexey Bataev",
+            "commit_date": "2027-01-02T08:21:15-05:00",
+            "subject": "[SLP][REVEC]Fix casts of demoted vector scalars"
         }
     ],
     "aengelke\/perf\/ooldestr": [
@@ -386811,6 +386835,20 @@
             "author_name": "cor3ntin",
             "commit_date": "2027-01-02T10:18:22Z",
             "subject": "[NFC] Explicitly instantiate OptionValueCopy and ErrorInfo<ErrorList> (#\u200b258297)"
+        }
+    ],
+    "0xdeafbeef\/perf\/lto-densemap-ir-specified-guids": [
+        {
+            "hash": "f68abb1b085a9142f3be784647f90e24b30e6873",
+            "author_name": "Florian Hahn",
+            "commit_date": "2027-01-01T22:11:47Z",
+            "subject": "[LAA] Check dependences between multiple stores to the same pointer. (#258159)"
+        },
+        {
+            "hash": "df01edc6ed2316903cbfaf7f8763fdf562e7a1ab",
+            "author_name": "Vladimir Petrzhikovskii",
+            "commit_date": "2027-01-02T14:14:36+01:00",
+            "subject": "[LTO] Use DenseMap for IRSpecifiedGUIDs in LTO::addThinLTO (NFC)"
         }
     ]
 }
